@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T11:37:22.078Z`
+> Generated at: `2026-12-22T11:41:48.084Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.43
-- **Theta:** 1.1159999999999997
-- **Total Reviews:** 59
+- **Band:** 7.41
+- **Theta:** 1.092
+- **Total Reviews:** 61
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 0 | learning 34 | new 513
-- **Target Difficulty:** Band 7.43 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 0 | learning 36 | new 511
+- **Target Difficulty:** Band 7.41 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -55,13 +55,15 @@
 - **cross-functional** `[learning]` — 跨职能的；跨部门协作的 — collocations: cross-functional team, cross-functional collaboration, cross-functional project, cross-functional alignment; note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。
 - **deliverable** `[learning]` — 交付物；阶段性成果 — collocations: key deliverables, project deliverable, concrete deliverable, deliverable timeline; note: 商务及项目管理语境下常作可数名词（多用复数 deliverables），也可作形容词（意为“可交付的”）。注意它指具体可验收的文档、原型或代码成果，而不是笼统的 effort 或 work；常用搭配有 meet / submit / define deliverables。
 
-### 租房流程 (7)
+### 租房流程 (9)
 
 - **leak** `[learning]` — 漏水；泄漏 — collocations: fix a leak, water leak, have a leak, slow leak; note: 美国人报修时常说 have a leak、fix a leak，正在漏则说 the pipe/faucet is leaking，语域中性，口头沟通和给房东写邮件都自然。易错点是日常漏水别用更正式、技术感的 leakage，说 a leak 即可；leak 作动词也可指消息、文件被泄漏，如 leak information。例：The kitchen faucet has been leaking since last night — 厨房水龙头从昨晚起就一直在漏水。
 - **infestation** `[learning]` — 虫害；鼠患泛滥 — collocations: pest infestation, rodent infestation, severe infestation, cockroach infestation; note: 偏正式、带强烈负面色彩的词汇，常出现在新闻、租客维权邮件和公共卫生报告中。注意别与 infection（细菌/病毒引发的身体“感染”）拼混：虫害/鼠患/霉菌泛滥是 infestation。典型介词搭配是 an infestation of + 害虫复数，或形容词修饰如 a severe pest/rodent infestation。
 - **habitable** `[learning]` — 适宜居住的；符合居住标准的 — collocations: safe and habitable, habitable condition, render a unit habitable, barely habitable; note: 正式法律、房产与环境类高频词汇（IELTS 阅读常客），租房合同中常见 implied warranty of habitability（适住默示担保）。反义词是 uninhabitable（无法居住的，注意前缀是 un-）；区别于 inhabited（已经有人居住的），habitable 只强调“具备居住条件”，不管当前住没住人。
 - **liability** `[learning]` — 法律责任；赔偿责任；负债 — collocations: liability coverage, personal liability, limited liability, accept liability; note: 正式法律、商业与保险高频词（IELTS 写作与阅读均常见）。作“责任”多为不可数，如 accept/deny/limit liability；作财务上的“负债/债务”或“拖累”时可数，常见复数 liabilities（与 assets 资产相对）。注意区别于 responsibility（泛指道德或日常职责），liability 强调法定或经济赔偿风险。
 - **eviction** `[learning]` — 依法驱逐；赶出房屋 — collocations: eviction notice, face eviction, eviction proceedings, wrongful eviction; note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。
+- **concession** `[learning]` — 优惠让步；免租优惠 — collocations: rent concession, offer a concession, move-in concession, make a concession; note: 在北美租房广告中，concession 专指“免一个月房租”“减免停车费”等签约促销让步（rent concession）；在政治、辩论和 IELTS 写作里则指“观点或条件上的让步”，搭配 make a concession (to someone)。另外复数 concessions 在影院或体育馆里可指“小吃贩卖亭”，注意靠语境区分。
+- **pro-rated** `[learning]` — 按比例折算的 — collocations: pro-rated rent, pro-rated refund, pro-rated amount, pro-rated basis; note: 美式租房、薪资与订阅结算常用正式词汇（也常连写为 prorated，不带连字符；动词为 prorate）。最常见搭配是 pro-rated rent / refund / rate / fee。注意它专指“按时间或用量等比例摊算”，和单纯打折（discounted）不是一回事。
 - **leasing office** `[learning]` — 租赁办公室（小区办公室） — collocations: stop by the leasing office, leasing office hours, contact the leasing office, visit the leasing office; note: 这是美国公寓小区里很日常的中性说法，口语和邮件里都常用，指负责看房、签约、收租和报修的管理处，不只是签合同的地方。常见搭配是 stop by / call / email the leasing office 和 leasing office hours；别说成 rent office，工作人员则常叫 leasing agent。例句：I stopped by the leasing office to ask about renewing my lease for another year（我顺道去租赁办公室问了再续租一年的事）。
 - **guarantor waiver fee** `[learning]` — 担保人豁免费 — collocations: guarantor waiver fee option, pay a guarantor waiver fee, one-time guarantor waiver fee, alternative to a guarantor waiver fee; note: 北美公寓（尤其是面向国际学生或无信用记录租客）特有的费用名称，属中性商务语域。注意区分 guarantor waiver fee（不可退的服务费/替代担保费）与 higher security deposit（提高押金，退房可退）。发问时常搭配 opt for 或 qualify for。
 
@@ -87,6 +89,7 @@
 - **salvage title** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 报废/事故车 title — note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。; mnemonic: salvage 本意是“海难打捞、抢救残骸”；想象一辆撞毁或泡水的车被拖回来“抢救拼装”，它的产权证上就被盖了 salvage 这个红章。
 - **biopsy** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 1, stability: 1) — 活组织检查；活检 — note: 正式且常见的医学名词，复数为 biopsies，动词化说法在日常也偶见，但更标准的是 perform/do/order a biopsy（医生做/开活检）和 undergo/have a biopsy（病人接受活检）。常搭配具体部位或方式，如 skin/needle/liver biopsy。; mnemonic: bio-（生命、活体）+ -opsy（看，同 autopsy 尸检）——autopsy 是看逝者，biopsy 则是从活体取一小块组织放到显微镜下“看个究竟”。
 - **census date** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 0.8) — 学籍普查日（学分锁定日） — note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。; mnemonic: census 原指“人口普查”：学校在这一天给全校学生的选课名单“查户口”拍照存档，过这天退课就会留下记录。
+- **concession** (category: 租房流程, lapses: 0, wrong: 1, correct: 1, stability: 3) — 优惠让步；免租优惠 — note: 在北美租房广告中，concession 专指“免一个月房租”“减免停车费”等签约促销让步（rent concession）；在政治、辩论和 IELTS 写作里则指“观点或条件上的让步”，搭配 make a concession (to someone)。另外复数 concessions 在影院或体育馆里可指“小吃贩卖亭”，注意靠语境区分。; mnemonic: con-（共同）+ cess（让步、退走，同 recede/proceed）+ -ion：双方谈判拉锯时，一方主动往后退一步，把甜头让到你手里。
 - **deliverable** (category: 求职与实习, lapses: 0, wrong: 0, correct: 1, stability: 1.228) — 交付物；阶段性成果 — note: 商务及项目管理语境下常作可数名词（多用复数 deliverables），也可作形容词（意为“可交付的”）。注意它指具体可验收的文档、原型或代码成果，而不是笼统的 effort 或 work；常用搭配有 meet / submit / define deliverables。; mnemonic: deliver（送到对方手里）+ -able（能……的东西）→ 最终能实打实打包“交到客户或老板手里”的成品。
 
 ## Due Soon
@@ -113,50 +116,50 @@
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** lapse (weak/due), tamper-evident (weak/due), liquid assets (due), reinstatement (due), duration of status
-
-### 交通与买车 Practice (`交通与买车`)
-- **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** infestation (weak/due), liability (due), eviction (due), leak, habitable
+- **Target Difficulty:** Band 7.41
+- **Target Words:** infestation (weak/due), concession (weak), liability (due), eviction (due), leak
+
+### 交通与买车 Practice (`交通与买车`)
+- **Scenario:** Practical conversation set around 交通与买车 topics.
+- **Target Difficulty:** Band 7.41
+- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** biopsy (weak/due), coinsurance (due), triage, dental insurance, reimbursement
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** census date (weak/due), thesis (due), plagiarism, finals week, deferral
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** deliverable (weak/due), cross-functional (due)
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** landlord (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** customs (due)
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** compiler
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.41
 - **Target Words:** interest rate
