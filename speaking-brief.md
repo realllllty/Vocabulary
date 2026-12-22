@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T11:52:03.573Z`
+> Generated at: `2026-12-22T11:57:32.450Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.08
-- **Theta:** 0.6960000000000001
-- **Total Reviews:** 92
+- **Band:** 7.1
+- **Theta:** 0.7199999999999995
+- **Total Reviews:** 112
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 58 | new 487
-- **Target Difficulty:** Band 7.08 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 66 | new 479
+- **Target Difficulty:** Band 7.1 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -20,19 +20,26 @@
 - **odometer** `[learning]` — 里程表 — collocations: odometer reading, odometer rollback, digital odometer, check the odometer; note: 注意区分 odometer（累计总里程表）和 speedometer（实时车速表）以及 trip meter（单次小计里程表）。描述仪表读数常用动词 read（The odometer reads...），调表欺诈叫 odometer rollback/tampering。
 - **comprehensive coverage** `[learning]` — 综合险（盗窃冰雹等） — collocations: comprehensive coverage claim, carry comprehensive coverage, comprehensive coverage deductible, drop comprehensive coverage; note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。
 
-### 俚语与口语 (1)
+### 俚语与口语 (3)
 
 - **don't sweat it** `[learning]` — 别放在心上；小事一桩 — collocations: don't sweat it, don't sweat the small stuff, don't sweat the details, no need to sweat it; note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。
+- **I'm down** `[learning]` — 我愿意；我加入（口语/俚语） — collocations: I'm down for that, totally down to go, I'm down if you are, down for whatever; note: 高频美式口语俚语，用来爽快答应提议，语气比 I agree 或 Yes, I'd like to 随意热情得多，适合朋友和熟人之间，正式场合应改用 I'd be happy to。后面接动作或名词要搭配介词 for，如 I'm down for sushi / I'm down to go；别和情绪低落的 I feel down 混淆，后者通常带有伤心难过的语境。
+- **a fair amount of** `[learning]` — 相当数量的；不少 — collocations: a fair amount of time, a fair amount of effort, a fair amount of work, a fair amount of research; note: 比 a lot of 更克制得体，雅思口语、写作和职场邮件都能用，属于自然的中性偏正式表达。语法上只能接不可数名词（如 time、effort、money、criticism），接复数可数名词要换成 a fair number of。若想表达“相当多但并非海量”，它比 a huge amount of 听起来更客观、更有分寸感。
 
-### 入境与身份 (11)
+### 入境与身份 (16)
 
 - **duration of status** `[learning]` — 身份有效期（I-94 上标注为 D/S） — collocations: admitted for duration of status, duration of status rule, maintain duration of status, duration of status notation; note: 美国移民记录常用术语（缩写 D/S），一般不加冠词（admitted for duration of status）。注意与 visa validity（签证贴纸有效期）区分：D/S 决定的是你在境内能合法停留多久，而非能否重新入境。
+- **travel endorsement** `[learning]` — 旅行签注（I-20 等文件上的背书签字） — collocations: valid travel endorsement, request a travel endorsement, signed travel endorsement, I-20 travel endorsement; note: 留学生常用术语，也常叫 travel signature。动词形式为 endorse（签署背书/支持）。签注通常有时间限制（如一年有效），过期前需重新申请。
 - **jeopardize** `[learning]` — 危及；使陷入危险 — collocations: jeopardize your status, jeopardize public safety, seriously jeopardize, jeopardize future prospects; note: 书面与正式语境高频及物动词，比 endanger 更侧重危及抽象事物（如机会、名誉、安全、身份）。雅思写作常用来替代 hurt 或 damage，例如 jeopardize economic stability。
+- **unauthorized employment** `[learning]` — 未经许可的工作 — collocations: engage in unauthorized employment, strictly prohibited unauthorized employment, avoid unauthorized employment, report unauthorized employment; note: 不可数法律术语，涵盖范围很广，不只指拿工资的全职工作，有时连未获批的自由职业或有报酬的线上项目也算在内。常见搭配 engage in unauthorized employment。
+- **waiver** `[learning]` — 豁免；放弃权利声明 — collocations: fee waiver, insurance waiver, sign a waiver, grant a waiver; note: 既可指免除某项义务或费用（fee waiver / insurance waiver），也可指签署“免责声明”（liability waiver）。注意动词拼写是 waive（有 i），名词是 waiver，不要写成 waver（动摇、犹豫）。
 - **liquid assets** `[learning]` — 流动资产 — collocations: sufficient liquid assets, readily available liquid assets, liquid assets requirement, total liquid assets; note: 金融与签证财务审核高频术语，通常用复数。指现金、活期存款、货币基金、可随时交易的股票等；反义概念是 illiquid assets / fixed assets（非流动资产/固定资产，如房产）。
 - **notarize** `[learning]` — 公证 — collocations: notarized copy, get a document notarized, notarized letter, notarize a signature; note: 美式拼写为 notarize，英式多为 notarise。常用于被动结构 have/get + 文件 + notarized（把文件公证）或 notarized copy（经公证的副本）。执行公证的人叫 notary public（公证员）。
+- **credential** `[learning]` — 学历证书；资质证明；证件 — collocations: foreign credentials, academic credentials, verify credentials, login credentials; note: 多用复数 credentials，泛指学历、执业资格证、记者证、乃至账号登录凭证（login credentials）。单数亦可用于学术语境（e.g. a teaching credential）。
 - **nonresident alien** `[learning]` — 非居民外国人（税务身份） — collocations: nonresident alien for tax purposes, nonresident alien tax return, file as a nonresident alien, qualify as a nonresident alien; note: 美国国税局（IRS）专用术语，常搭配 for tax purposes。虽然日常语境 alien 带有“外星人”或生硬感，但在移民与税法文书中属于标准中性措辞；对应词是 resident alien。
 - **withholding** `[learning]` — 预扣税款；扣缴 — collocations: tax withholding, federal withholding, withholding tax, adjust withholding; note: 财务与报税常见不可数名词（也可指单笔扣税额）。常用搭配 tax withholding / withholding rate / adjust withholding。动词原形 withhold（过去式 withheld）还可表示“隐瞒、拒绝给予”（withhold information）。
 - **contraband** `[learning]` — 违禁品；走私品 — collocations: seize contraband, smuggle contraband, contraband goods, confiscate contraband; note: 不可数名词，不可加 -s；比日常表达 prohibited items 语气更重，通常带有“非法、走私、被执法部门查扣”的含义。常作名词定语（contraband goods）并与 seize / smuggle 搭配。
+- **academic probation** `[learning]` — 学业警告；留校察看 — collocations: placed on academic probation, academic probation period, remove from probation, risk academic probation; note: 不可数名词，固定搭配 placed on academic probation（被给予学业警告）与 removed from probation。probation 在职场指“试用期”，在司法领域则指“缓刑”，需结合语境判断。
 - **reinstatement** `[learning]` — 恢复（原身份或职位） — collocations: apply for reinstatement, reinstatement of status, petition for reinstatement, grant reinstatement; note: 正式法律、职场与移民术语，不可数为主。常用搭配 apply for / petition for reinstatement、reinstatement of status / benefits。动词是 reinstate（e.g. reinstate a former employee 恢复原职）。
 - **change of status** `[learning]` — 身份变更 — collocations: apply for a change of status, change of status petition, pending change of status, approve a change of status; note: 移民法常用术语（常缩写 COS），一般指人在境内向移民局申请转换非移民身份（区别于 adjustment of status，后者特指申请绿卡即永久居民身份）。搭配 file for / request a change of status。
 - **lapse** `[learning]` — （身份、合同、保险等）失效，中断；一时疏忽 — collocations: let a policy lapse, lapse in coverage, lapse in judgment, status lapsed; note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。
@@ -61,11 +68,12 @@
 - **heatstroke** `[learning]` — 中暑；热射病 — collocations: prevent heatstroke, suffer from heatstroke, signs of heatstroke, risk of heatstroke; note: 不可数名词，属于最严重的高温急症，常伴有高烧和意识模糊；程度稍轻的先兆中暑称为 heat exhaustion。医学与公共卫生写作中常见搭配为 suffer from heatstroke 或 risk of heatstroke。
 - **repellent** `[learning]` — 驱虫剂；驱蚊剂；防水/排斥的 — collocations: insect repellent, mosquito repellent, apply repellent, water-repellent fabric; note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。
 
-### 校园学术 (11)
+### 校园学术 (12)
 
 - **interdisciplinary** `[learning]` — 跨学科的 — collocations: interdisciplinary research, interdisciplinary approach, interdisciplinary collaboration, interdisciplinary program; note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。
 - **stipend** `[learning]` — 津贴；生活补助；助研/助教工资 — collocations: monthly stipend, living stipend, generous stipend, receive a stipend; note: 多用于学术、实习或公职语境，指固定发给学生或研究员的生活补助，通常与 salary（全职高薪）和 scholarship（一次性学费减免奖学金）区分。常用搭配：monthly stipend、living stipend、receive a stipend。
 - **fellowship** `[learning]` — 研究型奖学金；院士资格；团体友谊 — collocations: graduate fellowship, competitive fellowship, research fellowship, award a fellowship; note: 在研究生申请语境中，fellowship 通常比普通 scholarship 含金量更高，往往不要求学生承担助教或实验室杂务即可领取津贴和学费减免。常见动词搭配：award / win / hold a fellowship。
+- **waive** `[learning]` — 免除；放弃（权利/费用） — collocations: waive the fee, waive a requirement, waive tuition, waive one's right; note: 正式行政及法律高频动词，千万别和拼写相近的 wave（挥手/波浪）混淆！常见宾语有 fee、tuition、requirement、right（waive the right to... 放弃权利）。其名词形式是 waiver（豁免书/免除）。
 - **plagiarism** `[learning]` — 抄袭 — collocations: commit plagiarism, accused of plagiarism, plagiarism detection, avoid plagiarism; note: 这是美国校园里很正式、严肃的学术用语（不是俚语），常见搭配有 commit plagiarism（犯抄袭行为）、be accused of plagiarism（被指控抄袭）和 plagiarism detection（查重，如用 Turnitin）。它通常是不可数名词，泛指时别加 a，也不能当动词用，动词是 plagiarize；另外，把自己旧论文重复交上去叫 self-plagiarism，同样违规。例：She was accused of plagiarism after submitting a paper that closely copied an online article without citing it — 她因提交的论文大段照抄网上文章且未注明出处而被指控抄袭。
 - **practicum** `[learning]` — 实践课；实习课程 — collocations: teaching practicum, clinical practicum, complete a practicum, supervised practicum; note: 北美及澳洲高等教育高频术语，多见于教育、社工、心理咨询、护理与数据科学项目。与纯打工性质的 internship 不同，practicum 通常是挂学分的正式必修课且有校内导师跟踪考评；复数常用 practicums 或 practica。
 - **finals week** `[learning]` — 期末周 — collocations: during finals week, survive finals week, finals week schedule, prepare for finals week; note: 北美校园最地道表达，多与介词 during 连用（during finals week），无须加定冠词 the。finals 在这里特指学期末综合考试（final exams），但在英国一些高校里 finals 可指毕业前的学位总考。
@@ -127,6 +135,7 @@
 - **stamina** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 耐力；持久力；体力 — note: 不可数名词，既指身体续航能力（physical stamina），也指脑力或意志持久力（mental stamina）。与侧重爆发力或肌肉力量的 strength、以及泛指综合体能的 fitness 不同，stamina 强调“撑得久”。常配动词 build、boost 或 lack。; mnemonic: 谐音“死待着哪（也不动）”，真有 stamina 的人哪怕长时间奔跑或加班也能稳稳扛住。
 - **repellent** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 驱虫剂；驱蚊剂；防水/排斥的 — note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。; mnemonic: re-（向后）+ pel（推，同 propel 推进）+ -ent（物），把蚊虫统统“往后推开”的喷雾。
 - **don't sweat it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 别放在心上；小事一桩 — note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。; mnemonic: sweat 本义是“出汗”，紧张焦急才会吓出一身冷汗；don't sweat it 就是拍拍你肩膀说“这点破事别紧张到冒汗，没事的”。
+- **I'm down** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 我愿意；我加入（口语/俚语） — note: 高频美式口语俚语，用来爽快答应提议，语气比 I agree 或 Yes, I'd like to 随意热情得多，适合朋友和熟人之间，正式场合应改用 I'd be happy to。后面接动作或名词要搭配介词 for，如 I'm down for sushi / I'm down to go；别和情绪低落的 I feel down 混淆，后者通常带有伤心难过的语境。; mnemonic: 过去人们把名字“写下来（write down）”报名参加活动，久而久之 I'm down 就演变成了“把我记上，算我一份”。
 - **jeopardize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 危及；使陷入危险 — note: 书面与正式语境高频及物动词，比 endanger 更侧重危及抽象事物（如机会、名誉、安全、身份）。雅思写作常用来替代 hurt 或 damage，例如 jeopardize economic stability。; mnemonic: 词源来自法语 jeu parti（“胜负对半的赌局”），把重要东西押上赌局就是“置于危险境地”（名词 jeopardy）。
 - **notarize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 公证 — note: 美式拼写为 notarize，英式多为 notarise。常用于被动结构 have/get + 文件 + notarized（把文件公证）或 notarized copy（经公证的副本）。执行公证的人叫 notary public（公证员）。; mnemonic: note（记录）+ -ary（人，notary 公证员）+ -ize（使……化）→ 请公证员“记录核实并盖章”，即公证。
 - **withholding** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 预扣税款；扣缴 — note: 财务与报税常见不可数名词（也可指单笔扣税额）。常用搭配 tax withholding / withholding rate / adjust withholding。动词原形 withhold（过去式 withheld）还可表示“隐瞒、拒绝给予”（withhold information）。; mnemonic: with-（向后、留住）+ hold（拿住）→ 发工资前先把税款“扣住留下来”交给税务局，而不是全数发给你。
@@ -156,6 +165,7 @@
 - [DUE SOON] **withholding** (入境与身份) — due `2026-12-22T20:13:47.613Z` — 预扣税款；扣缴
 - [DUE SOON] **phishing** (银行与税务) — due `2026-12-22T20:13:55.198Z` — 网络钓鱼诈骗
 - [DUE SOON] **no-show fee** (医疗与保险) — due `2026-12-22T20:14:23.037Z` — 爽约费；未如约就诊罚款
+- [DUE SOON] **I'm down** (俚语与口语) — due `2026-12-22T20:16:35.825Z` — 我愿意；我加入（口语/俚语）
 - [DUE SOON] **infestation** (租房流程) — due `2026-12-22T21:45:25.358Z` — 虫害；鼠患泛滥
 - [DUE SOON] **lapse** (入境与身份) — due `2026-12-22T23:44:23.542Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **tamper-evident** (入境与身份) — due `2026-12-22T23:58:56.695Z` — 防拆封的；拆封有痕的
@@ -173,6 +183,10 @@
 - [DUE SOON] **heatstroke** (日常生活) — due `2026-12-23T11:47:16.267Z` — 中暑；热射病
 - [DUE SOON] **odometer** (交通与买车) — due `2026-12-23T11:50:29.089Z` — 里程表
 - [DUE SOON] **occupancy** (租房生活) — due `2026-12-23T11:50:50.140Z` — 居住人数上限；入住率；占有
+- [DUE SOON] **travel endorsement** (入境与身份) — due `2026-12-23T11:51:30.615Z` — 旅行签注（I-20 等文件上的背书签字）
+- [DUE SOON] **credential** (入境与身份) — due `2026-12-23T11:51:55.919Z` — 学历证书；资质证明；证件
+- [DUE SOON] **academic probation** (入境与身份) — due `2026-12-23T11:52:17.973Z` — 学业警告；留校察看
+- [DUE SOON] **a fair amount of** (俚语与口语) — due `2026-12-23T11:52:50.199Z` — 相当数量的；不少
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
@@ -182,62 +196,62 @@
 
 ## Suggested Speaking Scenarios
 
-### 日常生活 Practice (`日常生活`)
-- **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.08
-- **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
-
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** jeopardize (weak/due), notarize (weak/due), withholding (weak/due), lapse (weak/due), tamper-evident (weak/due)
+
+### 日常生活 Practice (`日常生活`)
+- **Scenario:** Practical conversation set around 日常生活 topics.
+- **Target Difficulty:** Band 7.1
+- **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** no-show fee (weak/due), biopsy (weak/due), coinsurance (due), triage, dental insurance
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due)
+
+### 俚语与口语 Practice (`俚语与口语`)
+- **Scenario:** Practical conversation set around 俚语与口语 topics.
+- **Target Difficulty:** Band 7.1
+- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** chargeback (weak/due), phishing (weak/due), interest rate, ITIN
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** deliverable (weak/due), cross-functional (due), work authorization
-
-### 俚语与口语 Practice (`俚语与口语`)
-- **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.08
-- **Target Words:** don't sweat it (weak/due)
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** customs (due)
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.08
+- **Target Difficulty:** Band 7.1
 - **Target Words:** compiler

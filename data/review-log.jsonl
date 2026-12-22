@@ -1,23 +1,3 @@
-{"at":"2026-12-22T09:15:57.996Z","mode":"flip","result":"fuzzy","wordId":"532","word":"deliverable"}
-{"at":"2026-12-22T09:16:27.968Z","mode":"flip","result":"fuzzy","wordId":"246","word":"coinsurance"}
-{"at":"2026-12-22T09:37:27.380Z","mode":"flip","result":"unknown","wordId":"291","word":"salvage title"}
-{"at":"2026-12-22T09:44:24.349Z","mode":"flip","result":"fuzzy","wordId":"530","word":"cross-functional"}
-{"at":"2026-12-22T09:44:28.429Z","mode":"flip","result":"fuzzy","wordId":"55","word":"liquid assets"}
-{"at":"2026-12-22T09:44:43.498Z","mode":"flip","result":"fuzzy","wordId":"71","word":"reinstatement"}
-{"at":"2026-12-22T09:44:51.183Z","mode":"flip","result":"know","wordId":"96","word":"guarantor waiver fee"}
-{"at":"2026-12-22T11:00:47.979Z","mode":"flip","result":"unknown","wordId":"120","word":"infestation"}
-{"at":"2026-12-22T11:01:16.337Z","mode":"quiz","result":"know","wordId":"124","word":"habitable"}
-{"at":"2026-12-22T11:02:19.717Z","mode":"flip","result":"fuzzy","wordId":"130","word":"liability"}
-{"at":"2026-12-22T11:03:16.204Z","mode":"flip","result":"fuzzy","wordId":"130","word":"liability"}
-{"at":"2026-12-22T11:03:32.979Z","mode":"flip","result":"fuzzy","wordId":"131","word":"eviction"}
-{"at":"2026-12-22T11:04:45.206Z","mode":"flip","result":"unknown","wordId":"133","word":"concession"}
-{"at":"2026-12-22T11:05:04.146Z","mode":"flip","result":"know","wordId":"134","word":"pro-rated"}
-{"at":"2026-12-22T11:05:21.629Z","mode":"flip","result":"unknown","wordId":"138","word":"interdisciplinary"}
-{"at":"2026-12-22T11:05:31.412Z","mode":"flip","result":"know","wordId":"150","word":"stipend"}
-{"at":"2026-12-22T11:05:48.429Z","mode":"flip","result":"know","wordId":"151","word":"fellowship"}
-{"at":"2026-12-22T11:07:12.520Z","mode":"flip","result":"unknown","wordId":"78","word":"lapse"}
-{"at":"2026-12-22T11:08:00.888Z","mode":"flip","result":"know","wordId":"80","word":"tamper-evident"}
-{"at":"2026-12-22T11:08:08.096Z","mode":"flip","result":"know","wordId":"532","word":"deliverable"}
 {"at":"2026-12-22T11:08:14.979Z","mode":"flip","result":"know","wordId":"151","word":"fellowship"}
 {"at":"2026-12-22T11:08:23.404Z","mode":"flip","result":"unknown","wordId":"178","word":"practicum"}
 {"at":"2026-12-22T11:08:38.904Z","mode":"flip","result":"know","wordId":"184","word":"proctored exam"}
@@ -58,3 +38,23 @@
 {"at":"2026-12-22T11:50:29.089Z","mode":"flip","result":"fuzzy","wordId":"293","word":"odometer"}
 {"at":"2026-12-22T11:50:32.902Z","mode":"flip","result":"easy","wordId":"510","word":"work authorization"}
 {"at":"2026-12-22T11:50:50.140Z","mode":"flip","result":"fuzzy","wordId":"21","word":"occupancy"}
+{"at":"2026-12-22T11:51:30.615Z","mode":"flip","result":"fuzzy","wordId":"41","word":"travel endorsement"}
+{"at":"2026-12-22T11:51:33.751Z","mode":"flip","result":"easy","wordId":"47","word":"unauthorized employment"}
+{"at":"2026-12-22T11:51:39.403Z","mode":"flip","result":"easy","wordId":"50","word":"waiver"}
+{"at":"2026-12-22T11:51:55.919Z","mode":"flip","result":"fuzzy","wordId":"59","word":"credential"}
+{"at":"2026-12-22T11:52:17.973Z","mode":"flip","result":"fuzzy","wordId":"70","word":"academic probation"}
+{"at":"2026-12-22T11:52:19.579Z","mode":"flip","result":"easy","wordId":"153","word":"waive"}
+{"at":"2026-12-22T11:52:35.825Z","mode":"flip","result":"unknown","wordId":"397","word":"I'm down"}
+{"at":"2026-12-22T11:52:50.199Z","mode":"flip","result":"fuzzy","wordId":"403","word":"a fair amount of"}
+{"at":"2026-12-22T11:54:21.801Z","mode":"flip","result":"fuzzy","wordId":"404","word":"odds and ends"}
+{"at":"2026-12-22T11:54:32.519Z","mode":"flip","result":"unknown","wordId":"406","word":"on a side note"}
+{"at":"2026-12-22T11:54:41.340Z","mode":"flip","result":"fuzzy","wordId":"407","word":"to be fair"}
+{"at":"2026-12-22T11:54:54.405Z","mode":"flip","result":"fuzzy","wordId":"422","word":"get around to"}
+{"at":"2026-12-22T11:55:08.823Z","mode":"flip","result":"unknown","wordId":"426","word":"opt in"}
+{"at":"2026-12-22T11:55:24.010Z","mode":"flip","result":"unknown","wordId":"428","word":"swing by"}
+{"at":"2026-12-22T11:55:33.945Z","mode":"flip","result":"unknown","wordId":"429","word":"tag along"}
+{"at":"2026-12-22T11:55:44.147Z","mode":"flip","result":"unknown","wordId":"440","word":"wing it"}
+{"at":"2026-12-22T11:55:47.897Z","mode":"flip","result":"know","wordId":"452","word":"low-key"}
+{"at":"2026-12-22T11:55:49.484Z","mode":"flip","result":"know","wordId":"453","word":"high-key"}
+{"at":"2026-12-22T11:56:01.716Z","mode":"flip","result":"unknown","wordId":"458","word":"steal"}
+{"at":"2026-12-22T11:56:08.133Z","mode":"flip","result":"know","wordId":"463","word":"microcontroller"}
