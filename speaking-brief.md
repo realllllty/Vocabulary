@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T12:46:25.211Z`
+> Generated at: `2026-12-22T13:01:39.432Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.15
-- **Theta:** 0.7800000000000004
-- **Total Reviews:** 133
+- **Band:** 7.13
+- **Theta:** 0.7559999999999999
+- **Total Reviews:** 137
 - **Total Words:** 547
 - **Status Breakdown:** mastered 0 | familiar 2 | learning 94 | new 451
-- **Target Difficulty:** Band 7.15 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Target Difficulty:** Band 7.13 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -258,60 +258,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), opt in (weak/due), swing by (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** jeopardize (weak/due), notarize (weak/due), withholding (weak/due), lapse (weak/due), tamper-evident (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** deductible (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** chargeback (weak/due), overdraft (weak/due), phishing (weak/due), recurring charge (weak/due), interest rate
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due), moving violation (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** deliverable (weak/due), compensation (due), cross-functional (due), constructive criticism (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** schematic (weak/due), microcontroller, latency, compiler
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.15
+- **Target Difficulty:** Band 7.13
 - **Target Words:** customs (due)
