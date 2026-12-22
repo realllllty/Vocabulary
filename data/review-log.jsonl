@@ -1,17 +1,3 @@
-{"at":"2026-12-22T07:09:10.268Z","mode":"review","result":"unknown","wordId":"309","word":"comprehensive coverage"}
-{"at":"2026-12-22T07:12:28.127Z","mode":"review","result":"easy","wordId":"24","word":"vicinity"}
-{"at":"2026-12-22T07:12:43.538Z","mode":"review","result":"easy","wordId":"473","word":"compiler"}
-{"at":"2026-12-22T07:12:44.229Z","mode":"review","result":"easy","wordId":"118","word":"leak"}
-{"at":"2026-12-22T07:13:05.091Z","mode":"review","result":"easy","wordId":"183","word":"finals week"}
-{"at":"2026-12-22T07:14:08.330Z","mode":"review","result":"easy","wordId":"273","word":"dental insurance"}
-{"at":"2026-12-22T07:14:29.524Z","mode":"review","result":"easy","wordId":"82","word":"leasing office"}
-{"at":"2026-12-22T07:14:35.523Z","mode":"review","result":"easy","wordId":"171","word":"plagiarism"}
-{"at":"2026-12-22T07:14:39.525Z","mode":"review","result":"easy","wordId":"72","word":"change of status"}
-{"at":"2026-12-22T07:14:44.757Z","mode":"review","result":"easy","wordId":"264","word":"triage"}
-{"at":"2026-12-22T07:19:05.408Z","mode":"review","result":"easy","wordId":"279","word":"reimbursement"}
-{"at":"2026-12-22T08:02:59.129Z","mode":"flip","result":"unknown","wordId":"309","word":"comprehensive coverage"}
-{"at":"2026-12-22T08:03:07.896Z","mode":"flip","result":"know","wordId":"206","word":"interest rate"}
-{"at":"2026-12-22T08:48:05.699Z","mode":"flip","result":"know","wordId":"309","word":"comprehensive coverage"}
 {"at":"2026-12-22T08:48:18.085Z","mode":"flip","result":"know","wordId":"64","word":"contraband"}
 {"at":"2026-12-22T08:48:42.443Z","mode":"flip","result":"unknown","wordId":"80","word":"tamper-evident"}
 {"at":"2026-12-22T08:48:46.455Z","mode":"flip","result":"know","wordId":"33","word":"deferral"}
@@ -55,3 +41,20 @@
 {"at":"2026-12-22T11:36:22.251Z","mode":"flip","result":"know","wordId":"134","word":"pro-rated"}
 {"at":"2026-12-22T11:40:37.358Z","mode":"flip","result":"fuzzy","wordId":"120","word":"infestation"}
 {"at":"2026-12-22T11:40:46.193Z","mode":"flip","result":"fuzzy","wordId":"124","word":"habitable"}
+{"at":"2026-12-22T11:42:28.253Z","mode":"flip","result":"know","wordId":"130","word":"liability"}
+{"at":"2026-12-22T11:43:04.411Z","mode":"flip","result":"fuzzy","wordId":"131","word":"eviction"}
+{"at":"2026-12-22T11:43:09.512Z","mode":"flip","result":"know","wordId":"133","word":"concession"}
+{"at":"2026-12-22T11:43:22.775Z","mode":"flip","result":"know","wordId":"134","word":"pro-rated"}
+{"at":"2026-12-22T11:43:35.311Z","mode":"flip","result":"fuzzy","wordId":"138","word":"interdisciplinary"}
+{"at":"2026-12-22T11:43:38.128Z","mode":"flip","result":"fuzzy","wordId":"150","word":"stipend"}
+{"at":"2026-12-22T11:43:39.761Z","mode":"flip","result":"fuzzy","wordId":"151","word":"fellowship"}
+{"at":"2026-12-22T11:44:23.542Z","mode":"flip","result":"fuzzy","wordId":"78","word":"lapse"}
+{"at":"2026-12-22T11:44:32.695Z","mode":"quiz","result":"fuzzy","wordId":"80","word":"tamper-evident"}
+{"at":"2026-12-22T11:44:38.662Z","mode":"flip","result":"know","wordId":"532","word":"deliverable"}
+{"at":"2026-12-22T11:45:02.544Z","mode":"flip","result":"fuzzy","wordId":"178","word":"practicum"}
+{"at":"2026-12-22T11:45:16.362Z","mode":"flip","result":"easy","wordId":"184","word":"proctored exam"}
+{"at":"2026-12-22T11:45:19.833Z","mode":"flip","result":"know","wordId":"193","word":"regalia"}
+{"at":"2026-12-22T11:45:45.250Z","mode":"flip","result":"unknown","wordId":"199","word":"chargeback"}
+{"at":"2026-12-22T11:46:15.050Z","mode":"flip","result":"unknown","wordId":"361","word":"savory"}
+{"at":"2026-12-22T11:46:24.361Z","mode":"flip","result":"unknown","wordId":"363","word":"perishable"}
+{"at":"2026-12-22T11:46:34.493Z","mode":"flip","result":"unknown","wordId":"365","word":"malfunction"}
