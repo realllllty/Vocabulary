@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T12:11:47.903Z`
+> Generated at: `2026-12-22T12:46:25.211Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.17
-- **Theta:** 0.8039999999999999
-- **Total Reviews:** 128
+- **Band:** 7.15
+- **Theta:** 0.7800000000000004
+- **Total Reviews:** 133
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 93 | new 452
-- **Target Difficulty:** Band 7.17 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 94 | new 451
+- **Target Difficulty:** Band 7.15 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -103,13 +103,14 @@
 - **thesis** `[learning]` — 学位论文；论点 — collocations: master's thesis, thesis defense, thesis statement, thesis option; note: 复数是不规则的 theses /ˈθiːsiːz/，写作中切勿写成 thesises。美式语境下 master's thesis 指硕士论文，doctoral dissertation 指博士论文；而在写作课里 thesis statement 指文章的核心论点句。
 - **census date** `[learning]` — 学籍普查日（学分锁定日） — collocations: on the census date, official census date, drop before the census date, census date deadline; note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。
 
-### 求职与实习 (5)
+### 求职与实习 (6)
 
 - **work authorization** `[learning]` — 合法工作许可 — collocations: valid work authorization, obtain work authorization, proof of work authorization, require work authorization; note: 美式职场与招聘表格中的高频不可数名词（英式多用 work permit）。常见句型为 have / hold / obtain work authorization，在网申问题里常与 sponsorship 并列出现；指代具体实体证件卡片时美国官方称为 EAD (Employment Authorization Document)。
 - **compensation** `[learning]` — 薪酬总包；报酬 — collocations: total compensation, compensation package, competitive compensation, equity compensation; note: 不可数名词，在求职语境下指包含底薪、奖金、股票和福利的整体回报，比 salary 含义更广，口语常简写为 comp 或 TC（total compensation）。另外在法律和日常语境中它也可表示“赔偿金”（compensation for damages/loss），需结合语境判断。
 - **employment verification** `[learning]` — 雇佣/入职背景核查 — collocations: conduct employment verification, employment verification letter, pass employment verification, employment verification process; note: 不可数名词，属于 background check（背景调查）中的核心环节，专门核实前雇主、职称、任职起止时间及离职原因。常见搭配为 conduct / complete / pass employment verification，与 criminal background check（无犯罪记录核查）有所区分。
 - **cross-functional** `[learning]` — 跨职能的；跨部门协作的 — collocations: cross-functional team, cross-functional collaboration, cross-functional project, cross-functional alignment; note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。
 - **deliverable** `[learning]` — 交付物；阶段性成果 — collocations: key deliverables, project deliverable, concrete deliverable, deliverable timeline; note: 商务及项目管理语境下常作可数名词（多用复数 deliverables），也可作形容词（意为“可交付的”）。注意它指具体可验收的文档、原型或代码成果，而不是笼统的 effort 或 work；常用搭配有 meet / submit / define deliverables。
+- **constructive criticism** `[learning]` — 建设性批评；有价值的改进建议 — collocations: offer constructive criticism, accept constructive criticism, welcome constructive criticism, give constructive criticism; note: 不可数名词，切勿误加不定冠词（不能说 a constructive criticism，若指一条具体建议可用 a piece of constructive criticism）。与 destructive criticism（恶意/破坏性指责）相对，常见动词搭配为 give / offer / accept / respond to constructive criticism。
 
 ### 租房流程 (9)
 
@@ -245,6 +246,7 @@
 - [DUE SOON] **moving violation** (交通与买车) — due `2026-12-23T12:01:55.646Z` — 动态交通违章（影响扣分/保费）
 - [DUE SOON] **compensation** (求职与实习) — due `2026-12-23T12:02:17.366Z` — 薪酬总包；报酬
 - [DUE SOON] **schematic** (计算机工程) — due `2026-12-23T12:02:33.100Z` — 原理图；电路图
+- [DUE SOON] **constructive criticism** (求职与实习) — due `2026-12-23T12:43:26.055Z` — 建设性批评；有价值的改进建议
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
@@ -256,60 +258,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), opt in (weak/due), swing by (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** jeopardize (weak/due), notarize (weak/due), withholding (weak/due), lapse (weak/due), tamper-evident (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** deductible (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** chargeback (weak/due), overdraft (weak/due), phishing (weak/due), recurring charge (weak/due), interest rate
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due), moving violation (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.17
-- **Target Words:** deliverable (weak/due), compensation (due), cross-functional (due), work authorization, employment verification
+- **Target Difficulty:** Band 7.15
+- **Target Words:** deliverable (weak/due), compensation (due), cross-functional (due), constructive criticism (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** schematic (weak/due), microcontroller, latency, compiler
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.17
+- **Target Difficulty:** Band 7.15
 - **Target Words:** customs (due)
