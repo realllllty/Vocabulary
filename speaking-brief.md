@@ -1,25 +1,28 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T13:36:42.971Z`
+> Generated at: `2026-12-22T13:42:07.803Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.43
-- **Theta:** 1.1159999999999997
-- **Total Reviews:** 150
+- **Band:** 7.34
+- **Theta:** 1.0079999999999998
+- **Total Reviews:** 162
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 98 | new 447
-- **Target Difficulty:** Band 7.43 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 108 | new 437
+- **Target Difficulty:** Band 7.34 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
-### 交通与买车 (4)
+### 交通与买车 (7)
 
 - **salvage title** `[learning]` — 报废/事故车 title — collocations: salvage title vehicle, buy a salvage title car, rebuilt or salvage title, salvage title history; note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。
+- **lien** `[learning]` — 留置权（贷款未清） — collocations: hold a lien on, pay off a lien, lien release, free of liens; note: 法律与金融正式用词，发音 /liːn/ 不要误读成 /laɪən/。介词固定用 on（a lien on the car/title）；还清车贷后银行会出具 lien release（解除留置权证明），简称 lienholder 就是债权方。
 - **odometer** `[learning]` — 里程表 — collocations: odometer reading, odometer rollback, digital odometer, check the odometer; note: 注意区分 odometer（累计总里程表）和 speedometer（实时车速表）以及 trip meter（单次小计里程表）。描述仪表读数常用动词 read（The odometer reads...），调表欺诈叫 odometer rollback/tampering。
 - **comprehensive coverage** `[learning]` — 综合险（盗窃冰雹等） — collocations: comprehensive coverage claim, carry comprehensive coverage, comprehensive coverage deductible, drop comprehensive coverage; note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。
+- **hydroplane** `[learning]` — （雨天轮胎）水滑打滑 — collocations: begin to hydroplane, risk of hydroplaning, hydroplane on wet roads, hydroplane in heavy rain; note: 美式英语常用动词 hydroplane，英式英语多叫 aquaplane。常用语境是雨天高速行驶、轮胎花纹磨平或经过积水（standing water）；遇到水滑时不要猛踩刹车，应松开油门稳住方向盘。
 - **moving violation** `[learning]` — 动态交通违章（影响扣分/保费） — collocations: commit a moving violation, minor moving violation, record of moving violations, moving violation ticket; note: 美国交规和车险里的核心分类，专门用来和静态违章（如超时停车 parking ticket、车灯不亮 equipment violation）区分。它往往导致驾照扣分（points）和保费上涨，常搭配 commit、be cited for 或 dismiss a moving violation。
+- **impound** `[learning]` — 扣押（车辆） — collocations: impound a vehicle, get impounded, impound lot, impound fee; note: 正式法律与执法用词，常见于被动语态（get/be impounded），被扣车辆停放的场地叫 impound lot（扣车场）。除扣押车辆外，还可用于官方扣押违禁物品、文件或资产，注意不要和 impose（强加）混淆。
 
 ### 俚语与口语 (14)
 
@@ -80,8 +83,9 @@
 
 - **customs** `[learning]` — 海关 — collocations: go through customs, clear customs, customs declaration, customs officer; note: 表示“海关”时必须用复数形式 customs，且常不加冠词（go through customs / clear customs）；但搭配动词作主语时通常视为单数或整体（Customs inspects bags）。注意与 immigration（边检/移民局，查人）区分，customs 主要查物。
 
-### 日常生活 (7)
+### 日常生活 (8)
 
+- **gratuity** `[learning]` — 小费；赏金（正式/账单用语） — collocations: automatic gratuity, gratuity included, leave a gratuity, suggested gratuity; note: 属于正式书面语，最常见于餐厅账单、酒店服务或雇佣合同里，口语日常还是用 tip。常见用法为 gratuity included（已含小费）或 automatic gratuity（自动加收的服务费），一般按不可数或单数名词使用。
 - **savory** `[learning]` — 咸香可口的；鲜美的 — collocations: savory flavor, savory snacks, savory dishes, sweet and savory; note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。
 - **perishable** `[learning]` — 易腐烂的（食品）；易变质物品 — collocations: perishable goods, perishable items, non-perishable food, store perishables; note: 常用搭配 perishable goods / items / food；反义词是 non-perishable（耐储存的，如罐头、意面，常见于捐赠指南）。作名词时几乎总是用复数 perishables，指所有需要冷链保存的鲜货。
 - **malfunction** `[learning]` — （机器/设备等）出故障；失灵 — collocations: mechanical malfunction, technical malfunction, suffer a malfunction, malfunction suddenly; note: 比口语里的 break down 或 stop working 更正式精准，广泛用于电器说明书、航空安全与雅思科技话题写作。作动词是不及物动词（The sensor malfunctioned），不能用于被动语态；作名词常搭配 experience 或 suffer。
@@ -105,9 +109,10 @@
 - **thesis** `[learning]` — 学位论文；论点 — collocations: master's thesis, thesis defense, thesis statement, thesis option; note: 复数是不规则的 theses /ˈθiːsiːz/，写作中切勿写成 thesises。美式语境下 master's thesis 指硕士论文，doctoral dissertation 指博士论文；而在写作课里 thesis statement 指文章的核心论点句。
 - **census date** `[learning]` — 学籍普查日（学分锁定日） — collocations: on the census date, official census date, drop before the census date, census date deadline; note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。
 
-### 求职与实习 (6)
+### 求职与实习 (7)
 
 - **work authorization** `[learning]` — 合法工作许可 — collocations: valid work authorization, obtain work authorization, proof of work authorization, require work authorization; note: 美式职场与招聘表格中的高频不可数名词（英式多用 work permit）。常见句型为 have / hold / obtain work authorization，在网申问题里常与 sponsorship 并列出现；指代具体实体证件卡片时美国官方称为 EAD (Employment Authorization Document)。
+- **curriculum vitae** `[learning]` — 学术履历；详尽个人简历（CV） — collocations: submit a curriculum vitae, updated curriculum vitae, detailed curriculum vitae, attached curriculum vitae; note: 正式书面语，日常常缩写为 CV，复数形式为 curricula vitae（极少数也用 curriculum vitaes）。在北美，CV 专指学术、科研或医疗领域不限页数的详尽履历，与企业求职常用的一页 résumé 严格区分；在英国和欧洲，CV 则泛指所有求职简历。
 - **compensation** `[learning]` — 薪酬总包；报酬 — collocations: total compensation, compensation package, competitive compensation, equity compensation; note: 不可数名词，在求职语境下指包含底薪、奖金、股票和福利的整体回报，比 salary 含义更广，口语常简写为 comp 或 TC（total compensation）。另外在法律和日常语境中它也可表示“赔偿金”（compensation for damages/loss），需结合语境判断。
 - **employment verification** `[learning]` — 雇佣/入职背景核查 — collocations: conduct employment verification, employment verification letter, pass employment verification, employment verification process; note: 不可数名词，属于 background check（背景调查）中的核心环节，专门核实前雇主、职称、任职起止时间及离职原因。常见搭配为 conduct / complete / pass employment verification，与 criminal background check（无犯罪记录核查）有所区分。
 - **cross-functional** `[learning]` — 跨职能的；跨部门协作的 — collocations: cross-functional team, cross-functional collaboration, cross-functional project, cross-functional alignment; note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。
@@ -132,12 +137,17 @@
 - **occupancy** `[learning]` — 居住人数上限；入住率；占有 — collocations: maximum occupancy, occupancy rate, double occupancy, occupancy limit; note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。
 - **vicinity** `[learning]` — 附近；周边地区 — collocations: in the vicinity, immediate vicinity, in the vicinity of, surrounding vicinity; note: 比 nearby / around 略正式，常用于租房说明、新闻和正式公告。固定介词搭配是 in the vicinity (of + 地点)，也可作粗略数量表达“大约”（in the vicinity of $500）。
 
-### 计算机工程 (4)
+### 计算机工程 (9)
 
 - **microcontroller** `[learning]` — 微控制器；单片机 — collocations: 8-bit microcontroller, low-power microcontroller, program a microcontroller, microcontroller unit (MCU); note: 工程中常缩写作 MCU。注意区分 microcontroller（集成内存与 I/O，用于控制）和 microprocessor（纯处理器，需外接内存/芯片组，用于通用计算）。
 - **schematic** `[learning]` — 原理图；电路图 — collocations: circuit schematic, schematic diagram, schematic capture, read a schematic; note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。
 - **latency** `[learning]` — 延迟；潜伏期 — collocations: low latency, network latency, tail latency, reduce latency; note: 通常作不可数名词，常与 low / high / tail / round-trip 连用；复数 latencies 仅在统计多组延迟指标时偶见。注意区分 latency（单次请求的响应耗时）和 throughput（单位时间处理的请求总量）。
+- **throughput** `[learning]` — 吞吐量 — collocations: peak throughput, high throughput, maximum throughput, boost throughput; note: 不可数名词，多用于网络、CPU 流水线、存储及后端服务性能评测。切勿将其与 bandwidth 混为一谈：bandwidth 是理论最大容量，而 throughput 是实际有效达成的数据率。
 - **compiler** `[learning]` — 编译器 — collocations: compiler error, compiler optimization, cross-compiler, compiler warning; note: 可数名词，常与 interpreter（解释器）对比：compiler 在运行前整体翻译成目标代码，interpreter 边读边执行。谈编译报错常用 the compiler throws/flags an error or warning，注意介词搭配 compiler flag（编译选项）。
+- **concurrency** `[learning]` — 并发；并发性 — collocations: high concurrency, concurrency control, concurrency model, concurrency bug; note: 不可数名词，形容词为 concurrent。经典辨析：concurrency（并发，指逻辑上同时处理多件事的结构）不同于 parallelism（并行，指物理上同一瞬间利用多核同时执行多件事）。
+- **race condition** `[learning]` — 竞态条件 — collocations: avoid a race condition, subtle race condition, trigger a race condition, prevent race conditions; note: 可数名词短语，常与 trigger / introduce / eliminate / prevent 连用。与 data race（数据竞争）略作区分：data race 专指无同步的并发内存读写（其中至少一次是写），而 race condition 范围更广，指任何依赖时序的错误。
+- **schema** `[learning]` — 数据库模式；结构定义 — collocations: database schema, schema migration, schema validation, JSON schema; note: 可数名词，复数形式既可以是 schemas（工程里最常见）也可以是 schemata（偏向语言学/哲学等学术语境）。在软件工程中多指数据库表结构（database schema）或 API/JSON 校验规范；与 instance（具体数据实例）相对。
+- **overfitting** `[learning]` — 过拟合 — collocations: prevent overfitting, severe overfitting, reduce overfitting, prone to overfitting; note: 不可数名词，动词为 overfit（overfit / overfitted），介词常接 to（overfit to the training data）；反义词是 underfitting（欠拟合）。写作中描述防范措施常用 mitigate / prevent overfitting。
 
 ### 银行与税务 (8)
 
@@ -166,6 +176,7 @@
 - **strep throat** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 链球菌性咽喉炎 — note: 北美日常和门诊极其常用的病名，通常作不可数名词，前不加冠词（have strep throat / test positive for strep）。和普通病毒引起的 sore throat（喉咙痛）不同，strep throat 是细菌感染，需要咽拭子（throat swab）确诊并用抗生素治疗。; mnemonic: strep 是 streptococcus（链球菌）的简称——细菌像一串珠链一样卡在 throat（喉咙）里发炎作祟，痛得吞口水像吞刀片。
 - **no-show fee** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 爽约费；未如约就诊罚款 — note: 在欧美诊所、牙科、理发店和餐厅预订政策中都很常见，注意 no-show 作定语带连字符（也可作名词指“爽约者”）。常见搭配有 charge/impose/waive a no-show fee；且医保几乎从不报销这类违约罚金，必须自付。; mnemonic: no-show 字面就是“没露面”的人——你约好了医生却放了鸽子，空出的诊室座位白白浪费，账单上就冒出一笔 no-show fee。
 - **salvage title** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 报废/事故车 title — note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。; mnemonic: salvage 本意是“海难打捞、抢救残骸”；想象一辆撞毁或泡水的车被拖回来“抢救拼装”，它的产权证上就被盖了 salvage 这个红章。
+- **gratuity** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 小费；赏金（正式/账单用语） — note: 属于正式书面语，最常见于餐厅账单、酒店服务或雇佣合同里，口语日常还是用 tip。常见用法为 gratuity included（已含小费）或 automatic gratuity（自动加收的服务费），一般按不可数或单数名词使用。; mnemonic: 和 gratis（免费的）、grateful（感激的）同源，核心含义都是“出于谢意额外给的钱”。
 - **savory** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 咸香可口的；鲜美的 — note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。; mnemonic: 和 savor（细细品尝）同源——值得慢嚼细品的咸鲜好味道。
 - **perishable** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 易腐烂的（食品）；易变质物品 — note: 常用搭配 perishable goods / items / food；反义词是 non-perishable（耐储存的，如罐头、意面，常见于捐赠指南）。作名词时几乎总是用复数 perishables，指所有需要冷链保存的鲜货。; mnemonic: perish（消亡、腐坏）+ -able（易于……的），放两天就“死掉变坏”的生鲜食物。
 - **malfunction** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — （机器/设备等）出故障；失灵 — note: 比口语里的 break down 或 stop working 更正式精准，广泛用于电器说明书、航空安全与雅思科技话题写作。作动词是不及物动词（The sensor malfunctioned），不能用于被动语态；作名词常搭配 experience 或 suffer。; mnemonic: mal-（坏、不良，如 malware 恶意软件）+ function（功能），功能变“坏”就是失灵出故障。
@@ -189,6 +200,7 @@
 - **interdisciplinary** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 1) — 跨学科的 — note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。; mnemonic: inter-（在……之间）+ discipline（学科）+ -ary（形容词）：在不同学科的高墙之间打通走廊，就是“跨学科的”。
 - **practicum** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 1) — 实践课；实习课程 — note: 北美及澳洲高等教育高频术语，多见于教育、社工、心理咨询、护理与数据科学项目。与纯打工性质的 internship 不同，practicum 通常是挂学分的正式必修课且有校内导师跟踪考评；复数常用 practicums 或 practica。; mnemonic: 核心一眼可见是 practice（实践）+ 拉丁语词尾 -um：把课本理论直接拖到真实教室、医院或公司里“练真格”的那门课。
 - **census date** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 0.8) — 学籍普查日（学分锁定日） — note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。; mnemonic: census 原指“人口普查”：学校在这一天给全校学生的选课名单“查户口”拍照存档，过这天退课就会留下记录。
+- **cross-functional** (category: 求职与实习, lapses: 0, wrong: 1, correct: 0, stability: 1) — 跨职能的；跨部门协作的 — note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。; mnemonic: cross-（横跨）+ functional（各部门职能）→ 横着把研发、产品、法务、市场串成一条线的协作队。
 - **regalia** (category: 校园学术, lapses: 0, wrong: 1, correct: 1, stability: 3) — 学位服 — note: 美国高校的正式通知中常用 academic/graduation regalia 指学位帽、学位袍、垂布等整套装备，日常口语则多说 cap and gown。它通常作不可数集合名词，不说 a regalia 或 regalias，常与 wear、rent、purchase 搭配。例如：All master's candidates are required to wear regalia at commencement（所有硕士学位候选人参加毕业典礼时都必须穿学位服）。; mnemonic: 把 regalia 拆成 regal（王室的）+ ia，读音记作“瑞盖利亚”：想象五月毕业典礼上你像女王加冕，披学位袍、戴方帽、挂垂布，热得只想典礼后直奔海滩——这整套隆重行头就是 regalia。
 - **antihistamine** (category: 医疗与保险, lapses: 0, wrong: 1, correct: 1, stability: 3) — 抗组胺药；抗过敏药 — note: 既可数也可不可数，指缓解花粉症、荨麻疹或蚊虫叮咬等过敏反应的常见药物（如氯雷他定、西替利嗪）。药房选购时常见区分是 drowsy/first-generation（易嗜睡）与 non-drowsy antihistamine（无嗜睡），搭配动词用 take。; mnemonic: anti-（对抗）+ histamine（组胺，让你狂打喷嚏、起风团的捣蛋分子）——过敏是组胺在身体里拉警报，antihistamine 就是去把它关掉的“静音键”。
 - **concession** (category: 租房流程, lapses: 0, wrong: 1, correct: 2, stability: 4.6) — 优惠让步；免租优惠 — note: 在北美租房广告中，concession 专指“免一个月房租”“减免停车费”等签约促销让步（rent concession）；在政治、辩论和 IELTS 写作里则指“观点或条件上的让步”，搭配 make a concession (to someone)。另外复数 concessions 在影院或体育馆里可指“小吃贩卖亭”，注意靠语境区分。; mnemonic: con-（共同）+ cess（让步、退走，同 recede/proceed）+ -ion：双方谈判拉锯时，一方主动往后退一步，把甜头让到你手里。
@@ -227,6 +239,7 @@
 - [DUE SOON] **strep throat** (医疗与保险) — due `2026-12-22T20:24:57.735Z` — 链球菌性咽喉炎
 - [DUE SOON] **infestation** (租房流程) — due `2026-12-22T21:45:25.358Z` — 虫害；鼠患泛滥
 - [DUE SOON] **beneficiary** (银行与税务) — due `2026-12-22T21:52:13.961Z` — 受益人；收款人
+- [DUE SOON] **gratuity** (日常生活) — due `2026-12-22T21:55:09.331Z` — 小费；赏金（正式/账单用语）
 - [DUE SOON] **lapse** (入境与身份) — due `2026-12-22T23:44:23.542Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **tamper-evident** (入境与身份) — due `2026-12-22T23:58:56.695Z` — 防拆封的；拆封有痕的
 - [DUE SOON] **census date** (校园学术) — due `2026-12-23T02:06:17.947Z` — 学籍普查日（学分锁定日）
@@ -257,6 +270,11 @@
 - [DUE SOON] **schematic** (计算机工程) — due `2026-12-23T12:02:33.100Z` — 原理图；电路图
 - [DUE SOON] **affidavit** (入境与身份) — due `2026-12-23T13:27:50.959Z` — 宣誓书；书面证词
 - [DUE SOON] **reconcile** (银行与税务) — due `2026-12-23T13:28:19.281Z` — 核对账目；对账
+- [DUE SOON] **lien** (交通与买车) — due `2026-12-23T13:30:02.038Z` — 留置权（贷款未清）
+- [DUE SOON] **hydroplane** (交通与买车) — due `2026-12-23T13:30:57.494Z` — （雨天轮胎）水滑打滑
+- [DUE SOON] **throughput** (计算机工程) — due `2026-12-23T13:31:16.099Z` — 吞吐量
+- [DUE SOON] **impound** (交通与买车) — due `2026-12-23T13:37:11.862Z` — 扣押（车辆）
+- [DUE SOON] **curriculum vitae** (求职与实习) — due `2026-12-23T13:37:39.616Z` — 学术履历；详尽个人简历（CV）
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
@@ -269,60 +287,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.34
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), opt in (weak/due), swing by (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.34
 - **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), withholding (weak/due), lapse (weak/due)
-
-### 医疗与保险 Practice (`医疗与保险`)
-- **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** deductible (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
+- **Target Difficulty:** Band 7.34
+- **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
+
+### 医疗与保险 Practice (`医疗与保险`)
+- **Scenario:** Practical conversation set around 医疗与保险 topics.
+- **Target Difficulty:** Band 7.34
+- **Target Words:** deductible (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.34
 - **Target Words:** chargeback (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due), recurring charge (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.34
 - **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
-
-### 租房流程 Practice (`租房流程`)
-- **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
-
-### 求职与实习 Practice (`求职与实习`)
-- **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** deliverable (weak/due), constructive criticism (weak/due), compensation (due), cross-functional (due), work authorization
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due), moving violation (due)
+- **Target Difficulty:** Band 7.34
+- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), lien (due), odometer (due), hydroplane (due)
+
+### 求职与实习 Practice (`求职与实习`)
+- **Scenario:** Practical conversation set around 求职与实习 topics.
+- **Target Difficulty:** Band 7.34
+- **Target Words:** cross-functional (weak/due), deliverable (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due)
+
+### 租房流程 Practice (`租房流程`)
+- **Scenario:** Practical conversation set around 租房流程 topics.
+- **Target Difficulty:** Band 7.34
+- **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.43
-- **Target Words:** schematic (weak/due), microcontroller, latency, compiler
+- **Target Difficulty:** Band 7.34
+- **Target Words:** schematic (weak/due), throughput (due), microcontroller, latency, compiler
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.34
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.43
+- **Target Difficulty:** Band 7.34
 - **Target Words:** customs (due)

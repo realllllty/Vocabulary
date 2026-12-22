@@ -1,15 +1,3 @@
-{"at":"2026-12-22T11:50:32.902Z","mode":"flip","result":"easy","wordId":"510","word":"work authorization"}
-{"at":"2026-12-22T11:50:50.140Z","mode":"flip","result":"fuzzy","wordId":"21","word":"occupancy"}
-{"at":"2026-12-22T11:51:30.615Z","mode":"flip","result":"fuzzy","wordId":"41","word":"travel endorsement"}
-{"at":"2026-12-22T11:51:33.751Z","mode":"flip","result":"easy","wordId":"47","word":"unauthorized employment"}
-{"at":"2026-12-22T11:51:39.403Z","mode":"flip","result":"easy","wordId":"50","word":"waiver"}
-{"at":"2026-12-22T11:51:55.919Z","mode":"flip","result":"fuzzy","wordId":"59","word":"credential"}
-{"at":"2026-12-22T11:52:17.973Z","mode":"flip","result":"fuzzy","wordId":"70","word":"academic probation"}
-{"at":"2026-12-22T11:52:19.579Z","mode":"flip","result":"easy","wordId":"153","word":"waive"}
-{"at":"2026-12-22T11:52:35.825Z","mode":"flip","result":"unknown","wordId":"397","word":"I'm down"}
-{"at":"2026-12-22T11:52:50.199Z","mode":"flip","result":"fuzzy","wordId":"403","word":"a fair amount of"}
-{"at":"2026-12-22T11:54:21.801Z","mode":"flip","result":"fuzzy","wordId":"404","word":"odds and ends"}
-{"at":"2026-12-22T11:54:32.519Z","mode":"flip","result":"unknown","wordId":"406","word":"on a side note"}
 {"at":"2026-12-22T11:54:41.340Z","mode":"flip","result":"fuzzy","wordId":"407","word":"to be fair"}
 {"at":"2026-12-22T11:54:54.405Z","mode":"flip","result":"fuzzy","wordId":"422","word":"get around to"}
 {"at":"2026-12-22T11:55:08.823Z","mode":"flip","result":"unknown","wordId":"426","word":"opt in"}
@@ -58,3 +46,15 @@
 {"at":"2026-12-22T13:31:22.281Z","mode":"flip","result":"easy","wordId":"487","word":"race condition"}
 {"at":"2026-12-22T13:31:24.053Z","mode":"flip","result":"easy","wordId":"490","word":"schema"}
 {"at":"2026-12-22T13:31:32.918Z","mode":"flip","result":"easy","wordId":"498","word":"overfitting"}
+{"at":"2026-12-22T13:37:11.862Z","mode":"flip","result":"fuzzy","wordId":"330","word":"impound"}
+{"at":"2026-12-22T13:37:39.616Z","mode":"flip","result":"fuzzy","wordId":"513","word":"curriculum vitae"}
+{"at":"2026-12-22T13:38:23.993Z","mode":"flip","result":"fuzzy","wordId":"291","word":"salvage title"}
+{"at":"2026-12-22T13:38:32.159Z","mode":"quiz","result":"fuzzy","wordId":"246","word":"coinsurance"}
+{"at":"2026-12-22T13:38:52.816Z","mode":"quiz","result":"unknown","wordId":"530","word":"cross-functional"}
+{"at":"2026-12-22T13:38:57.116Z","mode":"quiz","result":"know","wordId":"55","word":"liquid assets"}
+{"at":"2026-12-22T13:39:21.651Z","mode":"flip","result":"fuzzy","wordId":"71","word":"reinstatement"}
+{"at":"2026-12-22T13:39:42.137Z","mode":"flip","result":"fuzzy","wordId":"128","word":"escrow"}
+{"at":"2026-12-22T13:39:50.506Z","mode":"flip","result":"unknown","wordId":"155","word":"bursar"}
+{"at":"2026-12-22T13:40:10.842Z","mode":"flip","result":"unknown","wordId":"167","word":"matriculation"}
+{"at":"2026-12-22T13:40:37.099Z","mode":"flip","result":"unknown","wordId":"180","word":"colloquium"}
+{"at":"2026-12-22T13:41:15.287Z","mode":"flip","result":"unknown","wordId":"185","word":"extenuating circumstances"}
