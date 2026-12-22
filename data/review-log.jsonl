@@ -1,14 +1,3 @@
-{"at":"2026-12-22T11:08:14.979Z","mode":"flip","result":"know","wordId":"151","word":"fellowship"}
-{"at":"2026-12-22T11:08:23.404Z","mode":"flip","result":"unknown","wordId":"178","word":"practicum"}
-{"at":"2026-12-22T11:08:38.904Z","mode":"flip","result":"know","wordId":"184","word":"proctored exam"}
-{"at":"2026-12-22T11:09:01.713Z","mode":"flip","result":"unknown","wordId":"193","word":"regalia"}
-{"at":"2026-12-22T11:34:53.118Z","mode":"flip","result":"fuzzy","wordId":"133","word":"concession"}
-{"at":"2026-12-22T11:36:11.019Z","mode":"flip","result":"know","wordId":"133","word":"concession"}
-{"at":"2026-12-22T11:36:22.251Z","mode":"flip","result":"know","wordId":"134","word":"pro-rated"}
-{"at":"2026-12-22T11:40:37.358Z","mode":"flip","result":"fuzzy","wordId":"120","word":"infestation"}
-{"at":"2026-12-22T11:40:46.193Z","mode":"flip","result":"fuzzy","wordId":"124","word":"habitable"}
-{"at":"2026-12-22T11:42:28.253Z","mode":"flip","result":"know","wordId":"130","word":"liability"}
-{"at":"2026-12-22T11:43:04.411Z","mode":"flip","result":"fuzzy","wordId":"131","word":"eviction"}
 {"at":"2026-12-22T11:43:09.512Z","mode":"flip","result":"know","wordId":"133","word":"concession"}
 {"at":"2026-12-22T11:43:22.775Z","mode":"flip","result":"know","wordId":"134","word":"pro-rated"}
 {"at":"2026-12-22T11:43:35.311Z","mode":"flip","result":"fuzzy","wordId":"138","word":"interdisciplinary"}
@@ -58,3 +47,14 @@
 {"at":"2026-12-22T11:55:49.484Z","mode":"flip","result":"know","wordId":"453","word":"high-key"}
 {"at":"2026-12-22T11:56:01.716Z","mode":"flip","result":"unknown","wordId":"458","word":"steal"}
 {"at":"2026-12-22T11:56:08.133Z","mode":"flip","result":"know","wordId":"463","word":"microcontroller"}
+{"at":"2026-12-22T11:57:25.307Z","mode":"flip","result":"unknown","wordId":"465","word":"schematic"}
+{"at":"2026-12-22T11:59:52.492Z","mode":"flip","result":"know","wordId":"66","word":"tuberculosis screening"}
+{"at":"2026-12-22T11:59:56.023Z","mode":"flip","result":"easy","wordId":"76","word":"administrative processing"}
+{"at":"2026-12-22T12:00:01.642Z","mode":"flip","result":"unknown","wordId":"216","word":"overdraft"}
+{"at":"2026-12-22T12:00:06.561Z","mode":"flip","result":"unknown","wordId":"239","word":"recurring charge"}
+{"at":"2026-12-22T12:00:22.629Z","mode":"flip","result":"unknown","wordId":"244","word":"deductible"}
+{"at":"2026-12-22T12:00:27.095Z","mode":"flip","result":"easy","wordId":"249","word":"out-of-network"}
+{"at":"2026-12-22T12:00:39.099Z","mode":"flip","result":"unknown","wordId":"257","word":"over-the-counter"}
+{"at":"2026-12-22T12:00:57.735Z","mode":"flip","result":"unknown","wordId":"265","word":"strep throat"}
+{"at":"2026-12-22T12:01:05.820Z","mode":"flip","result":"fuzzy","wordId":"276","word":"telehealth"}
+{"at":"2026-12-22T12:01:12.654Z","mode":"flip","result":"fuzzy","wordId":"281","word":"pre-existing condition"}

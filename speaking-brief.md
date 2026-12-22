@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T11:57:32.450Z`
+> Generated at: `2026-12-22T12:02:24.488Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.1
-- **Theta:** 0.7199999999999995
-- **Total Reviews:** 112
+- **Band:** 7.05
+- **Theta:** 0.6599999999999998
+- **Total Reviews:** 123
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 66 | new 479
-- **Target Difficulty:** Band 7.1 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 79 | new 466
+- **Target Difficulty:** Band 7.05 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -20,11 +20,22 @@
 - **odometer** `[learning]` — 里程表 — collocations: odometer reading, odometer rollback, digital odometer, check the odometer; note: 注意区分 odometer（累计总里程表）和 speedometer（实时车速表）以及 trip meter（单次小计里程表）。描述仪表读数常用动词 read（The odometer reads...），调表欺诈叫 odometer rollback/tampering。
 - **comprehensive coverage** `[learning]` — 综合险（盗窃冰雹等） — collocations: comprehensive coverage claim, carry comprehensive coverage, comprehensive coverage deductible, drop comprehensive coverage; note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。
 
-### 俚语与口语 (3)
+### 俚语与口语 (14)
 
 - **don't sweat it** `[learning]` — 别放在心上；小事一桩 — collocations: don't sweat it, don't sweat the small stuff, don't sweat the details, no need to sweat it; note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。
 - **I'm down** `[learning]` — 我愿意；我加入（口语/俚语） — collocations: I'm down for that, totally down to go, I'm down if you are, down for whatever; note: 高频美式口语俚语，用来爽快答应提议，语气比 I agree 或 Yes, I'd like to 随意热情得多，适合朋友和熟人之间，正式场合应改用 I'd be happy to。后面接动作或名词要搭配介词 for，如 I'm down for sushi / I'm down to go；别和情绪低落的 I feel down 混淆，后者通常带有伤心难过的语境。
 - **a fair amount of** `[learning]` — 相当数量的；不少 — collocations: a fair amount of time, a fair amount of effort, a fair amount of work, a fair amount of research; note: 比 a lot of 更克制得体，雅思口语、写作和职场邮件都能用，属于自然的中性偏正式表达。语法上只能接不可数名词（如 time、effort、money、criticism），接复数可数名词要换成 a fair number of。若想表达“相当多但并非海量”，它比 a huge amount of 听起来更客观、更有分寸感。
+- **odds and ends** `[learning]` — 零碎杂物 — collocations: pack up odds and ends, drawer full of odds and ends, pick up a few odds and ends, household odds and ends; note: 比笼统的 stuff 生动具体得多，专指各种零星、不配套的小物件或小事务，语气自然偏口语或新闻叙述，适合雅思口语描述搬家、收拾房间等话题。固定复数形式，不拆开单用，也不能说 an odd and end。连读时 and 常弱读为 /ən/，听起来像“奥兹恩恩兹”。
+- **on a side note** `[learning]` — 顺带一提；题外话 — collocations: on a side note, just on a side note, as a quick side note, on a lighter side note; note: 比 by the way 更精致、更有条理，常见于职场邮件、演示汇报以及自然流畅的口语中，用来礼貌地插入补充信息而不打断主话题。固定搭配介词 on，不要误说 in a side note 或 at a side note；也可说 as a side note。插入后通常用逗号隔开，语气比 off-topic 柔和，暗示内容多少还算相关。
+- **to be fair** `[learning]` — 说句公道话；平心而论 — collocations: to be fair to someone, to be perfectly fair, to be fair though, well, to be fair; note: 非常高频的英语母语话语标记，在雅思口语 Part 3 表达平衡观点时尤为加分，能帮你自然地从批评过渡到客观肯定或补充背景。正式学术写作中可替换为 to be objective 或 in fairness。常放在句首或转折词 but/though 之后，后面接逗号；别错用成 to be fairly。
+- **get around to** `[learning]` — 终于抽空做 — collocations: finally get around to, never get around to, get around to doing it, when I get around to it; note: 美式口语中极传神，专门用来表达“本来一直拖着没顾上，现在总算挤出时间去做”，多与 finally、never 或 eventually 搭配。最大的语法陷阱是这里的 to 是介词，后面必须接名词或动名词 doing（get around to replying），绝对不能接动词原形 reply。也可说 get round to（英式更常见）。
+- **opt in** `[learning]` — 选择加入；主动参加 — collocations: opt in to notifications, choose to opt in, opt-in feature, opt in or opt out; note: 比 sign up 更强调“经过自主选择、知情同意地加入”，在互联网产品、隐私协议、职场福利及新闻中高频出现。作不及物动词可单独用，接具体项目时需加介词 to 或 for（opt in to text alerts）；对应反义词为 opt out (of sth.)。语气中性偏正式，口语和书面语都得体。
+- **swing by** `[learning]` — 顺路去；顺道拜访 — collocations: swing by later, swing by the store, swing by my place, swing by to grab; note: 地道的美式口语，专指“顺便、短暂地绕去某地或找某人”，语气比 visit 轻松太多，暗含“不耽误太久、不必大费周章”的体贴感。后面可直接接地点（swing by the store），也可接人（swing by my place）；正式邮件中建议改用 stop by 或 drop by（或更正式的 visit）。注意这里不要加介词 at。
+- **tag along** `[learning]` — 跟着一起去；蹭着去 — collocations: mind if I tag along, tag along with friends, ask to tag along, happy to tag along; note: 亲切生动的美式口语，用来礼貌地请求加入别人既定的出行，或轻快地形容某人随行，带有“顺便跟着、不喧宾夺主”的意味。通常不及物使用，后面接“跟谁”需加介词 with（tag along with us），接目的可用 to（tag along to the concert）。正式场合宜用 join 或 accompany。
+- **wing it** `[learning]` — 即兴发挥；临场应付 — collocations: just wing it, have to wing it, wing the presentation, wing it without notes; note: 高频且生动的英语习语，指事先毫无准备、全靠临场反应顶过去，常见搭配是 just wing it 或 wing a presentation。语气偏口语且常带点无奈或自嘲，正式汇报里应换用 improvise 或 speak extemporaneously。注意这里 it 为固定虚指宾语，一般不能省略；也可把 it 换成具体活动名词，如 wing the speech。
+- **low-key** `[learning]` — 低调的；有点 — collocations: keep it low-key, a low-key gathering, low-key excited, low-key event; note: 它有两种截然不同的用法和语体：作“低调的、朴素的”（a low-key wedding）是标准中性词，新闻与正式写作都能用；作副词表示“有点儿、悄悄地”（I low-key love this song）则是年轻人的网络/口语俚语，不可写进正式文章。拼写常见带连字符的 low-key 或合写 lowkey。
+- **high-key** `[learning]` — 非常；明摆着 — collocations: high-key need, high-key obsessed, high-key excited, high-key stressed; note: 纯正的年轻人口语及社交媒体俚语，用来坦荡甚至略带夸张地表达“真的很……、明摆着……”，千万别用于学术写作或商务邮件（正式语境用 genuinely、definitely 或 strongly）。在句子里通常放在动词或形容词之前，与 low-key 形成鲜明对照。注意它作副词时没有 -ly 后缀。
+- **steal** `[learning]` — 超值好货；捡了大便宜（口语） — collocations: an absolute steal, a steal at that price, total steal, such a steal; note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。
 
 ### 入境与身份 (16)
 
@@ -107,8 +118,10 @@
 - **occupancy** `[learning]` — 居住人数上限；入住率；占有 — collocations: maximum occupancy, occupancy rate, double occupancy, occupancy limit; note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。
 - **vicinity** `[learning]` — 附近；周边地区 — collocations: in the vicinity, immediate vicinity, in the vicinity of, surrounding vicinity; note: 比 nearby / around 略正式，常用于租房说明、新闻和正式公告。固定介词搭配是 in the vicinity (of + 地点)，也可作粗略数量表达“大约”（in the vicinity of $500）。
 
-### 计算机工程 (1)
+### 计算机工程 (3)
 
+- **microcontroller** `[learning]` — 微控制器；单片机 — collocations: 8-bit microcontroller, low-power microcontroller, program a microcontroller, microcontroller unit (MCU); note: 工程中常缩写作 MCU。注意区分 microcontroller（集成内存与 I/O，用于控制）和 microprocessor（纯处理器，需外接内存/芯片组，用于通用计算）。
+- **schematic** `[learning]` — 原理图；电路图 — collocations: circuit schematic, schematic diagram, schematic capture, read a schematic; note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。
 - **compiler** `[learning]` — 编译器 — collocations: compiler error, compiler optimization, cross-compiler, compiler warning; note: 可数名词，常与 interpreter（解释器）对比：compiler 在运行前整体翻译成目标代码，interpreter 边读边执行。谈编译报错常用 the compiler throws/flags an error or warning，注意介词搭配 compiler flag（编译选项）。
 
 ### 银行与税务 (4)
@@ -136,7 +149,14 @@
 - **repellent** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 驱虫剂；驱蚊剂；防水/排斥的 — note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。; mnemonic: re-（向后）+ pel（推，同 propel 推进）+ -ent（物），把蚊虫统统“往后推开”的喷雾。
 - **don't sweat it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 别放在心上；小事一桩 — note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。; mnemonic: sweat 本义是“出汗”，紧张焦急才会吓出一身冷汗；don't sweat it 就是拍拍你肩膀说“这点破事别紧张到冒汗，没事的”。
 - **I'm down** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 我愿意；我加入（口语/俚语） — note: 高频美式口语俚语，用来爽快答应提议，语气比 I agree 或 Yes, I'd like to 随意热情得多，适合朋友和熟人之间，正式场合应改用 I'd be happy to。后面接动作或名词要搭配介词 for，如 I'm down for sushi / I'm down to go；别和情绪低落的 I feel down 混淆，后者通常带有伤心难过的语境。; mnemonic: 过去人们把名字“写下来（write down）”报名参加活动，久而久之 I'm down 就演变成了“把我记上，算我一份”。
+- **on a side note** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 顺带一提；题外话 — note: 比 by the way 更精致、更有条理，常见于职场邮件、演示汇报以及自然流畅的口语中，用来礼貌地插入补充信息而不打断主话题。固定搭配介词 on，不要误说 in a side note 或 at a side note；也可说 as a side note。插入后通常用逗号隔开，语气比 off-topic 柔和，暗示内容多少还算相关。; mnemonic: 想象在一份正式会议纪要的“侧边（side）”贴了一张黄色便利贴（note），正文谈完后顺手补一句相关但不是主线的小提醒。
+- **opt in** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 选择加入；主动参加 — note: 比 sign up 更强调“经过自主选择、知情同意地加入”，在互联网产品、隐私协议、职场福利及新闻中高频出现。作不及物动词可单独用，接具体项目时需加介词 to 或 for（opt in to text alerts）；对应反义词为 opt out (of sth.)。语气中性偏正式，口语和书面语都得体。; mnemonic: opt 来自 option（选择），in 是“进来”——主动勾选那个小方框把自己放进名单里，反义词 opt out 就是主动退出。
+- **swing by** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 顺路去；顺道拜访 — note: 地道的美式口语，专指“顺便、短暂地绕去某地或找某人”，语气比 visit 轻松太多，暗含“不耽误太久、不必大费周章”的体贴感。后面可直接接地点（swing by the store），也可接人（swing by my place）；正式邮件中建议改用 stop by 或 drop by（或更正式的 visit）。注意这里不要加介词 at。; mnemonic: swing 是秋千顺势“荡过去”，by 是“经过旁边”——就像走主路时像摆钟一样轻巧地往旁边一拐，停两分钟办完事就走。
+- **tag along** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 跟着一起去；蹭着去 — note: 亲切生动的美式口语，用来礼貌地请求加入别人既定的出行，或轻快地形容某人随行，带有“顺便跟着、不喧宾夺主”的意味。通常不及物使用，后面接“跟谁”需加介词 with（tag along with us），接目的可用 to（tag along to the concert）。正式场合宜用 join 或 accompany。; mnemonic: 想象一只挂在行李箱拉链上的小吊牌（tag），主人去哪儿，它就在后面一晃一晃地一路跟着（along）。
+- **wing it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 即兴发挥；临场应付 — note: 高频且生动的英语习语，指事先毫无准备、全靠临场反应顶过去，常见搭配是 just wing it 或 wing a presentation。语气偏口语且常带点无奈或自嘲，正式汇报里应换用 improvise 或 speak extemporaneously。注意这里 it 为固定虚指宾语，一般不能省略；也可把 it 换成具体活动名词，如 wing the speech。; mnemonic: 来自戏剧舞台：演员没背熟台词，只好躲在侧幕“边翼（wings）”偷听提词，硬着头皮上台临场胡侃圆场。
+- **steal** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 超值好货；捡了大便宜（口语） — note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。; mnemonic: 东西便宜到离谱，买回家心里暗爽得像“白偷（steal）”来的一样——没花几个钱却抱回宝贝。
 - **jeopardize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 危及；使陷入危险 — note: 书面与正式语境高频及物动词，比 endanger 更侧重危及抽象事物（如机会、名誉、安全、身份）。雅思写作常用来替代 hurt 或 damage，例如 jeopardize economic stability。; mnemonic: 词源来自法语 jeu parti（“胜负对半的赌局”），把重要东西押上赌局就是“置于危险境地”（名词 jeopardy）。
+- **schematic** (category: 计算机工程, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 原理图；电路图 — note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。; mnemonic: schema（方案/框架）+ -tic——把密密麻麻的连线抽离成清晰易读的“逻辑图解”，看它比盯着裸板顺线轻松得多。
 - **notarize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 公证 — note: 美式拼写为 notarize，英式多为 notarise。常用于被动结构 have/get + 文件 + notarized（把文件公证）或 notarized copy（经公证的副本）。执行公证的人叫 notary public（公证员）。; mnemonic: note（记录）+ -ary（人，notary 公证员）+ -ize（使……化）→ 请公证员“记录核实并盖章”，即公证。
 - **withholding** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 预扣税款；扣缴 — note: 财务与报税常见不可数名词（也可指单笔扣税额）。常用搭配 tax withholding / withholding rate / adjust withholding。动词原形 withhold（过去式 withheld）还可表示“隐瞒、拒绝给予”（withhold information）。; mnemonic: with-（向后、留住）+ hold（拿住）→ 发工资前先把税款“扣住留下来”交给税务局，而不是全数发给你。
 - **biopsy** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 1, stability: 1) — 活组织检查；活检 — note: 正式且常见的医学名词，复数为 biopsies，动词化说法在日常也偶见，但更标准的是 perform/do/order a biopsy（医生做/开活检）和 undergo/have a biopsy（病人接受活检）。常搭配具体部位或方式，如 skin/needle/liver biopsy。; mnemonic: bio-（生命、活体）+ -opsy（看，同 autopsy 尸检）——autopsy 是看逝者，biopsy 则是从活体取一小块组织放到显微镜下“看个究竟”。
@@ -166,6 +186,13 @@
 - [DUE SOON] **phishing** (银行与税务) — due `2026-12-22T20:13:55.198Z` — 网络钓鱼诈骗
 - [DUE SOON] **no-show fee** (医疗与保险) — due `2026-12-22T20:14:23.037Z` — 爽约费；未如约就诊罚款
 - [DUE SOON] **I'm down** (俚语与口语) — due `2026-12-22T20:16:35.825Z` — 我愿意；我加入（口语/俚语）
+- [DUE SOON] **on a side note** (俚语与口语) — due `2026-12-22T20:18:32.519Z` — 顺带一提；题外话
+- [DUE SOON] **opt in** (俚语与口语) — due `2026-12-22T20:19:08.823Z` — 选择加入；主动参加
+- [DUE SOON] **swing by** (俚语与口语) — due `2026-12-22T20:19:24.010Z` — 顺路去；顺道拜访
+- [DUE SOON] **tag along** (俚语与口语) — due `2026-12-22T20:19:33.945Z` — 跟着一起去；蹭着去
+- [DUE SOON] **wing it** (俚语与口语) — due `2026-12-22T20:19:44.147Z` — 即兴发挥；临场应付
+- [DUE SOON] **steal** (俚语与口语) — due `2026-12-22T20:20:01.716Z` — 超值好货；捡了大便宜（口语）
+- [DUE SOON] **schematic** (计算机工程) — due `2026-12-22T20:21:25.307Z` — 原理图；电路图
 - [DUE SOON] **infestation** (租房流程) — due `2026-12-22T21:45:25.358Z` — 虫害；鼠患泛滥
 - [DUE SOON] **lapse** (入境与身份) — due `2026-12-22T23:44:23.542Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **tamper-evident** (入境与身份) — due `2026-12-22T23:58:56.695Z` — 防拆封的；拆封有痕的
@@ -187,6 +214,9 @@
 - [DUE SOON] **credential** (入境与身份) — due `2026-12-23T11:51:55.919Z` — 学历证书；资质证明；证件
 - [DUE SOON] **academic probation** (入境与身份) — due `2026-12-23T11:52:17.973Z` — 学业警告；留校察看
 - [DUE SOON] **a fair amount of** (俚语与口语) — due `2026-12-23T11:52:50.199Z` — 相当数量的；不少
+- [DUE SOON] **odds and ends** (俚语与口语) — due `2026-12-23T11:54:21.801Z` — 零碎杂物
+- [DUE SOON] **to be fair** (俚语与口语) — due `2026-12-23T11:54:41.340Z` — 说句公道话；平心而论
+- [DUE SOON] **get around to** (俚语与口语) — due `2026-12-23T11:54:54.405Z` — 终于抽空做
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
@@ -196,62 +226,62 @@
 
 ## Suggested Speaking Scenarios
 
+### 俚语与口语 Practice (`俚语与口语`)
+- **Scenario:** Practical conversation set around 俚语与口语 topics.
+- **Target Difficulty:** Band 7.05
+- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), opt in (weak/due), swing by (weak/due)
+
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** jeopardize (weak/due), notarize (weak/due), withholding (weak/due), lapse (weak/due), tamper-evident (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** no-show fee (weak/due), biopsy (weak/due), coinsurance (due), triage, dental insurance
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due)
-
-### 俚语与口语 Practice (`俚语与口语`)
-- **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.1
-- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** chargeback (weak/due), phishing (weak/due), interest rate, ITIN
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** deliverable (weak/due), cross-functional (due), work authorization
+
+### 计算机工程 Practice (`计算机工程`)
+- **Scenario:** Practical conversation set around 计算机工程 topics.
+- **Target Difficulty:** Band 7.05
+- **Target Words:** schematic (weak/due), microcontroller, compiler
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.1
+- **Target Difficulty:** Band 7.05
 - **Target Words:** customs (due)
-
-### 计算机工程 Practice (`计算机工程`)
-- **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.1
-- **Target Words:** compiler
