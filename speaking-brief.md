@@ -1,24 +1,25 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T12:02:24.488Z`
+> Generated at: `2026-12-22T12:11:47.903Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.05
-- **Theta:** 0.6599999999999998
-- **Total Reviews:** 123
+- **Band:** 7.17
+- **Theta:** 0.8039999999999999
+- **Total Reviews:** 128
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 79 | new 466
-- **Target Difficulty:** Band 7.05 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 93 | new 452
+- **Target Difficulty:** Band 7.17 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
-### 交通与买车 (3)
+### 交通与买车 (4)
 
 - **salvage title** `[learning]` — 报废/事故车 title — collocations: salvage title vehicle, buy a salvage title car, rebuilt or salvage title, salvage title history; note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。
 - **odometer** `[learning]` — 里程表 — collocations: odometer reading, odometer rollback, digital odometer, check the odometer; note: 注意区分 odometer（累计总里程表）和 speedometer（实时车速表）以及 trip meter（单次小计里程表）。描述仪表读数常用动词 read（The odometer reads...），调表欺诈叫 odometer rollback/tampering。
 - **comprehensive coverage** `[learning]` — 综合险（盗窃冰雹等） — collocations: comprehensive coverage claim, carry comprehensive coverage, comprehensive coverage deductible, drop comprehensive coverage; note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。
+- **moving violation** `[learning]` — 动态交通违章（影响扣分/保费） — collocations: commit a moving violation, minor moving violation, record of moving violations, moving violation ticket; note: 美国交规和车险里的核心分类，专门用来和静态违章（如超时停车 parking ticket、车灯不亮 equipment violation）区分。它往往导致驾照扣分（points）和保费上涨，常搭配 commit、be cited for 或 dismiss a moving violation。
 
 ### 俚语与口语 (14)
 
@@ -37,7 +38,7 @@
 - **high-key** `[learning]` — 非常；明摆着 — collocations: high-key need, high-key obsessed, high-key excited, high-key stressed; note: 纯正的年轻人口语及社交媒体俚语，用来坦荡甚至略带夸张地表达“真的很……、明摆着……”，千万别用于学术写作或商务邮件（正式语境用 genuinely、definitely 或 strongly）。在句子里通常放在动词或形容词之前，与 low-key 形成鲜明对照。注意它作副词时没有 -ly 后缀。
 - **steal** `[learning]` — 超值好货；捡了大便宜（口语） — collocations: an absolute steal, a steal at that price, total steal, such a steal; note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。
 
-### 入境与身份 (16)
+### 入境与身份 (18)
 
 - **duration of status** `[learning]` — 身份有效期（I-94 上标注为 D/S） — collocations: admitted for duration of status, duration of status rule, maintain duration of status, duration of status notation; note: 美国移民记录常用术语（缩写 D/S），一般不加冠词（admitted for duration of status）。注意与 visa validity（签证贴纸有效期）区分：D/S 决定的是你在境内能合法停留多久，而非能否重新入境。
 - **travel endorsement** `[learning]` — 旅行签注（I-20 等文件上的背书签字） — collocations: valid travel endorsement, request a travel endorsement, signed travel endorsement, I-20 travel endorsement; note: 留学生常用术语，也常叫 travel signature。动词形式为 endorse（签署背书/支持）。签注通常有时间限制（如一年有效），过期前需重新申请。
@@ -50,20 +51,28 @@
 - **nonresident alien** `[learning]` — 非居民外国人（税务身份） — collocations: nonresident alien for tax purposes, nonresident alien tax return, file as a nonresident alien, qualify as a nonresident alien; note: 美国国税局（IRS）专用术语，常搭配 for tax purposes。虽然日常语境 alien 带有“外星人”或生硬感，但在移民与税法文书中属于标准中性措辞；对应词是 resident alien。
 - **withholding** `[learning]` — 预扣税款；扣缴 — collocations: tax withholding, federal withholding, withholding tax, adjust withholding; note: 财务与报税常见不可数名词（也可指单笔扣税额）。常用搭配 tax withholding / withholding rate / adjust withholding。动词原形 withhold（过去式 withheld）还可表示“隐瞒、拒绝给予”（withhold information）。
 - **contraband** `[learning]` — 违禁品；走私品 — collocations: seize contraband, smuggle contraband, contraband goods, confiscate contraband; note: 不可数名词，不可加 -s；比日常表达 prohibited items 语气更重，通常带有“非法、走私、被执法部门查扣”的含义。常作名词定语（contraband goods）并与 seize / smuggle 搭配。
+- **tuberculosis screening** `[learning]` — 结核筛查 — collocations: complete tuberculosis screening, mandatory TB screening, routine screening, negative screening result; note: 医疗与移民场景高频短语，实际口语和表格中几乎都会简称为 TB screening 或 TB test。screening 作名词还可广泛用于癌症早筛、机场安检（security screening）和简历初筛。
 - **academic probation** `[learning]` — 学业警告；留校察看 — collocations: placed on academic probation, academic probation period, remove from probation, risk academic probation; note: 不可数名词，固定搭配 placed on academic probation（被给予学业警告）与 removed from probation。probation 在职场指“试用期”，在司法领域则指“缓刑”，需结合语境判断。
 - **reinstatement** `[learning]` — 恢复（原身份或职位） — collocations: apply for reinstatement, reinstatement of status, petition for reinstatement, grant reinstatement; note: 正式法律、职场与移民术语，不可数为主。常用搭配 apply for / petition for reinstatement、reinstatement of status / benefits。动词是 reinstate（e.g. reinstate a former employee 恢复原职）。
 - **change of status** `[learning]` — 身份变更 — collocations: apply for a change of status, change of status petition, pending change of status, approve a change of status; note: 移民法常用术语（常缩写 COS），一般指人在境内向移民局申请转换非移民身份（区别于 adjustment of status，后者特指申请绿卡即永久居民身份）。搭配 file for / request a change of status。
+- **administrative processing** `[learning]` — 行政审查（签证核查） — collocations: undergo administrative processing, under administrative processing, delayed by administrative processing, clear administrative processing; note: 不可数名词，外交与签证官方术语（留学圈俗称 check）。典型搭配 placed in / undergo administrative processing。语气比 investigation 柔和得多，指背景、专业或安全方面的例行复核。
 - **lapse** `[learning]` — （身份、合同、保险等）失效，中断；一时疏忽 — collocations: let a policy lapse, lapse in coverage, lapse in judgment, status lapsed; note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。
 - **tamper-evident** `[learning]` — 防拆封的；拆封有痕的 — collocations: tamper-evident envelope, tamper-evident seal, tamper-evident packaging, tamper-evident tape; note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。
 
-### 医疗与保险 (6)
+### 医疗与保险 (12)
 
+- **deductible** `[learning]` — 免赔额；自付额 — collocations: annual deductible, meet the deductible, high-deductible plan, deductible amount; note: 在美国医保中 deductible 作可数名词指“免赔额”（英式车险、旅游险常称 excess）。地道动词搭配是 meet/reach/satisfy the deductible（达到/自付满免赔额），而不是 finish the deductible；另外它作形容词意为“可抵税的”（tax-deductible）。
 - **coinsurance** `[learning]` — 共同保险（按比例分担） — collocations: coinsurance rate, 20% coinsurance, coinsurance payment, subject to coinsurance; note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。
+- **out-of-network** `[learning]` — 保险网络外的 — collocations: out-of-network provider, out-of-network charges, out-of-network deductible, out-of-network care; note: 这是美国医保的正式术语，但在日常聊天、医院前台和保险文件里都很常用，常搭配 out-of-network provider/doctor/hospital 与 out-of-network costs/charges，反义词是 in-network。作定语时保留连字符，作表语时通常写 out of network，并常补上 for my plan，因为同一家医院对不同保险计划可能一内一外；例：That hospital is out of network for my plan, so I went somewhere else（那家医院不在我这个保险计划的网络内，所以我去了别家）。
+- **over-the-counter** `[learning]` — 非处方的（OTC） — collocations: over-the-counter medication, over-the-counter painkillers, available over the counter, over-the-counter remedy; note: 在美国口语、药房标识和保险文件里都常用，口语中常缩写为 OTC，常搭配 over-the-counter meds、allergy medicine、sleep aids，语域中性而非俚语。作定语放在名词前要带连字符，作状语则写 available over the counter（无需处方即可购买）；它与 prescription-only（仅凭处方）相对，且多数保险通常不报销这类药。例如：My doctor suggested trying an over-the-counter antihistamine for my seasonal allergies first（医生建议我先试试非处方抗组胺药来缓解季节性过敏）。
 - **triage** `[learning]` — 分诊；按轻重缓急排序处理 — collocations: triage nurse, emergency triage, triage patients, triage system; note: 最初是战地和急诊医学术语，如今在职场项目管理、客服工单和软件缺陷排查中也极高频，表示“资源有限时按紧迫程度排优先级”。作名词通常不可数（triage nurse / undergo triage）；作动词可直接接宾语（triage incoming patients / triage bug reports）。
+- **strep throat** `[learning]` — 链球菌性咽喉炎 — collocations: test positive for strep throat, treat strep throat, strep throat symptoms, rapid strep test; note: 北美日常和门诊极其常用的病名，通常作不可数名词，前不加冠词（have strep throat / test positive for strep）。和普通病毒引起的 sore throat（喉咙痛）不同，strep throat 是细菌感染，需要咽拭子（throat swab）确诊并用抗生素治疗。
 - **no-show fee** `[learning]` — 爽约费；未如约就诊罚款 — collocations: charge a no-show fee, waive the no-show fee, avoid a no-show fee, no-show fee policy; note: 在欧美诊所、牙科、理发店和餐厅预订政策中都很常见，注意 no-show 作定语带连字符（也可作名词指“爽约者”）。常见搭配有 charge/impose/waive a no-show fee；且医保几乎从不报销这类违约罚金，必须自付。
 - **biopsy** `[learning]` — 活组织检查；活检 — collocations: perform a biopsy, undergo a biopsy, biopsy results, needle biopsy; note: 正式且常见的医学名词，复数为 biopsies，动词化说法在日常也偶见，但更标准的是 perform/do/order a biopsy（医生做/开活检）和 undergo/have a biopsy（病人接受活检）。常搭配具体部位或方式，如 skin/needle/liver biopsy。
 - **dental insurance** `[learning]` — 牙科保险 — collocations: dental insurance plan, routine dental care, major dental work, accept dental insurance; note: 美国保险体系中牙科（dental）、眼科（vision）通常与普通医保（medical/health）分开投保，因此常说 dental insurance is separate。它也是不可数名词，一份牙险叫 a dental plan/policy，常覆盖洗牙（cleanings）、补牙（fillings）和根管治疗（root canals）。
+- **telehealth** `[learning]` — 远程医疗；线上问诊 — collocations: telehealth visit, telehealth appointment, telehealth services, offer telehealth; note: 现代医疗与医保政策中的高频词，作不可数名词使用（常作定语：telehealth visit/appointment/services）。注意与 telemedicine（远程诊疗）的细微差别：telemedicine 偏重医生直接诊断开药等临床服务，telehealth 范围更广，还涵盖远程健康教育、随访监测和心理咨询。
 - **reimbursement** `[learning]` — 报销；偿还 — collocations: submit a claim for reimbursement, full reimbursement, partial reimbursement, reimbursement process; note: 这是保险公司、学校和雇主文件中的正式书面词，常见搭配有 submit a claim for reimbursement（提交报销申请）和 receive full/partial reimbursement for medical expenses（获得医疗费用的全额/部分报销）；日常口语更常说 get reimbursed 或 get my money back。注意 reimbursement 是名词，不能说 I want to reimbursement，动词应说 reimburse someone for something。例句：I received partial reimbursement for my urgent care visit after submitting the receipts.（提交收据后，我收到了紧急护理就诊的部分报销款。）
+- **pre-existing condition** `[learning]` — 既往病史；投保前已有的疾病 — collocations: exclude pre-existing conditions, waiting period for pre-existing conditions, cover pre-existing conditions, undisclosed pre-existing condition; note: 北美医保合同中的正式高频短语，通常作可数名词，注意 pre- 和 existing 之间的连字符。condition 在医疗语境下常温和地指代“慢性病、健康状况”（如 a heart condition），比 disease 更委婉；搭配常见 waiting period for / coverage for pre-existing conditions。
 
 ### 抵达出行 (1)
 
@@ -94,9 +103,11 @@
 - **thesis** `[learning]` — 学位论文；论点 — collocations: master's thesis, thesis defense, thesis statement, thesis option; note: 复数是不规则的 theses /ˈθiːsiːz/，写作中切勿写成 thesises。美式语境下 master's thesis 指硕士论文，doctoral dissertation 指博士论文；而在写作课里 thesis statement 指文章的核心论点句。
 - **census date** `[learning]` — 学籍普查日（学分锁定日） — collocations: on the census date, official census date, drop before the census date, census date deadline; note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。
 
-### 求职与实习 (3)
+### 求职与实习 (5)
 
 - **work authorization** `[learning]` — 合法工作许可 — collocations: valid work authorization, obtain work authorization, proof of work authorization, require work authorization; note: 美式职场与招聘表格中的高频不可数名词（英式多用 work permit）。常见句型为 have / hold / obtain work authorization，在网申问题里常与 sponsorship 并列出现；指代具体实体证件卡片时美国官方称为 EAD (Employment Authorization Document)。
+- **compensation** `[learning]` — 薪酬总包；报酬 — collocations: total compensation, compensation package, competitive compensation, equity compensation; note: 不可数名词，在求职语境下指包含底薪、奖金、股票和福利的整体回报，比 salary 含义更广，口语常简写为 comp 或 TC（total compensation）。另外在法律和日常语境中它也可表示“赔偿金”（compensation for damages/loss），需结合语境判断。
+- **employment verification** `[learning]` — 雇佣/入职背景核查 — collocations: conduct employment verification, employment verification letter, pass employment verification, employment verification process; note: 不可数名词，属于 background check（背景调查）中的核心环节，专门核实前雇主、职称、任职起止时间及离职原因。常见搭配为 conduct / complete / pass employment verification，与 criminal background check（无犯罪记录核查）有所区分。
 - **cross-functional** `[learning]` — 跨职能的；跨部门协作的 — collocations: cross-functional team, cross-functional collaboration, cross-functional project, cross-functional alignment; note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。
 - **deliverable** `[learning]` — 交付物；阶段性成果 — collocations: key deliverables, project deliverable, concrete deliverable, deliverable timeline; note: 商务及项目管理语境下常作可数名词（多用复数 deliverables），也可作形容词（意为“可交付的”）。注意它指具体可验收的文档、原型或代码成果，而不是笼统的 effort 或 work；常用搭配有 meet / submit / define deliverables。
 
@@ -118,18 +129,21 @@
 - **occupancy** `[learning]` — 居住人数上限；入住率；占有 — collocations: maximum occupancy, occupancy rate, double occupancy, occupancy limit; note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。
 - **vicinity** `[learning]` — 附近；周边地区 — collocations: in the vicinity, immediate vicinity, in the vicinity of, surrounding vicinity; note: 比 nearby / around 略正式，常用于租房说明、新闻和正式公告。固定介词搭配是 in the vicinity (of + 地点)，也可作粗略数量表达“大约”（in the vicinity of $500）。
 
-### 计算机工程 (3)
+### 计算机工程 (4)
 
 - **microcontroller** `[learning]` — 微控制器；单片机 — collocations: 8-bit microcontroller, low-power microcontroller, program a microcontroller, microcontroller unit (MCU); note: 工程中常缩写作 MCU。注意区分 microcontroller（集成内存与 I/O，用于控制）和 microprocessor（纯处理器，需外接内存/芯片组，用于通用计算）。
 - **schematic** `[learning]` — 原理图；电路图 — collocations: circuit schematic, schematic diagram, schematic capture, read a schematic; note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。
+- **latency** `[learning]` — 延迟；潜伏期 — collocations: low latency, network latency, tail latency, reduce latency; note: 通常作不可数名词，常与 low / high / tail / round-trip 连用；复数 latencies 仅在统计多组延迟指标时偶见。注意区分 latency（单次请求的响应耗时）和 throughput（单位时间处理的请求总量）。
 - **compiler** `[learning]` — 编译器 — collocations: compiler error, compiler optimization, cross-compiler, compiler warning; note: 可数名词，常与 interpreter（解释器）对比：compiler 在运行前整体翻译成目标代码，interpreter 边读边执行。谈编译报错常用 the compiler throws/flags an error or warning，注意介词搭配 compiler flag（编译选项）。
 
-### 银行与税务 (4)
+### 银行与税务 (6)
 
 - **chargeback** `[learning]` — 信用卡拒付；撤销交易退款 — collocations: file a chargeback, chargeback dispute, chargeback protection, chargeback fee; note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。
 - **interest rate** `[learning]` — 利率 — collocations: high interest rate, raise interest rates, fixed interest rate, variable interest rate; note: 这是银行文件、新闻和日常谈贷款时都通用的中性词，常见搭配有 a high/low interest rate、raise/cut interest rates（美联储加息/降息）、the interest rate on a mortgage，口语里上下文清楚时也常简称 rates。注意形容利率高低用 high/low，不用 expensive/cheap；报具体数字时说 a 5% interest rate 或 at an interest rate of 5%。例如：I chose this savings account because it offers a 4.2% interest rate.（我选这个储蓄账户，是因为它的利率有 4.2%。）
+- **overdraft** `[learning]` — 透支 — collocations: overdraft fee, overdraft protection, accidental overdraft, cover an overdraft; note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。
 - **phishing** `[learning]` — 网络钓鱼诈骗 — collocations: phishing scam, phishing email, phishing link, fall for phishing; note: 网络安全与日常防骗高频词，不可数名词，常见搭配有 phishing email / scam / link / attack 和 fall for a phishing scam。注意区分它与普通的 hacking（黑客入侵系统）：phishing 靠心理欺骗让受害者自己交出账号密码。
 - **ITIN** `[learning]` — 个人纳税人识别号 — collocations: apply for an ITIN, renew an ITIN, ITIN number, ITIN holder; note: 美国税务专有名词，最常见读音为 /ˈaɪ tɪn/，偶尔也会逐字母读作 /ˌaɪ tiː aɪ ˈen/，前面用不定冠词 an。需明确 ITIN 仅用于报税，不赋予合法工作资格，也不同于 SSN（社会安全号）。
+- **recurring charge** `[learning]` — 周期性扣款 — collocations: cancel a recurring charge, monthly recurring charge, authorize a recurring charge, dispute a recurring charge; note: 银行对账单与消费维权高频表达，可数名词，常见搭配有 cancel / stop / spot / authorize a recurring charge。和单次消费 one-time charge 相对；它既涵盖会员订阅费，也涵盖定期代扣的健身房、保险或软件服务费。
 
 ## Weak Words
 
@@ -138,7 +152,12 @@
 - **comprehensive coverage** (category: 交通与买车, lapses: 1, wrong: 2, correct: 1, stability: 1) — 综合险（盗窃冰雹等） — note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。; mnemonic: 读作 com-pre-HEN-sive，可拆为 com-（全部）+ -prehens-（抓住，同 comprehend）+ -ive，coverage 则是 cover（盖住）+ -age；想象海滩度假时用一张超大浴巾把整辆车严严实实盖住，连盗窃、冰雹、洪水等非碰撞损失都被“全抓住、全盖住”，这就是综合险。
 - **infestation** (category: 租房流程, lapses: 1, wrong: 1, correct: 0, stability: 0.424) — 虫害；鼠患泛滥 — note: 偏正式、带强烈负面色彩的词汇，常出现在新闻、租客维权邮件和公共卫生报告中。注意别与 infection（细菌/病毒引发的身体“感染”）拼混：虫害/鼠患/霉菌泛滥是 infestation。典型介词搭配是 an infestation of + 害虫复数，或形容词修饰如 a severe pest/rodent infestation。; mnemonic: in-（进入并占领）+ fest（联想 feast 盛宴，害虫涌进来开“自助餐派对”）+ -ation（名词）：整栋楼被蟑螂或老鼠当成狂欢自助餐厅，成群结队霸占不走。
 - **chargeback** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 信用卡拒付；撤销交易退款 — note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。; mnemonic: charge（扣费）+ back（打回去）：商家乱扣费或不发货，你就让银行把那笔 charge 强行“退打回去”，原路追回本金。
+- **overdraft** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 透支 — note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。; mnemonic: over（超出）+ draft（提款）：就像从水桶里舀水“舀过了头”，把本来不存在的钱也划出去了，账户立马变成红字负数。
 - **phishing** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 网络钓鱼诈骗 — note: 网络安全与日常防骗高频词，不可数名词，常见搭配有 phishing email / scam / link / attack 和 fall for a phishing scam。注意区分它与普通的 hacking（黑客入侵系统）：phishing 靠心理欺骗让受害者自己交出账号密码。; mnemonic: phishing 读音和 fishing（钓鱼）一模一样，只是把 f 换成黑客偏爱的 ph：骗子撒出假邮件和假链接当“鱼饵”，等你上钩输入密码。
+- **recurring charge** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 周期性扣款 — note: 银行对账单与消费维权高频表达，可数名词，常见搭配有 cancel / stop / spot / authorize a recurring charge。和单次消费 one-time charge 相对；它既涵盖会员订阅费，也涵盖定期代扣的健身房、保险或软件服务费。; mnemonic: re-（再次）+ cur（跑、发生）+ -ing：像每个月定时“跑回来”敲门的账单，不主动叫停就会一直悄悄自动扣下去。
+- **deductible** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 免赔额；自付额 — note: 在美国医保中 deductible 作可数名词指“免赔额”（英式车险、旅游险常称 excess）。地道动词搭配是 meet/reach/satisfy the deductible（达到/自付满免赔额），而不是 finish the deductible；另外它作形容词意为“可抵税的”（tax-deductible）。; mnemonic: de-（往下）+ duct（拉、引）+ -ible——想象保险赔付账单先往下“扣掉”一块由你自己掏钱的门槛，跨过这道扣减线，保险才真正开闸。
+- **over-the-counter** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 非处方的（OTC） — note: 在美国口语、药房标识和保险文件里都常用，口语中常缩写为 OTC，常搭配 over-the-counter meds、allergy medicine、sleep aids，语域中性而非俚语。作定语放在名词前要带连字符，作状语则写 available over the counter（无需处方即可购买）；它与 prescription-only（仅凭处方）相对，且多数保险通常不报销这类药。例如：My doctor suggested trying an over-the-counter antihistamine for my seasonal allergies first（医生建议我先试试非处方抗组胺药来缓解季节性过敏）。; mnemonic: 拆开记：over 是“越过”，counter 是药房的“柜台”；想象海滩度假晒伤后，你不用医生处方，直接越过柜台从货架拿一管芦荟胶去结账。能这样自己拿走买的，就是非处方的 over-the-counter。
+- **strep throat** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 链球菌性咽喉炎 — note: 北美日常和门诊极其常用的病名，通常作不可数名词，前不加冠词（have strep throat / test positive for strep）。和普通病毒引起的 sore throat（喉咙痛）不同，strep throat 是细菌感染，需要咽拭子（throat swab）确诊并用抗生素治疗。; mnemonic: strep 是 streptococcus（链球菌）的简称——细菌像一串珠链一样卡在 throat（喉咙）里发炎作祟，痛得吞口水像吞刀片。
 - **no-show fee** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 爽约费；未如约就诊罚款 — note: 在欧美诊所、牙科、理发店和餐厅预订政策中都很常见，注意 no-show 作定语带连字符（也可作名词指“爽约者”）。常见搭配有 charge/impose/waive a no-show fee；且医保几乎从不报销这类违约罚金，必须自付。; mnemonic: no-show 字面就是“没露面”的人——你约好了医生却放了鸽子，空出的诊室座位白白浪费，账单上就冒出一笔 no-show fee。
 - **salvage title** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 报废/事故车 title — note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。; mnemonic: salvage 本意是“海难打捞、抢救残骸”；想象一辆撞毁或泡水的车被拖回来“抢救拼装”，它的产权证上就被盖了 salvage 这个红章。
 - **savory** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 咸香可口的；鲜美的 — note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。; mnemonic: 和 savor（细细品尝）同源——值得慢嚼细品的咸鲜好味道。
@@ -156,10 +175,10 @@
 - **wing it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 即兴发挥；临场应付 — note: 高频且生动的英语习语，指事先毫无准备、全靠临场反应顶过去，常见搭配是 just wing it 或 wing a presentation。语气偏口语且常带点无奈或自嘲，正式汇报里应换用 improvise 或 speak extemporaneously。注意这里 it 为固定虚指宾语，一般不能省略；也可把 it 换成具体活动名词，如 wing the speech。; mnemonic: 来自戏剧舞台：演员没背熟台词，只好躲在侧幕“边翼（wings）”偷听提词，硬着头皮上台临场胡侃圆场。
 - **steal** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 超值好货；捡了大便宜（口语） — note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。; mnemonic: 东西便宜到离谱，买回家心里暗爽得像“白偷（steal）”来的一样——没花几个钱却抱回宝贝。
 - **jeopardize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 危及；使陷入危险 — note: 书面与正式语境高频及物动词，比 endanger 更侧重危及抽象事物（如机会、名誉、安全、身份）。雅思写作常用来替代 hurt 或 damage，例如 jeopardize economic stability。; mnemonic: 词源来自法语 jeu parti（“胜负对半的赌局”），把重要东西押上赌局就是“置于危险境地”（名词 jeopardy）。
-- **schematic** (category: 计算机工程, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 原理图；电路图 — note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。; mnemonic: schema（方案/框架）+ -tic——把密密麻麻的连线抽离成清晰易读的“逻辑图解”，看它比盯着裸板顺线轻松得多。
 - **notarize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 公证 — note: 美式拼写为 notarize，英式多为 notarise。常用于被动结构 have/get + 文件 + notarized（把文件公证）或 notarized copy（经公证的副本）。执行公证的人叫 notary public（公证员）。; mnemonic: note（记录）+ -ary（人，notary 公证员）+ -ize（使……化）→ 请公证员“记录核实并盖章”，即公证。
 - **withholding** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 预扣税款；扣缴 — note: 财务与报税常见不可数名词（也可指单笔扣税额）。常用搭配 tax withholding / withholding rate / adjust withholding。动词原形 withhold（过去式 withheld）还可表示“隐瞒、拒绝给予”（withhold information）。; mnemonic: with-（向后、留住）+ hold（拿住）→ 发工资前先把税款“扣住留下来”交给税务局，而不是全数发给你。
 - **biopsy** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 1, stability: 1) — 活组织检查；活检 — note: 正式且常见的医学名词，复数为 biopsies，动词化说法在日常也偶见，但更标准的是 perform/do/order a biopsy（医生做/开活检）和 undergo/have a biopsy（病人接受活检）。常搭配具体部位或方式，如 skin/needle/liver biopsy。; mnemonic: bio-（生命、活体）+ -opsy（看，同 autopsy 尸检）——autopsy 是看逝者，biopsy 则是从活体取一小块组织放到显微镜下“看个究竟”。
+- **schematic** (category: 计算机工程, lapses: 1, wrong: 1, correct: 1, stability: 1) — 原理图；电路图 — note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。; mnemonic: schema（方案/框架）+ -tic——把密密麻麻的连线抽离成清晰易读的“逻辑图解”，看它比盯着裸板顺线轻松得多。
 - **interdisciplinary** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 1) — 跨学科的 — note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。; mnemonic: inter-（在……之间）+ discipline（学科）+ -ary（形容词）：在不同学科的高墙之间打通走廊，就是“跨学科的”。
 - **practicum** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 1) — 实践课；实习课程 — note: 北美及澳洲高等教育高频术语，多见于教育、社工、心理咨询、护理与数据科学项目。与纯打工性质的 internship 不同，practicum 通常是挂学分的正式必修课且有校内导师跟踪考评；复数常用 practicums 或 practica。; mnemonic: 核心一眼可见是 practice（实践）+ 拉丁语词尾 -um：把课本理论直接拖到真实教室、医院或公司里“练真格”的那门课。
 - **census date** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 0.8) — 学籍普查日（学分锁定日） — note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。; mnemonic: census 原指“人口普查”：学校在这一天给全校学生的选课名单“查户口”拍照存档，过这天退课就会留下记录。
@@ -192,7 +211,11 @@
 - [DUE SOON] **tag along** (俚语与口语) — due `2026-12-22T20:19:33.945Z` — 跟着一起去；蹭着去
 - [DUE SOON] **wing it** (俚语与口语) — due `2026-12-22T20:19:44.147Z` — 即兴发挥；临场应付
 - [DUE SOON] **steal** (俚语与口语) — due `2026-12-22T20:20:01.716Z` — 超值好货；捡了大便宜（口语）
-- [DUE SOON] **schematic** (计算机工程) — due `2026-12-22T20:21:25.307Z` — 原理图；电路图
+- [DUE SOON] **overdraft** (银行与税务) — due `2026-12-22T20:24:01.642Z` — 透支
+- [DUE SOON] **recurring charge** (银行与税务) — due `2026-12-22T20:24:06.561Z` — 周期性扣款
+- [DUE SOON] **deductible** (医疗与保险) — due `2026-12-22T20:24:22.629Z` — 免赔额；自付额
+- [DUE SOON] **over-the-counter** (医疗与保险) — due `2026-12-22T20:24:39.099Z` — 非处方的（OTC）
+- [DUE SOON] **strep throat** (医疗与保险) — due `2026-12-22T20:24:57.735Z` — 链球菌性咽喉炎
 - [DUE SOON] **infestation** (租房流程) — due `2026-12-22T21:45:25.358Z` — 虫害；鼠患泛滥
 - [DUE SOON] **lapse** (入境与身份) — due `2026-12-22T23:44:23.542Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **tamper-evident** (入境与身份) — due `2026-12-22T23:58:56.695Z` — 防拆封的；拆封有痕的
@@ -217,6 +240,11 @@
 - [DUE SOON] **odds and ends** (俚语与口语) — due `2026-12-23T11:54:21.801Z` — 零碎杂物
 - [DUE SOON] **to be fair** (俚语与口语) — due `2026-12-23T11:54:41.340Z` — 说句公道话；平心而论
 - [DUE SOON] **get around to** (俚语与口语) — due `2026-12-23T11:54:54.405Z` — 终于抽空做
+- [DUE SOON] **telehealth** (医疗与保险) — due `2026-12-23T12:01:05.820Z` — 远程医疗；线上问诊
+- [DUE SOON] **pre-existing condition** (医疗与保险) — due `2026-12-23T12:01:12.654Z` — 既往病史；投保前已有的疾病
+- [DUE SOON] **moving violation** (交通与买车) — due `2026-12-23T12:01:55.646Z` — 动态交通违章（影响扣分/保费）
+- [DUE SOON] **compensation** (求职与实习) — due `2026-12-23T12:02:17.366Z` — 薪酬总包；报酬
+- [DUE SOON] **schematic** (计算机工程) — due `2026-12-23T12:02:33.100Z` — 原理图；电路图
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
@@ -228,60 +256,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.05
+- **Target Difficulty:** Band 7.17
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), opt in (weak/due), swing by (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.05
+- **Target Difficulty:** Band 7.17
 - **Target Words:** jeopardize (weak/due), notarize (weak/due), withholding (weak/due), lapse (weak/due), tamper-evident (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.05
+- **Target Difficulty:** Band 7.17
 - **Target Words:** savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due), stamina (weak/due)
-
-### 校园学术 Practice (`校园学术`)
-- **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
-
-### 租房流程 Practice (`租房流程`)
-- **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** no-show fee (weak/due), biopsy (weak/due), coinsurance (due), triage, dental insurance
+- **Target Difficulty:** Band 7.17
+- **Target Words:** deductible (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
-### 交通与买车 Practice (`交通与买车`)
-- **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due)
+### 校园学术 Practice (`校园学术`)
+- **Scenario:** Practical conversation set around 校园学术 topics.
+- **Target Difficulty:** Band 7.17
+- **Target Words:** interdisciplinary (weak/due), practicum (weak/due), census date (weak/due), regalia (weak), stipend (due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** chargeback (weak/due), phishing (weak/due), interest rate, ITIN
+- **Target Difficulty:** Band 7.17
+- **Target Words:** chargeback (weak/due), overdraft (weak/due), phishing (weak/due), recurring charge (weak/due), interest rate
+
+### 租房流程 Practice (`租房流程`)
+- **Scenario:** Practical conversation set around 租房流程 topics.
+- **Target Difficulty:** Band 7.17
+- **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), leak
+
+### 交通与买车 Practice (`交通与买车`)
+- **Scenario:** Practical conversation set around 交通与买车 topics.
+- **Target Difficulty:** Band 7.17
+- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), odometer (due), moving violation (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** deliverable (weak/due), cross-functional (due), work authorization
+- **Target Difficulty:** Band 7.17
+- **Target Words:** deliverable (weak/due), compensation (due), cross-functional (due), work authorization, employment verification
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.05
-- **Target Words:** schematic (weak/due), microcontroller, compiler
+- **Target Difficulty:** Band 7.17
+- **Target Words:** schematic (weak/due), microcontroller, latency, compiler
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.05
+- **Target Difficulty:** Band 7.17
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.05
+- **Target Difficulty:** Band 7.17
 - **Target Words:** customs (due)
