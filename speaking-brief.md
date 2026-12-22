@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T11:11:54.413Z`
+> Generated at: `2026-12-22T11:37:22.078Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.36
-- **Theta:** 1.0320000000000005
-- **Total Reviews:** 56
+- **Band:** 7.43
+- **Theta:** 1.1159999999999997
+- **Total Reviews:** 59
 - **Total Words:** 547
 - **Status Breakdown:** mastered 0 | familiar 0 | learning 34 | new 513
-- **Target Difficulty:** Band 7.36 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Target Difficulty:** Band 7.43 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -113,50 +113,50 @@
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** lapse (weak/due), tamper-evident (weak/due), liquid assets (due), reinstatement (due), duration of status
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** infestation (weak/due), liability (due), eviction (due), leak, habitable
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** biopsy (weak/due), coinsurance (due), triage, dental insurance, reimbursement
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** census date (weak/due), thesis (due), plagiarism, finals week, deferral
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** deliverable (weak/due), cross-functional (due)
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** landlord (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** customs (due)
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** compiler
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.36
+- **Target Difficulty:** Band 7.43
 - **Target Words:** interest rate
