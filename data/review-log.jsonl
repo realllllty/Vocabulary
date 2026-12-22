@@ -1,17 +1,3 @@
-{"at":"2026-12-22T08:48:18.085Z","mode":"flip","result":"know","wordId":"64","word":"contraband"}
-{"at":"2026-12-22T08:48:42.443Z","mode":"flip","result":"unknown","wordId":"80","word":"tamper-evident"}
-{"at":"2026-12-22T08:48:46.455Z","mode":"flip","result":"know","wordId":"33","word":"deferral"}
-{"at":"2026-12-22T08:49:14.646Z","mode":"flip","result":"unknown","wordId":"271","word":"biopsy"}
-{"at":"2026-12-22T08:49:34.348Z","mode":"flip","result":"unknown","wordId":"80","word":"tamper-evident"}
-{"at":"2026-12-22T08:55:59.476Z","mode":"flip","result":"fuzzy","wordId":"271","word":"biopsy"}
-{"at":"2026-12-22T08:56:19.261Z","mode":"flip","result":"fuzzy","wordId":"80","word":"tamper-evident"}
-{"at":"2026-12-22T08:56:26.129Z","mode":"flip","result":"know","wordId":"61","word":"nonresident alien"}
-{"at":"2026-12-22T08:56:42.539Z","mode":"flip","result":"fuzzy","wordId":"532","word":"deliverable"}
-{"at":"2026-12-22T09:00:16.979Z","mode":"flip","result":"unknown","wordId":"78","word":"lapse"}
-{"at":"2026-12-22T09:00:31.162Z","mode":"flip","result":"know","wordId":"39","word":"duration of status"}
-{"at":"2026-12-22T09:15:27.056Z","mode":"flip","result":"fuzzy","wordId":"78","word":"lapse"}
-{"at":"2026-12-22T09:15:36.178Z","mode":"flip","result":"know","wordId":"271","word":"biopsy"}
-{"at":"2026-12-22T09:15:48.862Z","mode":"flip","result":"fuzzy","wordId":"80","word":"tamper-evident"}
 {"at":"2026-12-22T09:15:57.996Z","mode":"flip","result":"fuzzy","wordId":"532","word":"deliverable"}
 {"at":"2026-12-22T09:16:27.968Z","mode":"flip","result":"fuzzy","wordId":"246","word":"coinsurance"}
 {"at":"2026-12-22T09:37:27.380Z","mode":"flip","result":"unknown","wordId":"291","word":"salvage title"}
@@ -58,3 +44,17 @@
 {"at":"2026-12-22T11:46:15.050Z","mode":"flip","result":"unknown","wordId":"361","word":"savory"}
 {"at":"2026-12-22T11:46:24.361Z","mode":"flip","result":"unknown","wordId":"363","word":"perishable"}
 {"at":"2026-12-22T11:46:34.493Z","mode":"flip","result":"unknown","wordId":"365","word":"malfunction"}
+{"at":"2026-12-22T11:46:55.413Z","mode":"flip","result":"unknown","wordId":"378","word":"grooming"}
+{"at":"2026-12-22T11:47:04.682Z","mode":"flip","result":"unknown","wordId":"381","word":"stamina"}
+{"at":"2026-12-22T11:47:16.267Z","mode":"flip","result":"fuzzy","wordId":"387","word":"heatstroke"}
+{"at":"2026-12-22T11:47:44.623Z","mode":"flip","result":"unknown","wordId":"388","word":"repellent"}
+{"at":"2026-12-22T11:47:56.674Z","mode":"flip","result":"unknown","wordId":"396","word":"don't sweat it"}
+{"at":"2026-12-22T11:49:07.942Z","mode":"flip","result":"unknown","wordId":"46","word":"jeopardize"}
+{"at":"2026-12-22T11:49:21.793Z","mode":"flip","result":"unknown","wordId":"57","word":"notarize"}
+{"at":"2026-12-22T11:49:47.613Z","mode":"flip","result":"unknown","wordId":"63","word":"withholding"}
+{"at":"2026-12-22T11:49:55.198Z","mode":"flip","result":"unknown","wordId":"223","word":"phishing"}
+{"at":"2026-12-22T11:50:11.951Z","mode":"flip","result":"know","wordId":"234","word":"ITIN"}
+{"at":"2026-12-22T11:50:23.037Z","mode":"flip","result":"unknown","wordId":"266","word":"no-show fee"}
+{"at":"2026-12-22T11:50:29.089Z","mode":"flip","result":"fuzzy","wordId":"293","word":"odometer"}
+{"at":"2026-12-22T11:50:32.902Z","mode":"flip","result":"easy","wordId":"510","word":"work authorization"}
+{"at":"2026-12-22T11:50:50.140Z","mode":"flip","result":"fuzzy","wordId":"21","word":"occupancy"}
