@@ -1,4 +1,3 @@
-{"at":"2026-12-22T11:50:29.089Z","mode":"flip","result":"fuzzy","wordId":"293","word":"odometer"}
 {"at":"2026-12-22T11:50:32.902Z","mode":"flip","result":"easy","wordId":"510","word":"work authorization"}
 {"at":"2026-12-22T11:50:50.140Z","mode":"flip","result":"fuzzy","wordId":"21","word":"occupancy"}
 {"at":"2026-12-22T11:51:30.615Z","mode":"flip","result":"fuzzy","wordId":"41","word":"travel endorsement"}
@@ -58,3 +57,4 @@
 {"at":"2026-12-22T13:31:18.652Z","mode":"flip","result":"easy","wordId":"486","word":"concurrency"}
 {"at":"2026-12-22T13:31:22.281Z","mode":"flip","result":"easy","wordId":"487","word":"race condition"}
 {"at":"2026-12-22T13:31:24.053Z","mode":"flip","result":"easy","wordId":"490","word":"schema"}
+{"at":"2026-12-22T13:31:32.918Z","mode":"flip","result":"easy","wordId":"498","word":"overfitting"}
