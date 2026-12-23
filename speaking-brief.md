@@ -1,7 +1,7 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-22T13:53:14.044Z`
+> Generated at: `2026-12-23T02:06:31.714Z`
 
 ## Learner Level & Overview
 
@@ -172,8 +172,8 @@
 
 ## Weak Words
 
-- **tamper-evident** (category: 入境与身份, lapses: 2, wrong: 2, correct: 2, stability: 0.514) — 防拆封的；拆封有痕的 — note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。; mnemonic: tamper（擅自篡改、动手动脚）+ evident（明显的）→ 只要有人偷偷动过，痕迹立刻“明显”暴露出来。
-- **lapse** (category: 入境与身份, lapses: 1, wrong: 2, correct: 0, stability: 0.502) — （身份、合同、保险等）失效，中断；一时疏忽 — note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。; mnemonic: 拉丁词根 laps- 意为“滑落”（同 collapse 倒塌、elapse 时间流逝）→ 没盯紧，身份或合同就悄悄“滑掉”中断了。
+- **tamper-evident** (category: 入境与身份, lapses: 2, wrong: 2, correct: 2, stability: 1) — 防拆封的；拆封有痕的 — note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。; mnemonic: tamper（擅自篡改、动手动脚）+ evident（明显的）→ 只要有人偷偷动过，痕迹立刻“明显”暴露出来。
+- **lapse** (category: 入境与身份, lapses: 1, wrong: 2, correct: 0, stability: 0.581) — （身份、合同、保险等）失效，中断；一时疏忽 — note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。; mnemonic: 拉丁词根 laps- 意为“滑落”（同 collapse 倒塌、elapse 时间流逝）→ 没盯紧，身份或合同就悄悄“滑掉”中断了。
 - **comprehensive coverage** (category: 交通与买车, lapses: 1, wrong: 2, correct: 1, stability: 1) — 综合险（盗窃冰雹等） — note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。; mnemonic: 读作 com-pre-HEN-sive，可拆为 com-（全部）+ -prehens-（抓住，同 comprehend）+ -ive，coverage 则是 cover（盖住）+ -age；想象海滩度假时用一张超大浴巾把整辆车严严实实盖住，连盗窃、冰雹、洪水等非碰撞损失都被“全抓住、全盖住”，这就是综合险。
 - **infestation** (category: 租房流程, lapses: 1, wrong: 1, correct: 0, stability: 0.424) — 虫害；鼠患泛滥 — note: 偏正式、带强烈负面色彩的词汇，常出现在新闻、租客维权邮件和公共卫生报告中。注意别与 infection（细菌/病毒引发的身体“感染”）拼混：虫害/鼠患/霉菌泛滥是 infestation。典型介词搭配是 an infestation of + 害虫复数，或形容词修饰如 a severe pest/rodent infestation。; mnemonic: in-（进入并占领）+ fest（联想 feast 盛宴，害虫涌进来开“自助餐派对”）+ -ation（名词）：整栋楼被蟑螂或老鼠当成狂欢自助餐厅，成群结队霸占不走。
 - **bursar** (category: 校园学术, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 大学财务处；司库（收费办公室） — note: 英语国家高校（尤其美国、英国、爱尔兰）特有词汇，常作 the bursar 或 the bursar's office。注意它管的是学生收费、退费和账单，不要和 financial aid office（负责奖助学金与贷款审批的部门）混为一谈。; mnemonic: 词源来自拉丁语 bursa（钱包/皮囊）：全校掌管“大钱包”、天天催你交学费的那个部门就是 bursar。
@@ -232,47 +232,46 @@
 
 ## Due Soon
 
-- [DUE SOON] **chargeback** (银行与税务) — due `2026-12-22T20:09:45.250Z` — 信用卡拒付；撤销交易退款
-- [DUE SOON] **savory** (日常生活) — due `2026-12-22T20:10:15.050Z` — 咸香可口的；鲜美的
-- [DUE SOON] **perishable** (日常生活) — due `2026-12-22T20:10:24.361Z` — 易腐烂的（食品）；易变质物品
-- [DUE SOON] **malfunction** (日常生活) — due `2026-12-22T20:10:34.493Z` — （机器/设备等）出故障；失灵
-- [DUE SOON] **grooming** (日常生活) — due `2026-12-22T20:10:55.413Z` — 个人仪容打理；宠物毛发护理
-- [DUE SOON] **stamina** (日常生活) — due `2026-12-22T20:11:04.682Z` — 耐力；持久力；体力
-- [DUE SOON] **repellent** (日常生活) — due `2026-12-22T20:11:44.623Z` — 驱虫剂；驱蚊剂；防水/排斥的
-- [DUE SOON] **don't sweat it** (俚语与口语) — due `2026-12-22T20:11:56.674Z` — 别放在心上；小事一桩
-- [DUE SOON] **jeopardize** (入境与身份) — due `2026-12-22T20:13:07.942Z` — 危及；使陷入危险
-- [DUE SOON] **notarize** (入境与身份) — due `2026-12-22T20:13:21.793Z` — 公证
-- [DUE SOON] **withholding** (入境与身份) — due `2026-12-22T20:13:47.613Z` — 预扣税款；扣缴
-- [DUE SOON] **phishing** (银行与税务) — due `2026-12-22T20:13:55.198Z` — 网络钓鱼诈骗
-- [DUE SOON] **no-show fee** (医疗与保险) — due `2026-12-22T20:14:23.037Z` — 爽约费；未如约就诊罚款
-- [DUE SOON] **I'm down** (俚语与口语) — due `2026-12-22T20:16:35.825Z` — 我愿意；我加入（口语/俚语）
-- [DUE SOON] **on a side note** (俚语与口语) — due `2026-12-22T20:18:32.519Z` — 顺带一提；题外话
-- [DUE SOON] **opt in** (俚语与口语) — due `2026-12-22T20:19:08.823Z` — 选择加入；主动参加
-- [DUE SOON] **swing by** (俚语与口语) — due `2026-12-22T20:19:24.010Z` — 顺路去；顺道拜访
-- [DUE SOON] **tag along** (俚语与口语) — due `2026-12-22T20:19:33.945Z` — 跟着一起去；蹭着去
-- [DUE SOON] **wing it** (俚语与口语) — due `2026-12-22T20:19:44.147Z` — 即兴发挥；临场应付
-- [DUE SOON] **steal** (俚语与口语) — due `2026-12-22T20:20:01.716Z` — 超值好货；捡了大便宜（口语）
-- [DUE SOON] **overdraft** (银行与税务) — due `2026-12-22T20:24:01.642Z` — 透支
-- [DUE SOON] **recurring charge** (银行与税务) — due `2026-12-22T20:24:06.561Z` — 周期性扣款
-- [DUE SOON] **deductible** (医疗与保险) — due `2026-12-22T20:24:22.629Z` — 免赔额；自付额
-- [DUE SOON] **over-the-counter** (医疗与保险) — due `2026-12-22T20:24:39.099Z` — 非处方的（OTC）
-- [DUE SOON] **strep throat** (医疗与保险) — due `2026-12-22T20:24:57.735Z` — 链球菌性咽喉炎
-- [DUE SOON] **infestation** (租房流程) — due `2026-12-22T21:45:25.358Z` — 虫害；鼠患泛滥
-- [DUE SOON] **beneficiary** (银行与税务) — due `2026-12-22T21:52:13.961Z` — 受益人；收款人
-- [DUE SOON] **gratuity** (日常生活) — due `2026-12-22T21:55:09.331Z` — 小费；赏金（正式/账单用语）
-- [DUE SOON] **cross-functional** (求职与实习) — due `2026-12-22T22:02:52.816Z` — 跨职能的；跨部门协作的
-- [DUE SOON] **bursar** (校园学术) — due `2026-12-22T22:03:50.506Z` — 大学财务处；司库（收费办公室）
-- [DUE SOON] **matriculation** (校园学术) — due `2026-12-22T22:04:10.842Z` — 正式入学注册
-- [DUE SOON] **colloquium** (校园学术) — due `2026-12-22T22:04:37.099Z` — 学术报告会；学术讨论会
-- [DUE SOON] **extenuating circumstances** (校园学术) — due `2026-12-22T22:05:15.287Z` — 情有可原的特殊情况（申请延期等用）
-- [DUE SOON] **creditworthiness** (银行与税务) — due `2026-12-22T22:06:16.091Z` — 信用度；资信状况
-- [DUE SOON] **discretionary spending** (银行与税务) — due `2026-12-22T22:07:14.305Z` — 可自由支配支出
-- [DUE SOON] **cul-de-sac** (日常生活) — due `2026-12-22T22:09:24.287Z` — 死胡同；袋状住宅区街尾
-- [DUE SOON] **off the top of my head** (俚语与口语) — due `2026-12-22T22:10:22.648Z` — 凭直觉；临时想到的
-- [DUE SOON] **lapse** (入境与身份) — due `2026-12-22T23:44:23.542Z` — （身份、合同、保险等）失效，中断；一时疏忽
-- [DUE SOON] **tamper-evident** (入境与身份) — due `2026-12-22T23:58:56.695Z` — 防拆封的；拆封有痕的
-- [DUE SOON] **salvage title** (交通与买车) — due `2026-12-23T01:23:59.993Z` — 报废/事故车 title
-- [DUE SOON] **census date** (校园学术) — due `2026-12-23T02:06:17.947Z` — 学籍普查日（学分锁定日）
+- [OVERDUE] **chargeback** (银行与税务) — due `2026-12-22T20:09:45.250Z` — 信用卡拒付；撤销交易退款
+- [OVERDUE] **savory** (日常生活) — due `2026-12-22T20:10:15.050Z` — 咸香可口的；鲜美的
+- [OVERDUE] **perishable** (日常生活) — due `2026-12-22T20:10:24.361Z` — 易腐烂的（食品）；易变质物品
+- [OVERDUE] **malfunction** (日常生活) — due `2026-12-22T20:10:34.493Z` — （机器/设备等）出故障；失灵
+- [OVERDUE] **grooming** (日常生活) — due `2026-12-22T20:10:55.413Z` — 个人仪容打理；宠物毛发护理
+- [OVERDUE] **stamina** (日常生活) — due `2026-12-22T20:11:04.682Z` — 耐力；持久力；体力
+- [OVERDUE] **repellent** (日常生活) — due `2026-12-22T20:11:44.623Z` — 驱虫剂；驱蚊剂；防水/排斥的
+- [OVERDUE] **don't sweat it** (俚语与口语) — due `2026-12-22T20:11:56.674Z` — 别放在心上；小事一桩
+- [OVERDUE] **jeopardize** (入境与身份) — due `2026-12-22T20:13:07.942Z` — 危及；使陷入危险
+- [OVERDUE] **notarize** (入境与身份) — due `2026-12-22T20:13:21.793Z` — 公证
+- [OVERDUE] **withholding** (入境与身份) — due `2026-12-22T20:13:47.613Z` — 预扣税款；扣缴
+- [OVERDUE] **phishing** (银行与税务) — due `2026-12-22T20:13:55.198Z` — 网络钓鱼诈骗
+- [OVERDUE] **no-show fee** (医疗与保险) — due `2026-12-22T20:14:23.037Z` — 爽约费；未如约就诊罚款
+- [OVERDUE] **I'm down** (俚语与口语) — due `2026-12-22T20:16:35.825Z` — 我愿意；我加入（口语/俚语）
+- [OVERDUE] **on a side note** (俚语与口语) — due `2026-12-22T20:18:32.519Z` — 顺带一提；题外话
+- [OVERDUE] **opt in** (俚语与口语) — due `2026-12-22T20:19:08.823Z` — 选择加入；主动参加
+- [OVERDUE] **swing by** (俚语与口语) — due `2026-12-22T20:19:24.010Z` — 顺路去；顺道拜访
+- [OVERDUE] **tag along** (俚语与口语) — due `2026-12-22T20:19:33.945Z` — 跟着一起去；蹭着去
+- [OVERDUE] **wing it** (俚语与口语) — due `2026-12-22T20:19:44.147Z` — 即兴发挥；临场应付
+- [OVERDUE] **steal** (俚语与口语) — due `2026-12-22T20:20:01.716Z` — 超值好货；捡了大便宜（口语）
+- [OVERDUE] **overdraft** (银行与税务) — due `2026-12-22T20:24:01.642Z` — 透支
+- [OVERDUE] **recurring charge** (银行与税务) — due `2026-12-22T20:24:06.561Z` — 周期性扣款
+- [OVERDUE] **deductible** (医疗与保险) — due `2026-12-22T20:24:22.629Z` — 免赔额；自付额
+- [OVERDUE] **over-the-counter** (医疗与保险) — due `2026-12-22T20:24:39.099Z` — 非处方的（OTC）
+- [OVERDUE] **strep throat** (医疗与保险) — due `2026-12-22T20:24:57.735Z` — 链球菌性咽喉炎
+- [OVERDUE] **infestation** (租房流程) — due `2026-12-22T21:45:25.358Z` — 虫害；鼠患泛滥
+- [OVERDUE] **beneficiary** (银行与税务) — due `2026-12-22T21:52:13.961Z` — 受益人；收款人
+- [OVERDUE] **gratuity** (日常生活) — due `2026-12-22T21:55:09.331Z` — 小费；赏金（正式/账单用语）
+- [OVERDUE] **cross-functional** (求职与实习) — due `2026-12-22T22:02:52.816Z` — 跨职能的；跨部门协作的
+- [OVERDUE] **bursar** (校园学术) — due `2026-12-22T22:03:50.506Z` — 大学财务处；司库（收费办公室）
+- [OVERDUE] **matriculation** (校园学术) — due `2026-12-22T22:04:10.842Z` — 正式入学注册
+- [OVERDUE] **colloquium** (校园学术) — due `2026-12-22T22:04:37.099Z` — 学术报告会；学术讨论会
+- [OVERDUE] **extenuating circumstances** (校园学术) — due `2026-12-22T22:05:15.287Z` — 情有可原的特殊情况（申请延期等用）
+- [OVERDUE] **creditworthiness** (银行与税务) — due `2026-12-22T22:06:16.091Z` — 信用度；资信状况
+- [OVERDUE] **discretionary spending** (银行与税务) — due `2026-12-22T22:07:14.305Z` — 可自由支配支出
+- [OVERDUE] **cul-de-sac** (日常生活) — due `2026-12-22T22:09:24.287Z` — 死胡同；袋状住宅区街尾
+- [OVERDUE] **off the top of my head** (俚语与口语) — due `2026-12-22T22:10:22.648Z` — 凭直觉；临时想到的
+- [OVERDUE] **salvage title** (交通与买车) — due `2026-12-23T01:23:59.993Z` — 报废/事故车 title
+- [OVERDUE] **census date** (校园学术) — due `2026-12-23T02:06:17.947Z` — 学籍普查日（学分锁定日）
+- [DUE SOON] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **comprehensive coverage** (交通与买车) — due `2026-12-23T08:48:05.699Z` — 综合险（盗窃冰雹等）
 - [DUE SOON] **biopsy** (医疗与保险) — due `2026-12-23T09:15:36.178Z` — 活组织检查；活检
 - [DUE SOON] **interdisciplinary** (校园学术) — due `2026-12-23T11:43:35.311Z` — 跨学科的
@@ -303,6 +302,7 @@
 - [DUE SOON] **curriculum vitae** (求职与实习) — due `2026-12-23T13:37:39.616Z` — 学术履历；详尽个人简历（CV）
 - [DUE SOON] **escrow** (租房流程) — due `2026-12-23T13:39:42.137Z` — 第三方托管账户；托管资金
 - [DUE SOON] **compostable** (日常生活) — due `2026-12-23T13:44:51.237Z` — 可堆肥降解的
+- [DUE SOON] **tamper-evident** (入境与身份) — due `2026-12-23T13:47:23.225Z` — 防拆封的；拆封有痕的
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
