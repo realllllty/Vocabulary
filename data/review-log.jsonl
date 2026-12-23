@@ -1,16 +1,3 @@
-{"at":"2026-12-22T13:28:19.281Z","mode":"flip","result":"fuzzy","wordId":"241","word":"reconcile"}
-{"at":"2026-12-22T13:28:33.538Z","mode":"flip","result":"know","wordId":"260","word":"antihistamine"}
-{"at":"2026-12-22T13:30:02.038Z","mode":"flip","result":"fuzzy","wordId":"292","word":"lien"}
-{"at":"2026-12-22T13:30:57.494Z","mode":"flip","result":"fuzzy","wordId":"310","word":"hydroplane"}
-{"at":"2026-12-22T13:31:09.331Z","mode":"flip","result":"unknown","wordId":"353","word":"gratuity"}
-{"at":"2026-12-22T13:31:16.099Z","mode":"flip","result":"fuzzy","wordId":"469","word":"throughput"}
-{"at":"2026-12-22T13:31:18.652Z","mode":"flip","result":"easy","wordId":"486","word":"concurrency"}
-{"at":"2026-12-22T13:31:22.281Z","mode":"flip","result":"easy","wordId":"487","word":"race condition"}
-{"at":"2026-12-22T13:31:24.053Z","mode":"flip","result":"easy","wordId":"490","word":"schema"}
-{"at":"2026-12-22T13:31:32.918Z","mode":"flip","result":"easy","wordId":"498","word":"overfitting"}
-{"at":"2026-12-22T13:37:11.862Z","mode":"flip","result":"fuzzy","wordId":"330","word":"impound"}
-{"at":"2026-12-22T13:37:39.616Z","mode":"flip","result":"fuzzy","wordId":"513","word":"curriculum vitae"}
-{"at":"2026-12-22T13:38:23.993Z","mode":"flip","result":"fuzzy","wordId":"291","word":"salvage title"}
 {"at":"2026-12-22T13:38:32.159Z","mode":"quiz","result":"fuzzy","wordId":"246","word":"coinsurance"}
 {"at":"2026-12-22T13:38:52.816Z","mode":"quiz","result":"unknown","wordId":"530","word":"cross-functional"}
 {"at":"2026-12-22T13:38:57.116Z","mode":"quiz","result":"know","wordId":"55","word":"liquid assets"}
@@ -58,3 +45,16 @@
 {"at":"2026-12-23T11:50:01.972Z","mode":"flip","result":"fuzzy","wordId":"397","word":"I'm down"}
 {"at":"2026-12-23T11:50:55.260Z","mode":"flip","result":"know","wordId":"406","word":"on a side note"}
 {"at":"2026-12-23T11:51:18.627Z","mode":"flip","result":"fuzzy","wordId":"426","word":"opt in"}
+{"at":"2026-12-23T11:51:23.101Z","mode":"quiz","result":"know","wordId":"428","word":"swing by"}
+{"at":"2026-12-23T11:52:16.876Z","mode":"flip","result":"fuzzy","wordId":"429","word":"tag along"}
+{"at":"2026-12-23T11:53:03.368Z","mode":"flip","result":"know","wordId":"309","word":"comprehensive coverage"}
+{"at":"2026-12-23T11:53:30.235Z","mode":"flip","result":"fuzzy","wordId":"271","word":"biopsy"}
+{"at":"2026-12-23T11:53:40.984Z","mode":"quiz","result":"know","wordId":"138","word":"interdisciplinary"}
+{"at":"2026-12-23T11:54:01.827Z","mode":"flip","result":"know","wordId":"150","word":"stipend"}
+{"at":"2026-12-23T11:54:05.693Z","mode":"quiz","result":"know","wordId":"151","word":"fellowship"}
+{"at":"2026-12-23T11:54:17.285Z","mode":"flip","result":"fuzzy","wordId":"178","word":"practicum"}
+{"at":"2026-12-23T11:54:21.094Z","mode":"quiz","result":"know","wordId":"387","word":"heatstroke"}
+{"at":"2026-12-23T11:54:25.435Z","mode":"flip","result":"easy","wordId":"481","word":"scalability"}
+{"at":"2026-12-23T11:54:32.660Z","mode":"flip","result":"easy","wordId":"482","word":"distributed systems"}
+{"at":"2026-12-23T11:54:35.602Z","mode":"flip","result":"easy","wordId":"484","word":"kernel"}
+{"at":"2026-12-23T11:55:15.976Z","mode":"flip","result":"fuzzy","wordId":"440","word":"wing it"}
