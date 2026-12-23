@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T13:51:24.524Z`
+> Generated at: `2026-12-23T14:21:25.290Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.93
-- **Theta:** 1.7159999999999995
-- **Total Reviews:** 285
+- **Band:** 7.92
+- **Theta:** 1.704
+- **Total Reviews:** 288
 - **Total Words:** 547
 - **Status Breakdown:** mastered 0 | familiar 3 | learning 161 | new 383
-- **Target Difficulty:** Band 7.93 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Target Difficulty:** Band 7.92 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -234,6 +234,7 @@
 - **strep throat** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 1.101) — 链球菌性咽喉炎 — note: 北美日常和门诊极其常用的病名，通常作不可数名词，前不加冠词（have strep throat / test positive for strep）。和普通病毒引起的 sore throat（喉咙痛）不同，strep throat 是细菌感染，需要咽拭子（throat swab）确诊并用抗生素治疗。; mnemonic: strep 是 streptococcus（链球菌）的简称——细菌像一串珠链一样卡在 throat（喉咙）里发炎作祟，痛得吞口水像吞刀片。
 - **salvage title** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 1.149) — 报废/事故车 title — note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。; mnemonic: salvage 本意是“海难打捞、抢救残骸”；想象一辆撞毁或泡水的车被拖回来“抢救拼装”，它的产权证上就被盖了 salvage 这个红章。
 - **comprehensive coverage** (category: 交通与买车, lapses: 1, wrong: 2, correct: 2, stability: 3.402) — 综合险（盗窃冰雹等） — note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。; mnemonic: 读作 com-pre-HEN-sive，可拆为 com-（全部）+ -prehens-（抓住，同 comprehend）+ -ive，coverage 则是 cover（盖住）+ -age；想象海滩度假时用一张超大浴巾把整辆车严严实实盖住，连盗窃、冰雹、洪水等非碰撞损失都被“全抓住、全盖住”，这就是综合险。
+- **impound** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 扣押（车辆） — note: 正式法律与执法用词，常见于被动语态（get/be impounded），被扣车辆停放的场地叫 impound lot（扣车场）。除扣押车辆外，还可用于官方扣押违禁物品、文件或资产，注意不要和 impose（强加）混淆。; mnemonic: im-（进入……里面）+ pound（词源同“圈栏、收容所”，并非货币英镑）；想象违停车被拖进铁丝网围起来的“大圈栏”关禁闭，交足罚款拖车费才能领走。
 - **gratuity** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.069) — 小费；赏金（正式/账单用语） — note: 属于正式书面语，最常见于餐厅账单、酒店服务或雇佣合同里，口语日常还是用 tip。常见用法为 gratuity included（已含小费）或 automatic gratuity（自动加收的服务费），一般按不可数或单数名词使用。; mnemonic: 和 gratis（免费的）、grateful（感激的）同源，核心含义都是“出于谢意额外给的钱”。
 - **savory** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — 咸香可口的；鲜美的 — note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。; mnemonic: 和 savor（细细品尝）同源——值得慢嚼细品的咸鲜好味道。
 - **malfunction** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — （机器/设备等）出故障；失灵 — note: 比口语里的 break down 或 stop working 更正式精准，广泛用于电器说明书、航空安全与雅思科技话题写作。作动词是不及物动词（The sensor malfunctioned），不能用于被动语态；作名词常搭配 experience 或 suffer。; mnemonic: mal-（坏、不良，如 malware 恶意软件）+ function（功能），功能变“坏”就是失灵出故障。
@@ -282,9 +283,6 @@
 
 ## Due Soon
 
-- [OVERDUE] **hydroplane** (交通与买车) — due `2026-12-23T13:30:57.494Z` — （雨天轮胎）水滑打滑
-- [OVERDUE] **throughput** (计算机工程) — due `2026-12-23T13:31:16.099Z` — 吞吐量
-- [OVERDUE] **impound** (交通与买车) — due `2026-12-23T13:37:11.862Z` — 扣押（车辆）
 - [OVERDUE] **curriculum vitae** (求职与实习) — due `2026-12-23T13:37:39.616Z` — 学术履历；详尽个人简历（CV）
 - [OVERDUE] **escrow** (租房流程) — due `2026-12-23T13:39:42.137Z` — 第三方托管账户；托管资金
 - [OVERDUE] **compostable** (日常生活) — due `2026-12-23T13:44:51.237Z` — 可堆肥降解的
@@ -301,6 +299,7 @@
 - [DUE SOON] **lapse** (入境与身份) — due `2026-12-23T21:45:16.000Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **creditworthiness** (银行与税务) — due `2026-12-23T21:46:42.251Z` — 信用度；资信状况
 - [DUE SOON] **discretionary spending** (银行与税务) — due `2026-12-23T21:48:12.006Z` — 可自由支配支出
+- [DUE SOON] **impound** (交通与买车) — due `2026-12-23T22:44:13.556Z` — 扣押（车辆）
 - [DUE SOON] **liability** (租房流程) — due `2026-12-23T23:56:52.253Z` — 法律责任；赔偿责任；负债
 - [DUE SOON] **constructive criticism** (求职与实习) — due `2026-12-24T01:42:09.540Z` — 建设性批评；有价值的改进建议
 - [DUE SOON] **override** (校园学术) — due `2026-12-24T11:35:59.488Z` — 特批；覆盖（原有限制）
@@ -378,60 +377,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due), withholding (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), antihistamine (weak/due), strep throat (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.93
-- **Target Words:** salvage title (weak/due), lien (weak/due), comprehensive coverage (weak), defensive driving (due), hydroplane (due)
+- **Target Difficulty:** Band 7.92
+- **Target Words:** salvage title (weak/due), lien (weak/due), impound (weak/due), comprehensive coverage (weak), defensive driving (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), employment verification (due), STEM extension
-
-### 计算机工程 Practice (`计算机工程`)
-- **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.93
-- **Target Words:** schematic (weak), microcontroller (due), throughput (due), firmware, signal processing
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** occupancy (weak/due), landlord (due), guarantor, vicinity
+
+### 计算机工程 Practice (`计算机工程`)
+- **Scenario:** Practical conversation set around 计算机工程 topics.
+- **Target Difficulty:** Band 7.92
+- **Target Words:** schematic (weak), microcontroller (due), firmware, signal processing, latency
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.93
+- **Target Difficulty:** Band 7.92
 - **Target Words:** customs (due)
