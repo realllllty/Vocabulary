@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T12:26:38.522Z`
+> Generated at: `2026-12-23T12:36:32.960Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.51
-- **Theta:** 1.2119999999999995
-- **Total Reviews:** 223
+- **Band:** 7.49
+- **Theta:** 1.1880000000000002
+- **Total Reviews:** 225
 - **Total Words:** 547
 - **Status Breakdown:** mastered 0 | familiar 2 | learning 133 | new 412
-- **Target Difficulty:** Band 7.51 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Target Difficulty:** Band 7.49 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -242,9 +242,11 @@
 - **eviction** (category: 租房流程, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 依法驱逐；赶出房屋 — note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。; mnemonic: e-（向外）+ vict（征服、赢得，同 victory）+ -ion：房东靠法庭胜诉令把违约租客彻底“赢”出门外。
 - **occupancy** (category: 租房生活, lapses: 0, wrong: 0, correct: 0, stability: 1.931) — 居住人数上限；入住率；占有 — note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。; mnemonic: 来自 occupy（占据、居住），加名词后缀 -ancy → 房子被“占据”的状态：租房指最多住几人，酒店指入住率。
 - **coinsurance** (category: 医疗与保险, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 共同保险（按比例分担） — note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。; mnemonic: co-（共同）+ insurance（保险）——跨过免赔额门槛后，保险公司和你按比例“切蛋糕”分担账单，例如 80/20 分账，你那 20% 就是 coinsurance。
+- **a fair amount of** (category: 俚语与口语, lapses: 0, wrong: 0, correct: 0, stability: 1.934) — 相当数量的；不少 — note: 比 a lot of 更克制得体，雅思口语、写作和职场邮件都能用，属于自然的中性偏正式表达。语法上只能接不可数名词（如 time、effort、money、criticism），接复数可数名词要换成 a fair number of。若想表达“相当多但并非海量”，它比 a huge amount of 听起来更客观、更有分寸感。; mnemonic: fair 在这里不是“公平”，而是“相当、不小”，就像裁判给了个“还算体面的分量”——不夸张到海啸级别，但实打实不少。
 - **constructive criticism** (category: 求职与实习, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 建设性批评；有价值的改进建议 — note: 不可数名词，切勿误加不定冠词（不能说 a constructive criticism，若指一条具体建议可用 a piece of constructive criticism）。与 destructive criticism（恶意/破坏性指责）相对，常见动词搭配为 give / offer / accept / respond to constructive criticism。; mnemonic: constructive（词根 struct 建造，像搭脚手架）+ criticism（指出问题）→ 不是拆台砸场子，而是帮你把楼修得更结实的批评。
 - **liquid assets** (category: 入境与身份, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 流动资产 — note: 金融与签证财务审核高频术语，通常用复数。指现金、活期存款、货币基金、可随时交易的股票等；反义概念是 illiquid assets / fixed assets（非流动资产/固定资产，如房产）。; mnemonic: liquid（液体的、像水一样能随时流转的）+ assets（资产）→ 像现金一样能迅速“变现流转”的资产，不像房产那样变现慢。
 - **credential** (category: 入境与身份, lapses: 0, wrong: 0, correct: 0, stability: 1.931) — 学历证书；资质证明；证件 — note: 多用复数 credentials，泛指学历、执业资格证、记者证、乃至账号登录凭证（login credentials）。单数亦可用于学术语境（e.g. a teaching credential）。; mnemonic: 词根 cred- 表示“相信、信用”（同 credit 信用、credible 可信的）→ 拿出去让人“相信你确实有本事、有资格”的凭证。
+- **academic probation** (category: 入境与身份, lapses: 0, wrong: 0, correct: 0, stability: 1.935) — 学业警告；留校察看 — note: 不可数名词，固定搭配 placed on academic probation（被给予学业警告）与 removed from probation。probation 在职场指“试用期”，在司法领域则指“缓刑”，需结合语境判断。; mnemonic: probation 词根 prob- 表示“检验、证明”（同 prove）→ 给你一段“观察考验期”，证明你能不能达标翻盘。
 - **reinstatement** (category: 入境与身份, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 恢复（原身份或职位） — note: 正式法律、职场与移民术语，不可数为主。常用搭配 apply for / petition for reinstatement、reinstatement of status / benefits。动词是 reinstate（e.g. reinstate a former employee 恢复原职）。; mnemonic: re-（重新）+ in-（进入）+ state（状态）+ -ment → 把跌落出来的状态“重新放回”原位。
 
 ## Due Soon
@@ -262,8 +264,6 @@
 - [OVERDUE] **off the top of my head** (俚语与口语) — due `2026-12-22T22:10:22.648Z` — 凭直觉；临时想到的
 - [OVERDUE] **salvage title** (交通与买车) — due `2026-12-23T01:23:59.993Z` — 报废/事故车 title
 - [OVERDUE] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
-- [OVERDUE] **academic probation** (入境与身份) — due `2026-12-23T11:52:17.973Z` — 学业警告；留校察看
-- [OVERDUE] **a fair amount of** (俚语与口语) — due `2026-12-23T11:52:50.199Z` — 相当数量的；不少
 - [OVERDUE] **odds and ends** (俚语与口语) — due `2026-12-23T11:54:21.801Z` — 零碎杂物
 - [OVERDUE] **to be fair** (俚语与口语) — due `2026-12-23T11:54:41.340Z` — 说句公道话；平心而论
 - [OVERDUE] **get around to** (俚语与口语) — due `2026-12-23T11:54:54.405Z` — 终于抽空做
@@ -328,6 +328,8 @@
 - [DUE SOON] **practicum** (校园学术) — due `2026-12-25T09:59:05.285Z` — 实践课；实习课程
 - [DUE SOON] **occupancy** (租房生活) — due `2026-12-25T10:44:28.780Z` — 居住人数上限；入住率；占有
 - [DUE SOON] **credential** (入境与身份) — due `2026-12-25T10:45:32.873Z` — 学历证书；资质证明；证件
+- [DUE SOON] **academic probation** (入境与身份) — due `2026-12-25T10:52:40.481Z` — 学业警告；留校察看
+- [DUE SOON] **a fair amount of** (俚语与口语) — due `2026-12-25T10:52:50.924Z` — 相当数量的；不少
 - [DUE SOON] **no-show fee** (医疗与保险) — due `2026-12-25T11:33:38.699Z` — 爽约费；未如约就诊罚款
 - [DUE SOON] **on a side note** (俚语与口语) — due `2026-12-25T11:36:31.260Z` — 顺带一提；题外话
 - [DUE SOON] **swing by** (俚语与口语) — due `2026-12-25T11:36:59.101Z` — 顺路去；顺道拜访
@@ -345,60 +347,60 @@
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due)
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.51
-- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), off the top of my head (weak/due), opt in (weak/due)
+- **Target Difficulty:** Band 7.49
+- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak), defensive driving (due), lien (due), hydroplane (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due), employment verification (due)
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** schematic (weak/due), microcontroller (due), throughput (due), firmware, latency
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** occupancy (weak/due), landlord (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.51
+- **Target Difficulty:** Band 7.49
 - **Target Words:** customs (due)
