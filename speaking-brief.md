@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T11:41:24.327Z`
+> Generated at: `2026-12-23T11:46:28.591Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.31
-- **Theta:** 0.9719999999999996
-- **Total Reviews:** 182
+- **Band:** 7.21
+- **Theta:** 0.852
+- **Total Reviews:** 191
 - **Total Words:** 547
 - **Status Breakdown:** mastered 0 | familiar 2 | learning 130 | new 415
-- **Target Difficulty:** Band 7.31 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Target Difficulty:** Band 7.21 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -184,6 +184,10 @@
 
 ## Weak Words
 
+- **perishable** (category: 日常生活, lapses: 2, wrong: 2, correct: 0, stability: 0.35) — 易腐烂的（食品）；易变质物品 — note: 常用搭配 perishable goods / items / food；反义词是 non-perishable（耐储存的，如罐头、意面，常见于捐赠指南）。作名词时几乎总是用复数 perishables，指所有需要冷链保存的鲜货。; mnemonic: perish（消亡、腐坏）+ -able（易于……的），放两天就“死掉变坏”的生鲜食物。
+- **stamina** (category: 日常生活, lapses: 2, wrong: 2, correct: 0, stability: 0.35) — 耐力；持久力；体力 — note: 不可数名词，既指身体续航能力（physical stamina），也指脑力或意志持久力（mental stamina）。与侧重爆发力或肌肉力量的 strength、以及泛指综合体能的 fitness 不同，stamina 强调“撑得久”。常配动词 build、boost 或 lack。; mnemonic: 谐音“死待着哪（也不动）”，真有 stamina 的人哪怕长时间奔跑或加班也能稳稳扛住。
+- **repellent** (category: 日常生活, lapses: 2, wrong: 2, correct: 0, stability: 0.35) — 驱虫剂；驱蚊剂；防水/排斥的 — note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。; mnemonic: re-（向后）+ pel（推，同 propel 推进）+ -ent（物），把蚊虫统统“往后推开”的喷雾。
+- **jeopardize** (category: 入境与身份, lapses: 2, wrong: 2, correct: 0, stability: 0.35) — 危及；使陷入危险 — note: 书面与正式语境高频及物动词，比 endanger 更侧重危及抽象事物（如机会、名誉、安全、身份）。雅思写作常用来替代 hurt 或 damage，例如 jeopardize economic stability。; mnemonic: 词源来自法语 jeu parti（“胜负对半的赌局”），把重要东西押上赌局就是“置于危险境地”（名词 jeopardy）。
 - **tamper-evident** (category: 入境与身份, lapses: 2, wrong: 2, correct: 2, stability: 1) — 防拆封的；拆封有痕的 — note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。; mnemonic: tamper（擅自篡改、动手动脚）+ evident（明显的）→ 只要有人偷偷动过，痕迹立刻“明显”暴露出来。
 - **lapse** (category: 入境与身份, lapses: 1, wrong: 2, correct: 0, stability: 0.581) — （身份、合同、保险等）失效，中断；一时疏忽 — note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。; mnemonic: 拉丁词根 laps- 意为“滑落”（同 collapse 倒塌、elapse 时间流逝）→ 没盯紧，身份或合同就悄悄“滑掉”中断了。
 - **comprehensive coverage** (category: 交通与买车, lapses: 1, wrong: 2, correct: 1, stability: 1) — 综合险（盗窃冰雹等） — note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。; mnemonic: 读作 com-pre-HEN-sive，可拆为 com-（全部）+ -prehens-（抓住，同 comprehend）+ -ive，coverage 则是 cover（盖住）+ -age；想象海滩度假时用一张超大浴巾把整辆车严严实实盖住，连盗窃、冰雹、洪水等非碰撞损失都被“全抓住、全盖住”，这就是综合险。
@@ -192,7 +196,7 @@
 - **matriculation** (category: 校园学术, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 正式入学注册 — note: 极正式的英美高等教育书面词，常见于录取通知书、学籍条例与博士项目手册，如 matriculation fee / prior to matriculation。动词是 matriculate（into/at a university）。比日常说的 enrollment 更强调“正式入籍”的节点仪式感。; mnemonic: 词根 matri-（母、母体，如 alma mater 母校）+ -culate + -ation：正式登记进入“母校”的名册里，成为名正言顺的在校生。
 - **colloquium** (category: 校园学术, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 学术报告会；学术讨论会 — note: 常见于高校院系通知，通常比 seminar 更正式且规模更大，多邀请校外专家分享前沿成果，有时对全系开放。复数可作 colloquiums 或 colloquia。注意发音中 qu 读 /kw/，重音在第二个音节。; mnemonic: col-（共同）+ loqu-（说话，联想 eloquent 口才好的）+ -ium：学者们聚在一起“共同开讲讨论”的正式沙龙。
 - **extenuating circumstances** (category: 校园学术, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 情有可原的特殊情况（申请延期等用） — note: 英美高校教务与法律文书中的黄金固定搭配，几乎总是用复数形式，常见于请假、延期交卷（extension）或成绩申诉。注意别写成 extending；近义词为 mitigating circumstances（英校与法庭同样常用）。; mnemonic: extenuate（把……弄薄/减轻严重程度，含词根 tenu- 薄，如 tenuous）：拿出不可抗力的理由，把你迟交或失误的“过错厚度”削薄到值得体谅。
-- **chargeback** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 信用卡拒付；撤销交易退款 — note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。; mnemonic: charge（扣费）+ back（打回去）：商家乱扣费或不发货，你就让银行把那笔 charge 强行“退打回去”，原路追回本金。
+- **chargeback** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 1.089) — 信用卡拒付；撤销交易退款 — note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。; mnemonic: charge（扣费）+ back（打回去）：商家乱扣费或不发货，你就让银行把那笔 charge 强行“退打回去”，原路追回本金。
 - **creditworthiness** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 信用度；资信状况 — note: 正式金融与商业书面语，不可数名词，形容词形式为 creditworthy（资信良好的）。常用 assess / evaluate / establish / prove creditworthiness，比口语的 good credit 更严谨；注意它综合考量收入、负债和违约风险，不等同于单一的 credit score。; mnemonic: credit（信用）+ worth（值得）+ -iness（名词后缀）：拆开就是“值不值得别人借钱给你”的程度，即资信状况。
 - **beneficiary** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 受益人；收款人 — note: 法律、银行电汇和保险领域的正式词汇，复数为 beneficiaries，常见搭配有 designated beneficiary（指定受益人）和 name someone as beneficiary。在电汇表里它与 sender/originator 相对，在日常付款里更口语的词则是 recipient 或 payee。; mnemonic: benefit（利益、好处）+ -iary（……的人）：字面就是“最终拿到好处或这笔钱的那个人”，汇款里是收款人，保险里是受益人。
 - **overdraft** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 透支 — note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。; mnemonic: over（超出）+ draft（提款）：就像从水桶里舀水“舀过了头”，把本来不存在的钱也划出去了，账户立马变成红字负数。
@@ -206,14 +210,10 @@
 - **no-show fee** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 爽约费；未如约就诊罚款 — note: 在欧美诊所、牙科、理发店和餐厅预订政策中都很常见，注意 no-show 作定语带连字符（也可作名词指“爽约者”）。常见搭配有 charge/impose/waive a no-show fee；且医保几乎从不报销这类违约罚金，必须自付。; mnemonic: no-show 字面就是“没露面”的人——你约好了医生却放了鸽子，空出的诊室座位白白浪费，账单上就冒出一笔 no-show fee。
 - **salvage title** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 0.492) — 报废/事故车 title — note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。; mnemonic: salvage 本意是“海难打捞、抢救残骸”；想象一辆撞毁或泡水的车被拖回来“抢救拼装”，它的产权证上就被盖了 salvage 这个红章。
 - **gratuity** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 小费；赏金（正式/账单用语） — note: 属于正式书面语，最常见于餐厅账单、酒店服务或雇佣合同里，口语日常还是用 tip。常见用法为 gratuity included（已含小费）或 automatic gratuity（自动加收的服务费），一般按不可数或单数名词使用。; mnemonic: 和 gratis（免费的）、grateful（感激的）同源，核心含义都是“出于谢意额外给的钱”。
-- **savory** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 咸香可口的；鲜美的 — note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。; mnemonic: 和 savor（细细品尝）同源——值得慢嚼细品的咸鲜好味道。
-- **perishable** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 易腐烂的（食品）；易变质物品 — note: 常用搭配 perishable goods / items / food；反义词是 non-perishable（耐储存的，如罐头、意面，常见于捐赠指南）。作名词时几乎总是用复数 perishables，指所有需要冷链保存的鲜货。; mnemonic: perish（消亡、腐坏）+ -able（易于……的），放两天就“死掉变坏”的生鲜食物。
-- **malfunction** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — （机器/设备等）出故障；失灵 — note: 比口语里的 break down 或 stop working 更正式精准，广泛用于电器说明书、航空安全与雅思科技话题写作。作动词是不及物动词（The sensor malfunctioned），不能用于被动语态；作名词常搭配 experience 或 suffer。; mnemonic: mal-（坏、不良，如 malware 恶意软件）+ function（功能），功能变“坏”就是失灵出故障。
-- **grooming** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 个人仪容打理；宠物毛发护理 — note: 不可数名词，涵盖理发、修面、护肤等整套打理行为，比单纯的 haircut 更高阶宽泛。在职场和日常中是中性褒义词，在宠物护理里指剪毛洗澡（pet grooming），但在社会新闻语境里另有“诱骗未成年人”的贬义，需注意语境区分。; mnemonic: groom 原指细心照料马匹毛发的马夫，引申为把自己的头发、胡须、仪表收拾得干干净净。
-- **stamina** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 耐力；持久力；体力 — note: 不可数名词，既指身体续航能力（physical stamina），也指脑力或意志持久力（mental stamina）。与侧重爆发力或肌肉力量的 strength、以及泛指综合体能的 fitness 不同，stamina 强调“撑得久”。常配动词 build、boost 或 lack。; mnemonic: 谐音“死待着哪（也不动）”，真有 stamina 的人哪怕长时间奔跑或加班也能稳稳扛住。
-- **repellent** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 驱虫剂；驱蚊剂；防水/排斥的 — note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。; mnemonic: re-（向后）+ pel（推，同 propel 推进）+ -ent（物），把蚊虫统统“往后推开”的喷雾。
+- **savory** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — 咸香可口的；鲜美的 — note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。; mnemonic: 和 savor（细细品尝）同源——值得慢嚼细品的咸鲜好味道。
+- **malfunction** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — （机器/设备等）出故障；失灵 — note: 比口语里的 break down 或 stop working 更正式精准，广泛用于电器说明书、航空安全与雅思科技话题写作。作动词是不及物动词（The sensor malfunctioned），不能用于被动语态；作名词常搭配 experience 或 suffer。; mnemonic: mal-（坏、不良，如 malware 恶意软件）+ function（功能），功能变“坏”就是失灵出故障。
+- **grooming** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — 个人仪容打理；宠物毛发护理 — note: 不可数名词，涵盖理发、修面、护肤等整套打理行为，比单纯的 haircut 更高阶宽泛。在职场和日常中是中性褒义词，在宠物护理里指剪毛洗澡（pet grooming），但在社会新闻语境里另有“诱骗未成年人”的贬义，需注意语境区分。; mnemonic: groom 原指细心照料马匹毛发的马夫，引申为把自己的头发、胡须、仪表收拾得干干净净。
 - **cul-de-sac** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 死胡同；袋状住宅区街尾 — note: 欧美郊区地产和日常居住话题中的地道词，复数一般加在结尾写作 cul-de-sacs（正式语法偶见 culs-de-sac）。与含狭窄脏乱感的 dead-end street 不同，cul-de-sac 通常指宽敞整洁、带圆形掉头区的安静住宅街尾；也常比喻“事业/谈判的死局”。; mnemonic: 法语直译“袋子的底儿”（cul 底 + de 的 + sac 袋子），像布袋一样只有入口没有出口的小巷。
-- **don't sweat it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 别放在心上；小事一桩 — note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。; mnemonic: sweat 本义是“出汗”，紧张焦急才会吓出一身冷汗；don't sweat it 就是拍拍你肩膀说“这点破事别紧张到冒汗，没事的”。
 - **I'm down** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 我愿意；我加入（口语/俚语） — note: 高频美式口语俚语，用来爽快答应提议，语气比 I agree 或 Yes, I'd like to 随意热情得多，适合朋友和熟人之间，正式场合应改用 I'd be happy to。后面接动作或名词要搭配介词 for，如 I'm down for sushi / I'm down to go；别和情绪低落的 I feel down 混淆，后者通常带有伤心难过的语境。; mnemonic: 过去人们把名字“写下来（write down）”报名参加活动，久而久之 I'm down 就演变成了“把我记上，算我一份”。
 - **on a side note** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 顺带一提；题外话 — note: 比 by the way 更精致、更有条理，常见于职场邮件、演示汇报以及自然流畅的口语中，用来礼貌地插入补充信息而不打断主话题。固定搭配介词 on，不要误说 in a side note 或 at a side note；也可说 as a side note。插入后通常用逗号隔开，语气比 off-topic 柔和，暗示内容多少还算相关。; mnemonic: 想象在一份正式会议纪要的“侧边（side）”贴了一张黄色便利贴（note），正文谈完后顺手补一句相关但不是主线的小提醒。
 - **off the top of my head** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 凭直觉；临时想到的 — note: 地道且极具分寸感的口语及职场表达，用来给粗略估计、临时想法免责，表示“我没查证，先凭记忆说”。常见搭配是 not off the top of my head（一时想不起来），人称随主语变化（her/his/their head）。正式论文中不要使用，可改用 provisionally 或 without consulting the records；介词固定用 off，别说 from the top of my head（那是“从头开始”）。; mnemonic: 想象脑袋顶上（top of my head）像一摞便签，你没翻档案柜也没查手机，随手从最上面抽出一张就报出了答案。
@@ -222,11 +222,11 @@
 - **tag along** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 跟着一起去；蹭着去 — note: 亲切生动的美式口语，用来礼貌地请求加入别人既定的出行，或轻快地形容某人随行，带有“顺便跟着、不喧宾夺主”的意味。通常不及物使用，后面接“跟谁”需加介词 with（tag along with us），接目的可用 to（tag along to the concert）。正式场合宜用 join 或 accompany。; mnemonic: 想象一只挂在行李箱拉链上的小吊牌（tag），主人去哪儿，它就在后面一晃一晃地一路跟着（along）。
 - **wing it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 即兴发挥；临场应付 — note: 高频且生动的英语习语，指事先毫无准备、全靠临场反应顶过去，常见搭配是 just wing it 或 wing a presentation。语气偏口语且常带点无奈或自嘲，正式汇报里应换用 improvise 或 speak extemporaneously。注意这里 it 为固定虚指宾语，一般不能省略；也可把 it 换成具体活动名词，如 wing the speech。; mnemonic: 来自戏剧舞台：演员没背熟台词，只好躲在侧幕“边翼（wings）”偷听提词，硬着头皮上台临场胡侃圆场。
 - **steal** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 超值好货；捡了大便宜（口语） — note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。; mnemonic: 东西便宜到离谱，买回家心里暗爽得像“白偷（steal）”来的一样——没花几个钱却抱回宝贝。
-- **jeopardize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 危及；使陷入危险 — note: 书面与正式语境高频及物动词，比 endanger 更侧重危及抽象事物（如机会、名誉、安全、身份）。雅思写作常用来替代 hurt 或 damage，例如 jeopardize economic stability。; mnemonic: 词源来自法语 jeu parti（“胜负对半的赌局”），把重要东西押上赌局就是“置于危险境地”（名词 jeopardy）。
 - **cross-functional** (category: 求职与实习, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 跨职能的；跨部门协作的 — note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。; mnemonic: cross-（横跨）+ functional（各部门职能）→ 横着把研发、产品、法务、市场串成一条线的协作队。
 - **notarize** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 公证 — note: 美式拼写为 notarize，英式多为 notarise。常用于被动结构 have/get + 文件 + notarized（把文件公证）或 notarized copy（经公证的副本）。执行公证的人叫 notary public（公证员）。; mnemonic: note（记录）+ -ary（人，notary 公证员）+ -ize（使……化）→ 请公证员“记录核实并盖章”，即公证。
 - **withholding** (category: 入境与身份, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 预扣税款；扣缴 — note: 财务与报税常见不可数名词（也可指单笔扣税额）。常用搭配 tax withholding / withholding rate / adjust withholding。动词原形 withhold（过去式 withheld）还可表示“隐瞒、拒绝给予”（withhold information）。; mnemonic: with-（向后、留住）+ hold（拿住）→ 发工资前先把税款“扣住留下来”交给税务局，而不是全数发给你。
 - **biopsy** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 1, stability: 1) — 活组织检查；活检 — note: 正式且常见的医学名词，复数为 biopsies，动词化说法在日常也偶见，但更标准的是 perform/do/order a biopsy（医生做/开活检）和 undergo/have a biopsy（病人接受活检）。常搭配具体部位或方式，如 skin/needle/liver biopsy。; mnemonic: bio-（生命、活体）+ -opsy（看，同 autopsy 尸检）——autopsy 是看逝者，biopsy 则是从活体取一小块组织放到显微镜下“看个究竟”。
+- **don't sweat it** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 1, stability: 1.995) — 别放在心上；小事一桩 — note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。; mnemonic: sweat 本义是“出汗”，紧张焦急才会吓出一身冷汗；don't sweat it 就是拍拍你肩膀说“这点破事别紧张到冒汗，没事的”。
 - **schematic** (category: 计算机工程, lapses: 1, wrong: 1, correct: 1, stability: 1) — 原理图；电路图 — note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。; mnemonic: schema（方案/框架）+ -tic——把密密麻麻的连线抽离成清晰易读的“逻辑图解”，看它比盯着裸板顺线轻松得多。
 - **affidavit** (category: 入境与身份, lapses: 0, wrong: 2, correct: 0, stability: 1) — 宣誓书；书面证词 — note: 法律、移民及公证场景常用可数名词，典型搭配 sign / file / submit an affidavit，固定文书如 affidavit of support（经济担保宣誓书）。如果作伪证，将承担法律责任。; mnemonic: 拉丁语源原意是“他已立誓”——音近似“爱发誓的”，写下来并经宣誓签字的正式书面证词就是 affidavit。
 - **interdisciplinary** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 1) — 跨学科的 — note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。; mnemonic: inter-（在……之间）+ discipline（学科）+ -ary（形容词）：在不同学科的高墙之间打通走廊，就是“跨学科的”。
@@ -244,15 +244,6 @@
 
 ## Due Soon
 
-- [OVERDUE] **chargeback** (银行与税务) — due `2026-12-22T20:09:45.250Z` — 信用卡拒付；撤销交易退款
-- [OVERDUE] **savory** (日常生活) — due `2026-12-22T20:10:15.050Z` — 咸香可口的；鲜美的
-- [OVERDUE] **perishable** (日常生活) — due `2026-12-22T20:10:24.361Z` — 易腐烂的（食品）；易变质物品
-- [OVERDUE] **malfunction** (日常生活) — due `2026-12-22T20:10:34.493Z` — （机器/设备等）出故障；失灵
-- [OVERDUE] **grooming** (日常生活) — due `2026-12-22T20:10:55.413Z` — 个人仪容打理；宠物毛发护理
-- [OVERDUE] **stamina** (日常生活) — due `2026-12-22T20:11:04.682Z` — 耐力；持久力；体力
-- [OVERDUE] **repellent** (日常生活) — due `2026-12-22T20:11:44.623Z` — 驱虫剂；驱蚊剂；防水/排斥的
-- [OVERDUE] **don't sweat it** (俚语与口语) — due `2026-12-22T20:11:56.674Z` — 别放在心上；小事一桩
-- [OVERDUE] **jeopardize** (入境与身份) — due `2026-12-22T20:13:07.942Z` — 危及；使陷入危险
 - [OVERDUE] **notarize** (入境与身份) — due `2026-12-22T20:13:21.793Z` — 公证
 - [OVERDUE] **withholding** (入境与身份) — due `2026-12-22T20:13:47.613Z` — 预扣税款；扣缴
 - [OVERDUE] **phishing** (银行与税务) — due `2026-12-22T20:13:55.198Z` — 网络钓鱼诈骗
@@ -286,10 +277,10 @@
 - [OVERDUE] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [OVERDUE] **comprehensive coverage** (交通与买车) — due `2026-12-23T08:48:05.699Z` — 综合险（盗窃冰雹等）
 - [OVERDUE] **biopsy** (医疗与保险) — due `2026-12-23T09:15:36.178Z` — 活组织检查；活检
-- [DUE SOON] **interdisciplinary** (校园学术) — due `2026-12-23T11:43:35.311Z` — 跨学科的
-- [DUE SOON] **stipend** (校园学术) — due `2026-12-23T11:43:38.128Z` — 津贴；生活补助；助研/助教工资
-- [DUE SOON] **fellowship** (校园学术) — due `2026-12-23T11:43:39.761Z` — 研究型奖学金；院士资格；团体友谊
-- [DUE SOON] **practicum** (校园学术) — due `2026-12-23T11:45:02.544Z` — 实践课；实习课程
+- [OVERDUE] **interdisciplinary** (校园学术) — due `2026-12-23T11:43:35.311Z` — 跨学科的
+- [OVERDUE] **stipend** (校园学术) — due `2026-12-23T11:43:38.128Z` — 津贴；生活补助；助研/助教工资
+- [OVERDUE] **fellowship** (校园学术) — due `2026-12-23T11:43:39.761Z` — 研究型奖学金；院士资格；团体友谊
+- [OVERDUE] **practicum** (校园学术) — due `2026-12-23T11:45:02.544Z` — 实践课；实习课程
 - [DUE SOON] **heatstroke** (日常生活) — due `2026-12-23T11:47:16.267Z` — 中暑；热射病
 - [DUE SOON] **odometer** (交通与买车) — due `2026-12-23T11:50:29.089Z` — 里程表
 - [DUE SOON] **occupancy** (租房生活) — due `2026-12-23T11:50:50.140Z` — 居住人数上限；入住率；占有
@@ -322,6 +313,10 @@
 - [DUE SOON] **coinsurance** (医疗与保险) — due `2026-12-23T19:09:44.159Z` — 共同保险（按比例分担）
 - [DUE SOON] **reinstatement** (入境与身份) — due `2026-12-23T19:10:33.651Z` — 恢复（原身份或职位）
 - [DUE SOON] **1099** (银行与税务) — due `2026-12-23T20:04:07.301Z` — 1099 表（非雇员收入）
+- [DUE SOON] **perishable** (日常生活) — due `2026-12-23T20:07:05.100Z` — 易腐烂的（食品）；易变质物品
+- [DUE SOON] **stamina** (日常生活) — due `2026-12-23T20:08:44.205Z` — 耐力；持久力；体力
+- [DUE SOON] **repellent** (日常生活) — due `2026-12-23T20:09:25.550Z` — 驱虫剂；驱蚊剂；防水/排斥的
+- [DUE SOON] **jeopardize** (入境与身份) — due `2026-12-23T20:10:06.580Z` — 危及；使陷入危险
 - [DUE SOON] **liability** (租房流程) — due `2026-12-23T23:56:52.253Z` — 法律责任；赔偿责任；负债
 - [DUE SOON] **constructive criticism** (求职与实习) — due `2026-12-24T01:42:09.540Z` — 建设性批评；有价值的改进建议
 - [DUE SOON] **liquid assets** (入境与身份) — due `2026-12-24T01:53:21.116Z` — 流动资产
@@ -333,71 +328,77 @@
 - [DUE SOON] **deduction** (银行与税务) — due `2026-12-24T11:39:25.385Z` — 税前扣除
 - [DUE SOON] **copay** (医疗与保险) — due `2026-12-24T11:40:20.450Z` — 就诊自付费（定额挂号费）
 - [DUE SOON] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
+- [DUE SOON] **chargeback** (银行与税务) — due `2026-12-24T13:51:12.342Z` — 信用卡拒付；撤销交易退款
+- [DUE SOON] **savory** (日常生活) — due `2026-12-24T13:52:15.343Z` — 咸香可口的；鲜美的
+- [DUE SOON] **malfunction** (日常生活) — due `2026-12-24T13:53:17.405Z` — （机器/设备等）出故障；失灵
+- [DUE SOON] **grooming** (日常生活) — due `2026-12-24T13:53:53.988Z` — 个人仪容打理；宠物毛发护理
 - [DUE SOON] **interest rate** (银行与税务) — due `2026-12-25T08:03:07.896Z` — 利率
 - [DUE SOON] **contraband** (入境与身份) — due `2026-12-25T08:48:18.085Z` — 违禁品；走私品
 - [DUE SOON] **deferral** (校园学术) — due `2026-12-25T08:48:46.455Z` — 延期入学；延缓（办理/缴费）
 - [DUE SOON] **nonresident alien** (入境与身份) — due `2026-12-25T08:56:26.129Z` — 非居民外国人（税务身份）
 - [DUE SOON] **duration of status** (入境与身份) — due `2026-12-25T09:00:31.162Z` — 身份有效期（I-94 上标注为 D/S）
 - [DUE SOON] **guarantor waiver fee** (租房流程) — due `2026-12-25T09:44:51.183Z` — 担保人豁免费
+- [DUE SOON] **regalia** (校园学术) — due `2026-12-25T11:45:19.833Z` — 学位服
+- [DUE SOON] **don't sweat it** (俚语与口语) — due `2026-12-25T11:45:41.690Z` — 别放在心上；小事一桩
 
 ## Suggested Speaking Scenarios
 
-### 俚语与口语 Practice (`俚语与口语`)
-- **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.31
-- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), off the top of my head (weak/due), opt in (weak/due)
-
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** interdisciplinary (weak/due), bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due)
+
+### 俚语与口语 Practice (`俚语与口语`)
+- **Scenario:** Practical conversation set around 俚语与口语 topics.
+- **Target Difficulty:** Band 7.21
+- **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), off the top of my head (weak/due), opt in (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), withholding (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), defensive driving (due), lien (due), odometer (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** schematic (weak/due), throughput (due), firmware, microcontroller, latency
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.31
+- **Target Difficulty:** Band 7.21
 - **Target Words:** customs (due)
