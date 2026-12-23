@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T13:26:37.848Z`
+> Generated at: `2026-12-23T13:31:29.955Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.98
-- **Theta:** 1.7760000000000005
-- **Total Reviews:** 278
+- **Band:** 7.94
+- **Theta:** 1.7280000000000004
+- **Total Reviews:** 281
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 3 | learning 157 | new 387
-- **Target Difficulty:** Band 7.98 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 3 | learning 160 | new 384
+- **Target Difficulty:** Band 7.94 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -46,7 +46,7 @@
 - **high-key** `[learning]` — 非常；明摆着 — collocations: high-key need, high-key obsessed, high-key excited, high-key stressed; note: 纯正的年轻人口语及社交媒体俚语，用来坦荡甚至略带夸张地表达“真的很……、明摆着……”，千万别用于学术写作或商务邮件（正式语境用 genuinely、definitely 或 strongly）。在句子里通常放在动词或形容词之前，与 low-key 形成鲜明对照。注意它作副词时没有 -ly 后缀。
 - **steal** `[learning]` — 超值好货；捡了大便宜（口语） — collocations: an absolute steal, a steal at that price, total steal, such a steal; note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。
 
-### 入境与身份 (25)
+### 入境与身份 (26)
 
 - **secondary inspection** `[learning]` — 二次检查（进一步审查） — collocations: referred to secondary inspection, undergo secondary inspection, secondary inspection area, primary and secondary inspection; note: 不可数名词，常见搭配 be sent to / referred to secondary inspection。在美国入境时多因材料不全、同名重名或随机抽查触发，并非一定意味着违法，但通常需要额外等待。
 - **duration of status** `[learning]` — 身份有效期（I-94 上标注为 D/S） — collocations: admitted for duration of status, duration of status rule, maintain duration of status, duration of status notation; note: 美国移民记录常用术语（缩写 D/S），一般不加冠词（admitted for duration of status）。注意与 visa validity（签证贴纸有效期）区分：D/S 决定的是你在境内能合法停留多久，而非能否重新入境。
@@ -73,6 +73,7 @@
 - **administrative processing** `[learning]` — 行政审查（签证核查） — collocations: undergo administrative processing, under administrative processing, delayed by administrative processing, clear administrative processing; note: 不可数名词，外交与签证官方术语（留学圈俗称 check）。典型搭配 placed in / undergo administrative processing。语气比 investigation 柔和得多，指背景、专业或安全方面的例行复核。
 - **lapse** `[learning]` — （身份、合同、保险等）失效，中断；一时疏忽 — collocations: let a policy lapse, lapse in coverage, lapse in judgment, status lapsed; note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。
 - **tamper-evident** `[learning]` — 防拆封的；拆封有痕的 — collocations: tamper-evident envelope, tamper-evident seal, tamper-evident packaging, tamper-evident tape; note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。
+- **reentry** `[learning]` — 再次入境；重返 — collocations: reentry permit, smooth reentry, denied reentry, eligible for reentry; note: 美式常用连写 reentry（英式与部分正式文书写作 re-entry）。不可数名词为主，移民语境常见搭配 reentry permit（再入境许可证）、denied reentry（被拒绝再次入境）、smooth reentry。
 
 ### 医疗与保险 (16)
 
@@ -193,7 +194,7 @@
 - **benchmark** `[learning]` — 基准测试；基准 — collocations: industry benchmark, performance benchmark, run a benchmark, benchmark against; note: 可数名词，也可作及物动词（benchmark A against B，把 A 和 B 做基准对比）。切忌把 benchmark（标准化可复现的性能测试套件/标杆）与普通 ad-hoc test（临时测试）混为一谈。
 - **hardware-software co-design** `[learning]` — 软硬件协同设计 — collocations: hardware-software co-design methodology, hardware-software co-design framework, enable hardware-software co-design, FPGA hardware-software co-design; note: 不可数专业术语，常见于嵌入式系统、芯片架构与体系结构论文。注意拼写中 hardware-software 和 co-design 的连字符；讨论优势时常搭配 optimize performance/power trade-offs 或 partition tasks between hardware and software。
 
-### 银行与税务 (14)
+### 银行与税务 (16)
 
 - **chargeback** `[learning]` — 信用卡拒付；撤销交易退款 — collocations: file a chargeback, chargeback dispute, chargeback protection, chargeback fee; note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。
 - **creditworthiness** `[learning]` — 信用度；资信状况 — collocations: assess creditworthiness, demonstrate creditworthiness, overall creditworthiness, borrower's creditworthiness; note: 正式金融与商业书面语，不可数名词，形容词形式为 creditworthy（资信良好的）。常用 assess / evaluate / establish / prove creditworthiness，比口语的 good credit 更严谨；注意它综合考量收入、负债和违约风险，不等同于单一的 credit score。
@@ -201,6 +202,8 @@
 - **interest rate** `[learning]` — 利率 — collocations: high interest rate, raise interest rates, fixed interest rate, variable interest rate; note: 这是银行文件、新闻和日常谈贷款时都通用的中性词，常见搭配有 a high/low interest rate、raise/cut interest rates（美联储加息/降息）、the interest rate on a mortgage，口语里上下文清楚时也常简称 rates。注意形容利率高低用 high/low，不用 expensive/cheap；报具体数字时说 a 5% interest rate 或 at an interest rate of 5%。例如：I chose this savings account because it offers a 4.2% interest rate.（我选这个储蓄账户，是因为它的利率有 4.2%。）
 - **beneficiary** `[learning]` — 受益人；收款人 — collocations: designated beneficiary, primary beneficiary, name a beneficiary, beneficiary account; note: 法律、银行电汇和保险领域的正式词汇，复数为 beneficiaries，常见搭配有 designated beneficiary（指定受益人）和 name someone as beneficiary。在电汇表里它与 sender/originator 相对，在日常付款里更口语的词则是 recipient 或 payee。
 - **overdraft** `[learning]` — 透支 — collocations: overdraft fee, overdraft protection, accidental overdraft, cover an overdraft; note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。
+- **dispute a charge** `[learning]` — 对收费提出争议 — collocations: dispute a charge online, dispute an unauthorized charge, dispute a duplicate charge, right to dispute a charge; note: 信用卡客服与金融维权常用动词短语，注意 dispute 直接接宾语 charge/transaction，不加介词 about 或 against（错误：dispute about a charge）。名词形式为 billing dispute（账单争议），后续可能进入 chargeback（强制拒付）流程。
+- **freeze your credit** `[learning]` — 冻结信用 — collocations: freeze your credit report, temporarily freeze your credit, unfreeze your credit, credit freeze request; note: 实用金融短语，其中 your 会随主语变化（freeze his/their credit），名词形式为 credit freeze 或 security freeze，反义词是 unfreeze / lift a freeze。与 fraud alert 相比拦截力度更强，且在美国三大征信局办理通常是免费的。
 - **phishing** `[learning]` — 网络钓鱼诈骗 — collocations: phishing scam, phishing email, phishing link, fall for phishing; note: 网络安全与日常防骗高频词，不可数名词，常见搭配有 phishing email / scam / link / attack 和 fall for a phishing scam。注意区分它与普通的 hacking（黑客入侵系统）：phishing 靠心理欺骗让受害者自己交出账号密码。
 - **Form 8843** `[learning]` — 8843 表（F-1 无收入也要交） — collocations: file Form 8843, mail Form 8843, attach Form 8843, Form 8843 instructions; note: 美国税务专有名词（全称 Statement for Exempt Individuals），专有名词首字母大写且前不加 the，通常读作 Form eighty-eight forty-three。重点陷阱：即使全年没有任何美国收入，F-1 等符合条件的非居民也要单独填写并寄出 Form 8843。
 - **deduction** `[learning]` — 税前扣除 — collocations: standard deduction, itemized deduction, claim a tax deduction, payroll deduction; note: 税务与工资单高频词，搭配动词常用 claim / take / qualify for a deduction。在税务里注意区分 tax deduction（税前扣除，减少“应税收入”）和 tax credit（税收抵免，直接抵扣“应缴税款”，通常更划算）。
@@ -277,11 +280,11 @@
 
 ## Due Soon
 
-- [DUE SOON] **affidavit** (入境与身份) — due `2026-12-23T13:27:50.959Z` — 宣誓书；书面证词
-- [DUE SOON] **reconcile** (银行与税务) — due `2026-12-23T13:28:19.281Z` — 核对账目；对账
-- [DUE SOON] **lien** (交通与买车) — due `2026-12-23T13:30:02.038Z` — 留置权（贷款未清）
-- [DUE SOON] **hydroplane** (交通与买车) — due `2026-12-23T13:30:57.494Z` — （雨天轮胎）水滑打滑
-- [DUE SOON] **throughput** (计算机工程) — due `2026-12-23T13:31:16.099Z` — 吞吐量
+- [OVERDUE] **affidavit** (入境与身份) — due `2026-12-23T13:27:50.959Z` — 宣誓书；书面证词
+- [OVERDUE] **reconcile** (银行与税务) — due `2026-12-23T13:28:19.281Z` — 核对账目；对账
+- [OVERDUE] **lien** (交通与买车) — due `2026-12-23T13:30:02.038Z` — 留置权（贷款未清）
+- [OVERDUE] **hydroplane** (交通与买车) — due `2026-12-23T13:30:57.494Z` — （雨天轮胎）水滑打滑
+- [OVERDUE] **throughput** (计算机工程) — due `2026-12-23T13:31:16.099Z` — 吞吐量
 - [DUE SOON] **impound** (交通与买车) — due `2026-12-23T13:37:11.862Z` — 扣押（车辆）
 - [DUE SOON] **curriculum vitae** (求职与实习) — due `2026-12-23T13:37:39.616Z` — 学术履历；详尽个人简历（CV）
 - [DUE SOON] **escrow** (租房流程) — due `2026-12-23T13:39:42.137Z` — 第三方托管账户；托管资金
@@ -311,6 +314,8 @@
 - [DUE SOON] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
 - [DUE SOON] **formulary** (医疗与保险) — due `2026-12-24T12:36:41.765Z` — 医保药品目录；处方集
 - [DUE SOON] **tax treaty** (入境与身份) — due `2026-12-24T13:26:13.623Z` — 税收协定
+- [DUE SOON] **dispute a charge** (银行与税务) — due `2026-12-24T13:26:51.580Z` — 对收费提出争议
+- [DUE SOON] **freeze your credit** (银行与税务) — due `2026-12-24T13:27:51.238Z` — 冻结信用
 - [DUE SOON] **chargeback** (银行与税务) — due `2026-12-24T13:51:12.342Z` — 信用卡拒付；撤销交易退款
 - [DUE SOON] **savory** (日常生活) — due `2026-12-24T13:52:15.343Z` — 咸香可口的；鲜美的
 - [DUE SOON] **malfunction** (日常生活) — due `2026-12-24T13:53:17.405Z` — （机器/设备等）出故障；失灵
@@ -364,65 +369,66 @@
 - [DUE SOON] **over-the-counter** (医疗与保险) — due `2026-12-25T12:53:01.412Z` — 非处方的（OTC）
 - [DUE SOON] **colloquium** (校园学术) — due `2026-12-25T12:53:21.683Z` — 学术报告会；学术讨论会
 - [DUE SOON] **off the top of my head** (俚语与口语) — due `2026-12-25T12:56:03.696Z` — 凭直觉；临时想到的
+- [DUE SOON] **antihistamine** (医疗与保险) — due `2026-12-25T13:28:33.538Z` — 抗组胺药；抗过敏药
 
 ## Suggested Speaking Scenarios
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
-
-### 入境与身份 Practice (`入境与身份`)
-- **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.98
-- **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due), withholding (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
+
+### 入境与身份 Practice (`入境与身份`)
+- **Scenario:** Practical conversation set around 入境与身份 topics.
+- **Target Difficulty:** Band 7.94
+- **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due), withholding (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.98
-- **Target Words:** deductible (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
+- **Target Difficulty:** Band 7.94
+- **Target Words:** deductible (weak/due), over-the-counter (weak/due), antihistamine (weak/due), strep throat (weak/due), no-show fee (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak), defensive driving (due), lien (due), hydroplane (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), employment verification (due), STEM extension
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** schematic (weak), microcontroller (due), throughput (due), firmware, signal processing
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** occupancy (weak/due), landlord (due), guarantor, vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.98
+- **Target Difficulty:** Band 7.94
 - **Target Words:** customs (due)
