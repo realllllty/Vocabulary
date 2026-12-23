@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T12:36:32.960Z`
+> Generated at: `2026-12-23T12:41:36.832Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.49
-- **Theta:** 1.1880000000000002
-- **Total Reviews:** 225
+- **Band:** 7.59
+- **Theta:** 1.3079999999999998
+- **Total Reviews:** 235
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 133 | new 412
-- **Target Difficulty:** Band 7.49 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 134 | new 411
+- **Target Difficulty:** Band 7.59 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -65,13 +65,14 @@
 - **lapse** `[learning]` — （身份、合同、保险等）失效，中断；一时疏忽 — collocations: let a policy lapse, lapse in coverage, lapse in judgment, status lapsed; note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。
 - **tamper-evident** `[learning]` — 防拆封的；拆封有痕的 — collocations: tamper-evident envelope, tamper-evident seal, tamper-evident packaging, tamper-evident tape; note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。
 
-### 医疗与保险 (15)
+### 医疗与保险 (16)
 
 - **deductible** `[learning]` — 免赔额；自付额 — collocations: annual deductible, meet the deductible, high-deductible plan, deductible amount; note: 在美国医保中 deductible 作可数名词指“免赔额”（英式车险、旅游险常称 excess）。地道动词搭配是 meet/reach/satisfy the deductible（达到/自付满免赔额），而不是 finish the deductible；另外它作形容词意为“可抵税的”（tax-deductible）。
 - **copay** `[learning]` — 就诊自付费（定额挂号费） — collocations: office visit copay, prescription copay, flat copay, pay a copay; note: copay 是 copayment 的口语常用缩略形式，常见于美国医保卡正面（如 Primary $25 / Specialist $50），指每次就诊或取药时支付的固定金额。注意区分 copay（固定金额，如 $25）与 coinsurance（按百分比分担，如 20%）。
 - **coinsurance** `[learning]` — 共同保险（按比例分担） — collocations: coinsurance rate, 20% coinsurance, coinsurance payment, subject to coinsurance; note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。
 - **in-network** `[learning]` — 保险网络内的 — collocations: in-network provider, in-network care, in-network facility, stay in network; note: 作前置定语时加连字符（in-network provider/hospital/care），作表语时省略连字符并常接 for 或 with（Is this dentist in network for my plan?）。反义词是 out-of-network；预约医生时最实用的一句是 Do you accept my insurance as an in-network provider?。
 - **out-of-network** `[learning]` — 保险网络外的 — collocations: out-of-network provider, out-of-network charges, out-of-network deductible, out-of-network care; note: 这是美国医保的正式术语，但在日常聊天、医院前台和保险文件里都很常用，常搭配 out-of-network provider/doctor/hospital 与 out-of-network costs/charges，反义词是 in-network。作定语时保留连字符，作表语时通常写 out of network，并常补上 for my plan，因为同一家医院对不同保险计划可能一内一外；例：That hospital is out of network for my plan, so I went somewhere else（那家医院不在我这个保险计划的网络内，所以我去了别家）。
+- **formulary** `[learning]` — 医保药品目录；处方集 — collocations: drug formulary, on the formulary, preferred formulary, non-formulary medication; note: 医疗保险和医院药事中的核心术语，常指保险计划同意报销的处方药分级清单（preferred/tiered formulary）。常见搭配是 on the formulary（在目录内）和 non-formulary drug（目录外药品，自付极高或完全不报），介词用 on 而非 in。
 - **over-the-counter** `[learning]` — 非处方的（OTC） — collocations: over-the-counter medication, over-the-counter painkillers, available over the counter, over-the-counter remedy; note: 在美国口语、药房标识和保险文件里都常用，口语中常缩写为 OTC，常搭配 over-the-counter meds、allergy medicine、sleep aids，语域中性而非俚语。作定语放在名词前要带连字符，作状语则写 available over the counter（无需处方即可购买）；它与 prescription-only（仅凭处方）相对，且多数保险通常不报销这类药。例如：My doctor suggested trying an over-the-counter antihistamine for my seasonal allergies first（医生建议我先试试非处方抗组胺药来缓解季节性过敏）。
 - **antihistamine** `[learning]` — 抗组胺药；抗过敏药 — collocations: non-drowsy antihistamine, oral antihistamine, over-the-counter antihistamine, take an antihistamine; note: 既可数也可不可数，指缓解花粉症、荨麻疹或蚊虫叮咬等过敏反应的常见药物（如氯雷他定、西替利嗪）。药房选购时常见区分是 drowsy/first-generation（易嗜睡）与 non-drowsy antihistamine（无嗜睡），搭配动词用 take。
 - **triage** `[learning]` — 分诊；按轻重缓急排序处理 — collocations: triage nurse, emergency triage, triage patients, triage system; note: 最初是战地和急诊医学术语，如今在职场项目管理、客服工单和软件缺陷排查中也极高频，表示“资源有限时按紧迫程度排优先级”。作名词通常不可数（triage nurse / undergo triage）；作动词可直接接宾语（triage incoming patients / triage bug reports）。
@@ -199,7 +200,7 @@
 - **extenuating circumstances** (category: 校园学术, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 情有可原的特殊情况（申请延期等用） — note: 英美高校教务与法律文书中的黄金固定搭配，几乎总是用复数形式，常见于请假、延期交卷（extension）或成绩申诉。注意别写成 extending；近义词为 mitigating circumstances（英校与法庭同样常用）。; mnemonic: extenuate（把……弄薄/减轻严重程度，含词根 tenu- 薄，如 tenuous）：拿出不可抗力的理由，把你迟交或失误的“过错厚度”削薄到值得体谅。
 - **chargeback** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 1.089) — 信用卡拒付；撤销交易退款 — note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。; mnemonic: charge（扣费）+ back（打回去）：商家乱扣费或不发货，你就让银行把那笔 charge 强行“退打回去”，原路追回本金。
 - **creditworthiness** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 信用度；资信状况 — note: 正式金融与商业书面语，不可数名词，形容词形式为 creditworthy（资信良好的）。常用 assess / evaluate / establish / prove creditworthiness，比口语的 good credit 更严谨；注意它综合考量收入、负债和违约风险，不等同于单一的 credit score。; mnemonic: credit（信用）+ worth（值得）+ -iness（名词后缀）：拆开就是“值不值得别人借钱给你”的程度，即资信状况。
-- **beneficiary** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 受益人；收款人 — note: 法律、银行电汇和保险领域的正式词汇，复数为 beneficiaries，常见搭配有 designated beneficiary（指定受益人）和 name someone as beneficiary。在电汇表里它与 sender/originator 相对，在日常付款里更口语的词则是 recipient 或 payee。; mnemonic: benefit（利益、好处）+ -iary（……的人）：字面就是“最终拿到好处或这笔钱的那个人”，汇款里是收款人，保险里是受益人。
+- **beneficiary** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 1.07) — 受益人；收款人 — note: 法律、银行电汇和保险领域的正式词汇，复数为 beneficiaries，常见搭配有 designated beneficiary（指定受益人）和 name someone as beneficiary。在电汇表里它与 sender/originator 相对，在日常付款里更口语的词则是 recipient 或 payee。; mnemonic: benefit（利益、好处）+ -iary（……的人）：字面就是“最终拿到好处或这笔钱的那个人”，汇款里是收款人，保险里是受益人。
 - **overdraft** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 1.101) — 透支 — note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。; mnemonic: over（超出）+ draft（提款）：就像从水桶里舀水“舀过了头”，把本来不存在的钱也划出去了，账户立马变成红字负数。
 - **1099** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 1099 表（非雇员收入） — note: 美国 IRS 系列税表统称（如 1099-NEC 非雇员报酬、1099-INT 银行利息、1099-DIV 股息），口语读作 ten ninety-nine。由于 1099 通常没有预扣税，收到该表的人往往需要自己预留税款甚至按季预缴。; mnemonic: 1099 听起来像“十项九十九种副业”：只要不是正式老板发工资，包括自由职业、银行利息、投资分红等各种杂项收入，往往都归 1099 家族申报。
 - **discretionary spending** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 可自由支配支出 — note: 经济学、新闻与理财分析高频词，不可数名词，与 essential / mandatory spending（必要/刚性支出）相对。在政府预算新闻里它还专指“每年须经议会审批的可酌情拨款”，语境不同含义微调。; mnemonic: discretion（自行裁量权）+ spending（花销）：房租水电没得商量，而吃饭逛街旅行全凭你“自己拍板想不想花”，这就是可自由支配支出。
@@ -207,7 +208,7 @@
 - **strep throat** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 1.101) — 链球菌性咽喉炎 — note: 北美日常和门诊极其常用的病名，通常作不可数名词，前不加冠词（have strep throat / test positive for strep）。和普通病毒引起的 sore throat（喉咙痛）不同，strep throat 是细菌感染，需要咽拭子（throat swab）确诊并用抗生素治疗。; mnemonic: strep 是 streptococcus（链球菌）的简称——细菌像一串珠链一样卡在 throat（喉咙）里发炎作祟，痛得吞口水像吞刀片。
 - **salvage title** (category: 交通与买车, lapses: 1, wrong: 1, correct: 0, stability: 0.492) — 报废/事故车 title — note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。; mnemonic: salvage 本意是“海难打捞、抢救残骸”；想象一辆撞毁或泡水的车被拖回来“抢救拼装”，它的产权证上就被盖了 salvage 这个红章。
 - **comprehensive coverage** (category: 交通与买车, lapses: 1, wrong: 2, correct: 2, stability: 3.402) — 综合险（盗窃冰雹等） — note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。; mnemonic: 读作 com-pre-HEN-sive，可拆为 com-（全部）+ -prehens-（抓住，同 comprehend）+ -ive，coverage 则是 cover（盖住）+ -age；想象海滩度假时用一张超大浴巾把整辆车严严实实盖住，连盗窃、冰雹、洪水等非碰撞损失都被“全抓住、全盖住”，这就是综合险。
-- **gratuity** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 小费；赏金（正式/账单用语） — note: 属于正式书面语，最常见于餐厅账单、酒店服务或雇佣合同里，口语日常还是用 tip。常见用法为 gratuity included（已含小费）或 automatic gratuity（自动加收的服务费），一般按不可数或单数名词使用。; mnemonic: 和 gratis（免费的）、grateful（感激的）同源，核心含义都是“出于谢意额外给的钱”。
+- **gratuity** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.069) — 小费；赏金（正式/账单用语） — note: 属于正式书面语，最常见于餐厅账单、酒店服务或雇佣合同里，口语日常还是用 tip。常见用法为 gratuity included（已含小费）或 automatic gratuity（自动加收的服务费），一般按不可数或单数名词使用。; mnemonic: 和 gratis（免费的）、grateful（感激的）同源，核心含义都是“出于谢意额外给的钱”。
 - **savory** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — 咸香可口的；鲜美的 — note: 饮食英语里的核心词，刚好与 sweet（甜的）相对，专门指“咸的、鲜香的”（而不是“辣的”，也不是偏单一盐味的 salty）。英式拼写为 savoury；另外还可引申指“正派体面的”，常以否定形式出现（an unsavory reputation 名声不佳）。; mnemonic: 和 savor（细细品尝）同源——值得慢嚼细品的咸鲜好味道。
 - **malfunction** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — （机器/设备等）出故障；失灵 — note: 比口语里的 break down 或 stop working 更正式精准，广泛用于电器说明书、航空安全与雅思科技话题写作。作动词是不及物动词（The sensor malfunctioned），不能用于被动语态；作名词常搭配 experience 或 suffer。; mnemonic: mal-（坏、不良，如 malware 恶意软件）+ function（功能），功能变“坏”就是失灵出故障。
 - **grooming** (category: 日常生活, lapses: 1, wrong: 1, correct: 0, stability: 1.09) — 个人仪容打理；宠物毛发护理 — note: 不可数名词，涵盖理发、修面、护肤等整套打理行为，比单纯的 haircut 更高阶宽泛。在职场和日常中是中性褒义词，在宠物护理里指剪毛洗澡（pet grooming），但在社会新闻语境里另有“诱骗未成年人”的贬义，需注意语境区分。; mnemonic: groom 原指细心照料马匹毛发的马夫，引申为把自己的头发、胡须、仪表收拾得干干净净。
@@ -251,8 +252,6 @@
 
 ## Due Soon
 
-- [OVERDUE] **beneficiary** (银行与税务) — due `2026-12-22T21:52:13.961Z` — 受益人；收款人
-- [OVERDUE] **gratuity** (日常生活) — due `2026-12-22T21:55:09.331Z` — 小费；赏金（正式/账单用语）
 - [OVERDUE] **cross-functional** (求职与实习) — due `2026-12-22T22:02:52.816Z` — 跨职能的；跨部门协作的
 - [OVERDUE] **bursar** (校园学术) — due `2026-12-22T22:03:50.506Z` — 大学财务处；司库（收费办公室）
 - [OVERDUE] **matriculation** (校园学术) — due `2026-12-22T22:04:10.842Z` — 正式入学注册
@@ -264,13 +263,6 @@
 - [OVERDUE] **off the top of my head** (俚语与口语) — due `2026-12-22T22:10:22.648Z` — 凭直觉；临时想到的
 - [OVERDUE] **salvage title** (交通与买车) — due `2026-12-23T01:23:59.993Z` — 报废/事故车 title
 - [OVERDUE] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
-- [OVERDUE] **odds and ends** (俚语与口语) — due `2026-12-23T11:54:21.801Z` — 零碎杂物
-- [OVERDUE] **to be fair** (俚语与口语) — due `2026-12-23T11:54:41.340Z` — 说句公道话；平心而论
-- [OVERDUE] **get around to** (俚语与口语) — due `2026-12-23T11:54:54.405Z` — 终于抽空做
-- [OVERDUE] **telehealth** (医疗与保险) — due `2026-12-23T12:01:05.820Z` — 远程医疗；线上问诊
-- [OVERDUE] **pre-existing condition** (医疗与保险) — due `2026-12-23T12:01:12.654Z` — 既往病史；投保前已有的疾病
-- [OVERDUE] **moving violation** (交通与买车) — due `2026-12-23T12:01:55.646Z` — 动态交通违章（影响扣分/保费）
-- [OVERDUE] **compensation** (求职与实习) — due `2026-12-23T12:02:17.366Z` — 薪酬总包；报酬
 - [OVERDUE] **schematic** (计算机工程) — due `2026-12-23T12:02:33.100Z` — 原理图；电路图
 - [DUE SOON] **affidavit** (入境与身份) — due `2026-12-23T13:27:50.959Z` — 宣誓书；书面证词
 - [DUE SOON] **reconcile** (银行与税务) — due `2026-12-23T13:28:19.281Z` — 核对账目；对账
@@ -304,6 +296,7 @@
 - [DUE SOON] **deduction** (银行与税务) — due `2026-12-24T11:39:25.385Z` — 税前扣除
 - [DUE SOON] **copay** (医疗与保险) — due `2026-12-24T11:40:20.450Z` — 就诊自付费（定额挂号费）
 - [DUE SOON] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
+- [DUE SOON] **formulary** (医疗与保险) — due `2026-12-24T12:36:41.765Z` — 医保药品目录；处方集
 - [DUE SOON] **chargeback** (银行与税务) — due `2026-12-24T13:51:12.342Z` — 信用卡拒付；撤销交易退款
 - [DUE SOON] **savory** (日常生活) — due `2026-12-24T13:52:15.343Z` — 咸香可口的；鲜美的
 - [DUE SOON] **malfunction** (日常生活) — due `2026-12-24T13:53:17.405Z` — （机器/设备等）出故障；失灵
@@ -314,6 +307,8 @@
 - [DUE SOON] **opt in** (俚语与口语) — due `2026-12-24T14:00:54.627Z` — 选择加入；主动参加
 - [DUE SOON] **tag along** (俚语与口语) — due `2026-12-24T14:01:52.876Z` — 跟着一起去；蹭着去
 - [DUE SOON] **wing it** (俚语与口语) — due `2026-12-24T14:04:51.976Z` — 即兴发挥；临场应付
+- [DUE SOON] **beneficiary** (银行与税务) — due `2026-12-24T14:18:09.355Z` — 受益人；收款人
+- [DUE SOON] **gratuity** (日常生活) — due `2026-12-24T14:18:27.132Z` — 小费；赏金（正式/账单用语）
 - [DUE SOON] **overdraft** (银行与税务) — due `2026-12-24T14:47:28.942Z` — 透支
 - [DUE SOON] **deductible** (医疗与保险) — due `2026-12-24T14:48:08.763Z` — 免赔额；自付额
 - [DUE SOON] **strep throat** (医疗与保险) — due `2026-12-24T14:48:55.748Z` — 链球菌性咽喉炎
@@ -347,60 +342,60 @@
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due)
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak), defensive driving (due), lien (due), hydroplane (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.49
-- **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due), employment verification (due)
+- **Target Difficulty:** Band 7.59
+- **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), employment verification (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** schematic (weak/due), microcontroller (due), throughput (due), firmware, latency
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** occupancy (weak/due), landlord (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.49
+- **Target Difficulty:** Band 7.59
 - **Target Words:** customs (due)
