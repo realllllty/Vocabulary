@@ -1,12 +1,12 @@
 {
-  "band": 7.95,
-  "theta": 1.7400000000000002,
-  "reviews": 260,
+  "band": 7.98,
+  "theta": 1.7760000000000005,
+  "reviews": 278,
   "wordCount": 547,
   "statusCounts": {
-    "new": 396,
-    "learning": 149,
-    "familiar": 2,
+    "new": 387,
+    "learning": 157,
+    "familiar": 3,
     "mastered": 0
   },
   "categoryCounts": {

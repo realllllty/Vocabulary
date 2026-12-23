@@ -1,21 +1,3 @@
-{"at":"2026-12-23T11:51:23.101Z","mode":"quiz","result":"know","wordId":"428","word":"swing by"}
-{"at":"2026-12-23T11:52:16.876Z","mode":"flip","result":"fuzzy","wordId":"429","word":"tag along"}
-{"at":"2026-12-23T11:53:03.368Z","mode":"flip","result":"know","wordId":"309","word":"comprehensive coverage"}
-{"at":"2026-12-23T11:53:30.235Z","mode":"flip","result":"fuzzy","wordId":"271","word":"biopsy"}
-{"at":"2026-12-23T11:53:40.984Z","mode":"quiz","result":"know","wordId":"138","word":"interdisciplinary"}
-{"at":"2026-12-23T11:54:01.827Z","mode":"flip","result":"know","wordId":"150","word":"stipend"}
-{"at":"2026-12-23T11:54:05.693Z","mode":"quiz","result":"know","wordId":"151","word":"fellowship"}
-{"at":"2026-12-23T11:54:17.285Z","mode":"flip","result":"fuzzy","wordId":"178","word":"practicum"}
-{"at":"2026-12-23T11:54:21.094Z","mode":"quiz","result":"know","wordId":"387","word":"heatstroke"}
-{"at":"2026-12-23T11:54:25.435Z","mode":"flip","result":"easy","wordId":"481","word":"scalability"}
-{"at":"2026-12-23T11:54:32.660Z","mode":"flip","result":"easy","wordId":"482","word":"distributed systems"}
-{"at":"2026-12-23T11:54:35.602Z","mode":"flip","result":"easy","wordId":"484","word":"kernel"}
-{"at":"2026-12-23T11:55:15.976Z","mode":"flip","result":"fuzzy","wordId":"440","word":"wing it"}
-{"at":"2026-12-23T12:21:26.486Z","mode":"quiz","result":"know","wordId":"458","word":"steal"}
-{"at":"2026-12-23T12:23:28.942Z","mode":"flip","result":"fuzzy","wordId":"216","word":"overdraft"}
-{"at":"2026-12-23T12:23:53.630Z","mode":"flip","result":"know","wordId":"239","word":"recurring charge"}
-{"at":"2026-12-23T12:24:08.763Z","mode":"flip","result":"fuzzy","wordId":"244","word":"deductible"}
-{"at":"2026-12-23T12:24:13.412Z","mode":"quiz","result":"know","wordId":"257","word":"over-the-counter"}
 {"at":"2026-12-23T12:24:55.748Z","mode":"flip","result":"fuzzy","wordId":"265","word":"strep throat"}
 {"at":"2026-12-23T12:24:58.814Z","mode":"quiz","result":"know","wordId":"293","word":"odometer"}
 {"at":"2026-12-23T12:25:16.780Z","mode":"flip","result":"fuzzy","wordId":"21","word":"occupancy"}
@@ -58,3 +40,21 @@
 {"at":"2026-12-23T13:20:51.996Z","mode":"flip","result":"know","wordId":"509","word":"STEM extension"}
 {"at":"2026-12-23T13:20:55.088Z","mode":"flip","result":"easy","wordId":"511","word":"sponsorship"}
 {"at":"2026-12-23T13:20:57.329Z","mode":"flip","result":"easy","wordId":"512","word":"H-1B lottery"}
+{"at":"2026-12-23T13:20:59.263Z","mode":"flip","result":"easy","wordId":"520","word":"system design"}
+{"at":"2026-12-23T13:21:01.630Z","mode":"flip","result":"easy","wordId":"547","word":"negotiate an offer"}
+{"at":"2026-12-23T13:21:16.000Z","mode":"flip","result":"unknown","wordId":"78","word":"lapse"}
+{"at":"2026-12-23T13:21:54.851Z","mode":"quiz","result":"know","wordId":"80","word":"tamper-evident"}
+{"at":"2026-12-23T13:21:58.734Z","mode":"flip","result":"know","wordId":"532","word":"deliverable"}
+{"at":"2026-12-23T13:22:09.683Z","mode":"quiz","result":"know","wordId":"180","word":"colloquium"}
+{"at":"2026-12-23T13:22:29.458Z","mode":"flip","result":"fuzzy","wordId":"185","word":"extenuating circumstances"}
+{"at":"2026-12-23T13:22:42.251Z","mode":"quiz","result":"unknown","wordId":"200","word":"creditworthiness"}
+{"at":"2026-12-23T13:24:12.006Z","mode":"flip","result":"unknown","wordId":"237","word":"discretionary spending"}
+{"at":"2026-12-23T13:24:43.751Z","mode":"flip","result":"fuzzy","wordId":"390","word":"cul-de-sac"}
+{"at":"2026-12-23T13:24:51.696Z","mode":"flip","result":"know","wordId":"408","word":"off the top of my head"}
+{"at":"2026-12-23T13:25:05.150Z","mode":"flip","result":"know","wordId":"17","word":"guarantor"}
+{"at":"2026-12-23T13:25:15.008Z","mode":"flip","result":"know","wordId":"38","word":"secondary inspection"}
+{"at":"2026-12-23T13:25:25.050Z","mode":"flip","result":"know","wordId":"43","word":"reduced course load"}
+{"at":"2026-12-23T13:25:27.859Z","mode":"flip","result":"easy","wordId":"48","word":"compliance"}
+{"at":"2026-12-23T13:25:30.150Z","mode":"flip","result":"easy","wordId":"51","word":"exemption"}
+{"at":"2026-12-23T13:26:13.623Z","mode":"flip","result":"fuzzy","wordId":"62","word":"tax treaty"}
+{"at":"2026-12-23T13:26:22.838Z","mode":"flip","result":"know","wordId":"75","word":"consulate"}
