@@ -1,13 +1,13 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T13:41:30.510Z`
+> Generated at: `2026-12-23T13:51:24.524Z`
 
 ## Learner Level & Overview
 
 - **Band:** 7.93
 - **Theta:** 1.7159999999999995
-- **Total Reviews:** 283
+- **Total Reviews:** 285
 - **Total Words:** 547
 - **Status Breakdown:** mastered 0 | familiar 3 | learning 161 | new 383
 - **Target Difficulty:** Band 7.93 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
@@ -271,6 +271,7 @@
 - **eviction** (category: 租房流程, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 依法驱逐；赶出房屋 — note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。; mnemonic: e-（向外）+ vict（征服、赢得，同 victory）+ -ion：房东靠法庭胜诉令把违约租客彻底“赢”出门外。
 - **occupancy** (category: 租房生活, lapses: 0, wrong: 0, correct: 0, stability: 1.931) — 居住人数上限；入住率；占有 — note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。; mnemonic: 来自 occupy（占据、居住），加名词后缀 -ancy → 房子被“占据”的状态：租房指最多住几人，酒店指入住率。
 - **coinsurance** (category: 医疗与保险, lapses: 0, wrong: 0, correct: 0, stability: 2.024) — 共同保险（按比例分担） — note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。; mnemonic: co-（共同）+ insurance（保险）——跨过免赔额门槛后，保险公司和你按比例“切蛋糕”分担账单，例如 80/20 分账，你那 20% 就是 coinsurance。
+- **lien** (category: 交通与买车, lapses: 0, wrong: 0, correct: 0, stability: 1.921) — 留置权（贷款未清） — note: 法律与金融正式用词，发音 /liːn/ 不要误读成 /laɪən/。介词固定用 on（a lien on the car/title）；还清车贷后银行会出具 lien release（解除留置权证明），简称 lienholder 就是债权方。; mnemonic: 读音同 lean（倚靠、倾斜）；把车抵押给银行贷款时，银行像一只手“靠在、压在”你的车证上，没还清钱它就不松手。
 - **a fair amount of** (category: 俚语与口语, lapses: 0, wrong: 0, correct: 0, stability: 1.934) — 相当数量的；不少 — note: 比 a lot of 更克制得体，雅思口语、写作和职场邮件都能用，属于自然的中性偏正式表达。语法上只能接不可数名词（如 time、effort、money、criticism），接复数可数名词要换成 a fair number of。若想表达“相当多但并非海量”，它比 a huge amount of 听起来更客观、更有分寸感。; mnemonic: fair 在这里不是“公平”，而是“相当、不小”，就像裁判给了个“还算体面的分量”——不夸张到海啸级别，但实打实不少。
 - **hash out** (category: 俚语与口语, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 彻底讨论敲定（细节） — note: 非常地道的职场与日常口语表达，强调通过来回讨论、甚至带点争辩来最终理清并敲定细节，比 discuss 更具“务实达成一致”的画面感。正式公文宜用 negotiate 或 finalize。它是可分短语动词，宾语多为 details、plan、terms、agreement 等，遇到代词须放中间：hash it out。; mnemonic: hash 是把肉和蔬菜剁碎翻炒的“杂烩”；大家围坐在一起把分歧劈成小块反复翻炒，最后端出（out）一盘所有人都能接受的方案。
 - **vet** (category: 俚语与口语, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 仔细审查；核实 — note: 精炼有力的职场和新闻常用动词，比 check out 专业严谨得多，常指对候选人、供应商、消息来源或提案进行严格把关与背景核实。注意动词变化需要双写 t：vetted、vetting。在正式写作和商业沟通中非常加分，但日常随便看看新电影或新餐厅时依然用 check out，别大材小用。; mnemonic: vet 本是“兽医”的简称，赛马比赛前要由兽医从头到脚体检一遍才准上场——引申为把人、信息或方案彻底筛查验真。
@@ -281,14 +282,12 @@
 
 ## Due Soon
 
-- [OVERDUE] **reconcile** (银行与税务) — due `2026-12-23T13:28:19.281Z` — 核对账目；对账
-- [OVERDUE] **lien** (交通与买车) — due `2026-12-23T13:30:02.038Z` — 留置权（贷款未清）
 - [OVERDUE] **hydroplane** (交通与买车) — due `2026-12-23T13:30:57.494Z` — （雨天轮胎）水滑打滑
 - [OVERDUE] **throughput** (计算机工程) — due `2026-12-23T13:31:16.099Z` — 吞吐量
 - [OVERDUE] **impound** (交通与买车) — due `2026-12-23T13:37:11.862Z` — 扣押（车辆）
 - [OVERDUE] **curriculum vitae** (求职与实习) — due `2026-12-23T13:37:39.616Z` — 学术履历；详尽个人简历（CV）
 - [OVERDUE] **escrow** (租房流程) — due `2026-12-23T13:39:42.137Z` — 第三方托管账户；托管资金
-- [DUE SOON] **compostable** (日常生活) — due `2026-12-23T13:44:51.237Z` — 可堆肥降解的
+- [OVERDUE] **compostable** (日常生活) — due `2026-12-23T13:44:51.237Z` — 可堆肥降解的
 - [DUE SOON] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [DUE SOON] **thesis** (校园学术) — due `2026-12-23T18:52:56.414Z` — 学位论文；论点
 - [DUE SOON] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
@@ -358,6 +357,7 @@
 - [DUE SOON] **affidavit** (入境与身份) — due `2026-12-25T11:45:49.336Z` — 宣誓书；书面证词
 - [DUE SOON] **phishing** (银行与税务) — due `2026-12-25T11:47:56.580Z` — 网络钓鱼诈骗
 - [DUE SOON] **ITIN** (银行与税务) — due `2026-12-25T11:50:11.951Z` — 个人纳税人识别号
+- [DUE SOON] **lien** (交通与买车) — due `2026-12-25T11:52:04.650Z` — 留置权（贷款未清）
 - [DUE SOON] **low-key** (俚语与口语) — due `2026-12-25T11:55:47.897Z` — 低调的；有点
 - [DUE SOON] **high-key** (俚语与口语) — due `2026-12-25T11:55:49.484Z` — 非常；明摆着
 - [DUE SOON] **microcontroller** (计算机工程) — due `2026-12-25T11:56:08.133Z` — 微控制器；单片机
@@ -371,6 +371,8 @@
 - [DUE SOON] **colloquium** (校园学术) — due `2026-12-25T12:53:21.683Z` — 学术报告会；学术讨论会
 - [DUE SOON] **off the top of my head** (俚语与口语) — due `2026-12-25T12:56:03.696Z` — 凭直觉；临时想到的
 - [DUE SOON] **antihistamine** (医疗与保险) — due `2026-12-25T13:28:33.538Z` — 抗组胺药；抗过敏药
+- [DUE SOON] **coinsurance** (医疗与保险) — due `2026-12-25T13:45:28.967Z` — 共同保险（按比例分担）
+- [DUE SOON] **reinstatement** (入境与身份) — due `2026-12-25T13:46:13.325Z` — 恢复（原身份或职位）
 
 ## Suggested Speaking Scenarios
 
@@ -379,15 +381,15 @@
 - **Target Difficulty:** Band 7.93
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
-### 银行与税务 Practice (`银行与税务`)
-- **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.93
-- **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
-
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
 - **Target Difficulty:** Band 7.93
 - **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due), withholding (weak/due)
+
+### 银行与税务 Practice (`银行与税务`)
+- **Scenario:** Practical conversation set around 银行与税务 topics.
+- **Target Difficulty:** Band 7.93
+- **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
@@ -402,7 +404,7 @@
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
 - **Target Difficulty:** Band 7.93
-- **Target Words:** deductible (weak/due), over-the-counter (weak/due), antihistamine (weak/due), strep throat (weak/due), no-show fee (weak/due)
+- **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), antihistamine (weak/due), strep throat (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
@@ -412,7 +414,7 @@
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
 - **Target Difficulty:** Band 7.93
-- **Target Words:** salvage title (weak/due), comprehensive coverage (weak), defensive driving (due), lien (due), hydroplane (due)
+- **Target Words:** salvage title (weak/due), lien (weak/due), comprehensive coverage (weak), defensive driving (due), hydroplane (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
