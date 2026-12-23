@@ -1,10 +1,3 @@
-{"at":"2026-12-23T11:39:10.567Z","mode":"flip","result":"fuzzy","wordId":"228","word":"Form 8843"}
-{"at":"2026-12-23T11:39:25.385Z","mode":"flip","result":"fuzzy","wordId":"230","word":"deduction"}
-{"at":"2026-12-23T11:40:07.301Z","mode":"flip","result":"unknown","wordId":"233","word":"1099"}
-{"at":"2026-12-23T11:40:20.450Z","mode":"flip","result":"fuzzy","wordId":"245","word":"copay"}
-{"at":"2026-12-23T11:40:32.984Z","mode":"flip","result":"know","wordId":"248","word":"in-network"}
-{"at":"2026-12-23T11:41:16.054Z","mode":"flip","result":"fuzzy","wordId":"285","word":"defensive driving"}
-{"at":"2026-12-23T11:41:17.955Z","mode":"flip","result":"easy","wordId":"462","word":"firmware"}
 {"at":"2026-12-23T11:41:36.342Z","mode":"flip","result":"fuzzy","wordId":"199","word":"chargeback"}
 {"at":"2026-12-23T11:42:39.343Z","mode":"flip","result":"fuzzy","wordId":"361","word":"savory"}
 {"at":"2026-12-23T11:43:05.100Z","mode":"flip","result":"unknown","wordId":"363","word":"perishable"}
@@ -58,3 +51,10 @@
 {"at":"2026-12-23T12:38:22.250Z","mode":"quiz","result":"know","wordId":"281","word":"pre-existing condition"}
 {"at":"2026-12-23T12:38:26.667Z","mode":"flip","result":"know","wordId":"312","word":"moving violation"}
 {"at":"2026-12-23T12:38:31.248Z","mode":"quiz","result":"know","wordId":"522","word":"compensation"}
+{"at":"2026-12-23T13:14:18.638Z","mode":"flip","result":"know","wordId":"465","word":"schematic"}
+{"at":"2026-12-23T13:14:21.715Z","mode":"flip","result":"easy","wordId":"488","word":"deadlock"}
+{"at":"2026-12-23T13:14:25.066Z","mode":"flip","result":"easy","wordId":"499","word":"inference"}
+{"at":"2026-12-23T13:14:38.282Z","mode":"flip","result":"easy","wordId":"531","word":"stakeholder"}
+{"at":"2026-12-23T13:15:00.542Z","mode":"flip","result":"easy","wordId":"410","word":"clutch"}
+{"at":"2026-12-23T13:15:45.025Z","mode":"flip","result":"fuzzy","wordId":"424","word":"hash out"}
+{"at":"2026-12-23T13:16:03.359Z","mode":"flip","result":"fuzzy","wordId":"425","word":"vet"}

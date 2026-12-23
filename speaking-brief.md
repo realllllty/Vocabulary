@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T12:41:36.832Z`
+> Generated at: `2026-12-23T13:16:29.553Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.59
-- **Theta:** 1.3079999999999998
-- **Total Reviews:** 235
+- **Band:** 7.76
+- **Theta:** 1.5119999999999998
+- **Total Reviews:** 242
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 134 | new 411
-- **Target Difficulty:** Band 7.59 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 140 | new 405
+- **Target Difficulty:** Band 7.76 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -25,7 +25,7 @@
 - **moving violation** `[learning]` — 动态交通违章（影响扣分/保费） — collocations: commit a moving violation, minor moving violation, record of moving violations, moving violation ticket; note: 美国交规和车险里的核心分类，专门用来和静态违章（如超时停车 parking ticket、车灯不亮 equipment violation）区分。它往往导致驾照扣分（points）和保费上涨，常搭配 commit、be cited for 或 dismiss a moving violation。
 - **impound** `[learning]` — 扣押（车辆） — collocations: impound a vehicle, get impounded, impound lot, impound fee; note: 正式法律与执法用词，常见于被动语态（get/be impounded），被扣车辆停放的场地叫 impound lot（扣车场）。除扣押车辆外，还可用于官方扣押违禁物品、文件或资产，注意不要和 impose（强加）混淆。
 
-### 俚语与口语 (15)
+### 俚语与口语 (18)
 
 - **don't sweat it** `[learning]` — 别放在心上；小事一桩 — collocations: don't sweat it, don't sweat the small stuff, don't sweat the details, no need to sweat it; note: 地道的美式口语安慰语，比 no problem 更有松弛感和人情味，常用于回应别人的小失误、道歉或焦虑，不适合严肃正式的商务道歉场合。it 指代刚才那件让人担心的小事，也可以换成具体名词，比如 Don't sweat the small stuff（别纠结鸡毛蒜皮的小事）。注意这里 sweat 是及物用法，别写成 don't sweat about it（虽然口语偶有，但最地道是不加 about）。
 - **I'm down** `[learning]` — 我愿意；我加入（口语/俚语） — collocations: I'm down for that, totally down to go, I'm down if you are, down for whatever; note: 高频美式口语俚语，用来爽快答应提议，语气比 I agree 或 Yes, I'd like to 随意热情得多，适合朋友和熟人之间，正式场合应改用 I'd be happy to。后面接动作或名词要搭配介词 for，如 I'm down for sushi / I'm down to go；别和情绪低落的 I feel down 混淆，后者通常带有伤心难过的语境。
@@ -34,7 +34,10 @@
 - **on a side note** `[learning]` — 顺带一提；题外话 — collocations: on a side note, just on a side note, as a quick side note, on a lighter side note; note: 比 by the way 更精致、更有条理，常见于职场邮件、演示汇报以及自然流畅的口语中，用来礼貌地插入补充信息而不打断主话题。固定搭配介词 on，不要误说 in a side note 或 at a side note；也可说 as a side note。插入后通常用逗号隔开，语气比 off-topic 柔和，暗示内容多少还算相关。
 - **to be fair** `[learning]` — 说句公道话；平心而论 — collocations: to be fair to someone, to be perfectly fair, to be fair though, well, to be fair; note: 非常高频的英语母语话语标记，在雅思口语 Part 3 表达平衡观点时尤为加分，能帮你自然地从批评过渡到客观肯定或补充背景。正式学术写作中可替换为 to be objective 或 in fairness。常放在句首或转折词 but/though 之后，后面接逗号；别错用成 to be fairly。
 - **off the top of my head** `[learning]` — 凭直觉；临时想到的 — collocations: right off the top of my head, name off the top of my head, estimate off the top of my head, not off the top of my head; note: 地道且极具分寸感的口语及职场表达，用来给粗略估计、临时想法免责，表示“我没查证，先凭记忆说”。常见搭配是 not off the top of my head（一时想不起来），人称随主语变化（her/his/their head）。正式论文中不要使用，可改用 provisionally 或 without consulting the records；介词固定用 off，别说 from the top of my head（那是“从头开始”）。
+- **clutch** `[learning]` — 关键时刻救场的；太及时了（俚语） — collocations: so clutch, clutch moment, clutch performance, make a clutch save; note: 源自美国体育圈、如今风靡年轻人口语的赞美俚语，专指在压力最大或最急需的那一刻发挥神效的人或物，比 awesome 更精准传神。只用于非正式对话和社交媒体，正式写作宜用 decisive、timely 或 crucial。可作表语或定语（a clutch shot / so clutch），也可以作动词表示“紧抓”。
 - **get around to** `[learning]` — 终于抽空做 — collocations: finally get around to, never get around to, get around to doing it, when I get around to it; note: 美式口语中极传神，专门用来表达“本来一直拖着没顾上，现在总算挤出时间去做”，多与 finally、never 或 eventually 搭配。最大的语法陷阱是这里的 to 是介词，后面必须接名词或动名词 doing（get around to replying），绝对不能接动词原形 reply。也可说 get round to（英式更常见）。
+- **hash out** `[learning]` — 彻底讨论敲定（细节） — collocations: hash out the details, hash out a plan, hash out an agreement, hash it out in person; note: 非常地道的职场与日常口语表达，强调通过来回讨论、甚至带点争辩来最终理清并敲定细节，比 discuss 更具“务实达成一致”的画面感。正式公文宜用 negotiate 或 finalize。它是可分短语动词，宾语多为 details、plan、terms、agreement 等，遇到代词须放中间：hash it out。
+- **vet** `[learning]` — 仔细审查；核实 — collocations: carefully vet candidates, vet a source, vet a proposal, thoroughly vetted; note: 精炼有力的职场和新闻常用动词，比 check out 专业严谨得多，常指对候选人、供应商、消息来源或提案进行严格把关与背景核实。注意动词变化需要双写 t：vetted、vetting。在正式写作和商业沟通中非常加分，但日常随便看看新电影或新餐厅时依然用 check out，别大材小用。
 - **opt in** `[learning]` — 选择加入；主动参加 — collocations: opt in to notifications, choose to opt in, opt-in feature, opt in or opt out; note: 比 sign up 更强调“经过自主选择、知情同意地加入”，在互联网产品、隐私协议、职场福利及新闻中高频出现。作不及物动词可单独用，接具体项目时需加介词 to 或 for（opt in to text alerts）；对应反义词为 opt out (of sth.)。语气中性偏正式，口语和书面语都得体。
 - **swing by** `[learning]` — 顺路去；顺道拜访 — collocations: swing by later, swing by the store, swing by my place, swing by to grab; note: 地道的美式口语，专指“顺便、短暂地绕去某地或找某人”，语气比 visit 轻松太多，暗含“不耽误太久、不必大费周章”的体贴感。后面可直接接地点（swing by the store），也可接人（swing by my place）；正式邮件中建议改用 stop by 或 drop by（或更正式的 visit）。注意这里不要加介词 at。
 - **tag along** `[learning]` — 跟着一起去；蹭着去 — collocations: mind if I tag along, tag along with friends, ask to tag along, happy to tag along; note: 亲切生动的美式口语，用来礼貌地请求加入别人既定的出行，或轻快地形容某人随行，带有“顺便跟着、不喧宾夺主”的意味。通常不及物使用，后面接“跟谁”需加介词 with（tag along with us），接目的可用 to（tag along to the concert）。正式场合宜用 join 或 accompany。
@@ -124,13 +127,14 @@
 - **thesis** `[learning]` — 学位论文；论点 — collocations: master's thesis, thesis defense, thesis statement, thesis option; note: 复数是不规则的 theses /ˈθiːsiːz/，写作中切勿写成 thesises。美式语境下 master's thesis 指硕士论文，doctoral dissertation 指博士论文；而在写作课里 thesis statement 指文章的核心论点句。
 - **census date** `[learning]` — 学籍普查日（学分锁定日） — collocations: on the census date, official census date, drop before the census date, census date deadline; note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。
 
-### 求职与实习 (7)
+### 求职与实习 (8)
 
 - **work authorization** `[learning]` — 合法工作许可 — collocations: valid work authorization, obtain work authorization, proof of work authorization, require work authorization; note: 美式职场与招聘表格中的高频不可数名词（英式多用 work permit）。常见句型为 have / hold / obtain work authorization，在网申问题里常与 sponsorship 并列出现；指代具体实体证件卡片时美国官方称为 EAD (Employment Authorization Document)。
 - **curriculum vitae** `[learning]` — 学术履历；详尽个人简历（CV） — collocations: submit a curriculum vitae, updated curriculum vitae, detailed curriculum vitae, attached curriculum vitae; note: 正式书面语，日常常缩写为 CV，复数形式为 curricula vitae（极少数也用 curriculum vitaes）。在北美，CV 专指学术、科研或医疗领域不限页数的详尽履历，与企业求职常用的一页 résumé 严格区分；在英国和欧洲，CV 则泛指所有求职简历。
 - **compensation** `[learning]` — 薪酬总包；报酬 — collocations: total compensation, compensation package, competitive compensation, equity compensation; note: 不可数名词，在求职语境下指包含底薪、奖金、股票和福利的整体回报，比 salary 含义更广，口语常简写为 comp 或 TC（total compensation）。另外在法律和日常语境中它也可表示“赔偿金”（compensation for damages/loss），需结合语境判断。
 - **employment verification** `[learning]` — 雇佣/入职背景核查 — collocations: conduct employment verification, employment verification letter, pass employment verification, employment verification process; note: 不可数名词，属于 background check（背景调查）中的核心环节，专门核实前雇主、职称、任职起止时间及离职原因。常见搭配为 conduct / complete / pass employment verification，与 criminal background check（无犯罪记录核查）有所区分。
 - **cross-functional** `[learning]` — 跨职能的；跨部门协作的 — collocations: cross-functional team, cross-functional collaboration, cross-functional project, cross-functional alignment; note: 正式职场与简历高频复合形容词，保留连字符，几乎只作前置定语修饰 team / collaboration / project / initiative。与 interdisciplinary（跨学科的，偏学术研究）不同，cross-functional 专指企业内不同业务职能之间的协作。
+- **stakeholder** `[learning]` — 利益相关者；项目干系人 — collocations: key stakeholder, stakeholder alignment, update stakeholders, stakeholder expectations; note: 可数名词，商务和项目管理核心词，涵义远比 shareholder（股东）宽泛，可包括客户、高管、合作团队乃至监管方。常见搭配为 key stakeholder、align with stakeholders、manage stakeholder expectations。
 - **deliverable** `[learning]` — 交付物；阶段性成果 — collocations: key deliverables, project deliverable, concrete deliverable, deliverable timeline; note: 商务及项目管理语境下常作可数名词（多用复数 deliverables），也可作形容词（意为“可交付的”）。注意它指具体可验收的文档、原型或代码成果，而不是笼统的 effort 或 work；常用搭配有 meet / submit / define deliverables。
 - **constructive criticism** `[learning]` — 建设性批评；有价值的改进建议 — collocations: offer constructive criticism, accept constructive criticism, welcome constructive criticism, give constructive criticism; note: 不可数名词，切勿误加不定冠词（不能说 a constructive criticism，若指一条具体建议可用 a piece of constructive criticism）。与 destructive criticism（恶意/破坏性指责）相对，常见动词搭配为 give / offer / accept / respond to constructive criticism。
 
@@ -153,7 +157,7 @@
 - **occupancy** `[learning]` — 居住人数上限；入住率；占有 — collocations: maximum occupancy, occupancy rate, double occupancy, occupancy limit; note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。
 - **vicinity** `[learning]` — 附近；周边地区 — collocations: in the vicinity, immediate vicinity, in the vicinity of, surrounding vicinity; note: 比 nearby / around 略正式，常用于租房说明、新闻和正式公告。固定介词搭配是 in the vicinity (of + 地点)，也可作粗略数量表达“大约”（in the vicinity of $500）。
 
-### 计算机工程 (13)
+### 计算机工程 (15)
 
 - **firmware** `[learning]` — 固件 — collocations: flash the firmware, firmware update, open-source firmware, outdated firmware; note: 不可数名词，不能说 *a firmware 或 *firmwares，需搭配 a firmware update / version / image 使用。刷写固件常搭配动词 flash 或 upgrade，切忌用 install 笼统代替专业语境下的 flash。
 - **microcontroller** `[learning]` — 微控制器；单片机 — collocations: 8-bit microcontroller, low-power microcontroller, program a microcontroller, microcontroller unit (MCU); note: 工程中常缩写作 MCU。注意区分 microcontroller（集成内存与 I/O，用于控制）和 microprocessor（纯处理器，需外接内存/芯片组，用于通用计算）。
@@ -166,8 +170,10 @@
 - **kernel** `[learning]` — 内核；核心 — collocations: monolithic kernel, kernel space, kernel module, kernel panic; note: 可数名词，常见于操作系统（Linux kernel）和并行计算（CUDA kernel / GPU kernel）两大语境。注意介词搭配：run in kernel space（运行于内核态），与 user space（用户态）相对；避免误拼成 *kernal。
 - **concurrency** `[learning]` — 并发；并发性 — collocations: high concurrency, concurrency control, concurrency model, concurrency bug; note: 不可数名词，形容词为 concurrent。经典辨析：concurrency（并发，指逻辑上同时处理多件事的结构）不同于 parallelism（并行，指物理上同一瞬间利用多核同时执行多件事）。
 - **race condition** `[learning]` — 竞态条件 — collocations: avoid a race condition, subtle race condition, trigger a race condition, prevent race conditions; note: 可数名词短语，常与 trigger / introduce / eliminate / prevent 连用。与 data race（数据竞争）略作区分：data race 专指无同步的并发内存读写（其中至少一次是写），而 race condition 范围更广，指任何依赖时序的错误。
+- **deadlock** `[learning]` — 死锁；僵局 — collocations: deadlock detection, deadlock prevention, avoid deadlock, enter a deadlock; note: 既可指具体一次死锁（cause a deadlock），也可作不可数名词泛指现象（deadlock detection/prevention）。与 livelock（活锁，线程不断重试改变状态却始终无法推进）以及 starvation（饥饿）区分；也可用于谈判陷入僵局。
 - **schema** `[learning]` — 数据库模式；结构定义 — collocations: database schema, schema migration, schema validation, JSON schema; note: 可数名词，复数形式既可以是 schemas（工程里最常见）也可以是 schemata（偏向语言学/哲学等学术语境）。在软件工程中多指数据库表结构（database schema）或 API/JSON 校验规范；与 instance（具体数据实例）相对。
 - **overfitting** `[learning]` — 过拟合 — collocations: prevent overfitting, severe overfitting, reduce overfitting, prone to overfitting; note: 不可数名词，动词为 overfit（overfit / overfitted），介词常接 to（overfit to the training data）；反义词是 underfitting（欠拟合）。写作中描述防范措施常用 mitigate / prevent overfitting。
+- **inference** `[learning]` — 推理（模型推断） — collocations: on-device inference, inference latency, real-time inference, batch inference; note: 在机器学习语境里多作不可数名词（run inference on the GPU），与 training（训练）成对出现；而在普通阅读/统计学中可数（draw an inference from evidence），指“推论、结论”，注意别混用含义。
 
 ### 银行与税务 (14)
 
@@ -231,8 +237,8 @@
 - **on a side note** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 1, stability: 1.994) — 顺带一提；题外话 — note: 比 by the way 更精致、更有条理，常见于职场邮件、演示汇报以及自然流畅的口语中，用来礼貌地插入补充信息而不打断主话题。固定搭配介词 on，不要误说 in a side note 或 at a side note；也可说 as a side note。插入后通常用逗号隔开，语气比 off-topic 柔和，暗示内容多少还算相关。; mnemonic: 想象在一份正式会议纪要的“侧边（side）”贴了一张黄色便利贴（note），正文谈完后顺手补一句相关但不是主线的小提醒。
 - **swing by** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 1, stability: 1.993) — 顺路去；顺道拜访 — note: 地道的美式口语，专指“顺便、短暂地绕去某地或找某人”，语气比 visit 轻松太多，暗含“不耽误太久、不必大费周章”的体贴感。后面可直接接地点（swing by the store），也可接人（swing by my place）；正式邮件中建议改用 stop by 或 drop by（或更正式的 visit）。注意这里不要加介词 at。; mnemonic: swing 是秋千顺势“荡过去”，by 是“经过旁边”——就像走主路时像摆钟一样轻巧地往旁边一拐，停两分钟办完事就走。
 - **steal** (category: 俚语与口语, lapses: 1, wrong: 1, correct: 1, stability: 2.021) — 超值好货；捡了大便宜（口语） — note: 比笼统的 good deal 更有惊喜感和表现力，是英语母语者逛街、聊租房或淘好物时的口语高频词，常与 absolute、total、real 搭配（an absolute steal / a steal at $50）。注意作“超值好货”时是单数可数名词，一定要加冠词 a/an，且仅用于轻松口语或商业促销语，正式报告中宜用 bargain 或 exceptional value。; mnemonic: 东西便宜到离谱，买回家心里暗爽得像“白偷（steal）”来的一样——没花几个钱却抱回宝贝。
-- **schematic** (category: 计算机工程, lapses: 1, wrong: 1, correct: 1, stability: 1) — 原理图；电路图 — note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。; mnemonic: schema（方案/框架）+ -tic——把密密麻麻的连线抽离成清晰易读的“逻辑图解”，看它比盯着裸板顺线轻松得多。
 - **affidavit** (category: 入境与身份, lapses: 0, wrong: 2, correct: 0, stability: 1) — 宣誓书；书面证词 — note: 法律、移民及公证场景常用可数名词，典型搭配 sign / file / submit an affidavit，固定文书如 affidavit of support（经济担保宣誓书）。如果作伪证，将承担法律责任。; mnemonic: 拉丁语源原意是“他已立誓”——音近似“爱发誓的”，写下来并经宣誓签字的正式书面证词就是 affidavit。
+- **schematic** (category: 计算机工程, lapses: 1, wrong: 1, correct: 2, stability: 2.675) — 原理图；电路图 — note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。; mnemonic: schema（方案/框架）+ -tic——把密密麻麻的连线抽离成清晰易读的“逻辑图解”，看它比盯着裸板顺线轻松得多。
 - **practicum** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 1.916) — 实践课；实习课程 — note: 北美及澳洲高等教育高频术语，多见于教育、社工、心理咨询、护理与数据科学项目。与纯打工性质的 internship 不同，practicum 通常是挂学分的正式必修课且有校内导师跟踪考评；复数常用 practicums 或 practica。; mnemonic: 核心一眼可见是 practice（实践）+ 拉丁语词尾 -um：把课本理论直接拖到真实教室、医院或公司里“练真格”的那门课。
 - **census date** (category: 校园学术, lapses: 0, wrong: 1, correct: 0, stability: 2.188) — 学籍普查日（学分锁定日） — note: 北美及澳洲高校行政关键节点，通常在学期开始后两到四周。此日期前退课多可全额退费且不进成绩单；此后退课往往计为 W（Withdrawn）。常见介词搭配为 on / by / before the census date。; mnemonic: census 原指“人口普查”：学校在这一天给全校学生的选课名单“查户口”拍照存档，过这天退课就会留下记录。
 - **interdisciplinary** (category: 校园学术, lapses: 0, wrong: 1, correct: 1, stability: 3.037) — 跨学科的 — note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。; mnemonic: inter-（在……之间）+ discipline（学科）+ -ary（形容词）：在不同学科的高墙之间打通走廊，就是“跨学科的”。
@@ -263,7 +269,6 @@
 - [OVERDUE] **off the top of my head** (俚语与口语) — due `2026-12-22T22:10:22.648Z` — 凭直觉；临时想到的
 - [OVERDUE] **salvage title** (交通与买车) — due `2026-12-23T01:23:59.993Z` — 报废/事故车 title
 - [OVERDUE] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
-- [OVERDUE] **schematic** (计算机工程) — due `2026-12-23T12:02:33.100Z` — 原理图；电路图
 - [DUE SOON] **affidavit** (入境与身份) — due `2026-12-23T13:27:50.959Z` — 宣誓书；书面证词
 - [DUE SOON] **reconcile** (银行与税务) — due `2026-12-23T13:28:19.281Z` — 核对账目；对账
 - [DUE SOON] **lien** (交通与买车) — due `2026-12-23T13:30:02.038Z` — 留置权（贷款未清）
@@ -297,6 +302,8 @@
 - [DUE SOON] **copay** (医疗与保险) — due `2026-12-24T11:40:20.450Z` — 就诊自付费（定额挂号费）
 - [DUE SOON] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
 - [DUE SOON] **formulary** (医疗与保险) — due `2026-12-24T12:36:41.765Z` — 医保药品目录；处方集
+- [DUE SOON] **hash out** (俚语与口语) — due `2026-12-24T13:15:45.025Z` — 彻底讨论敲定（细节）
+- [DUE SOON] **vet** (俚语与口语) — due `2026-12-24T13:16:03.359Z` — 仔细审查；核实
 - [DUE SOON] **chargeback** (银行与税务) — due `2026-12-24T13:51:12.342Z` — 信用卡拒付；撤销交易退款
 - [DUE SOON] **savory** (日常生活) — due `2026-12-24T13:52:15.343Z` — 咸香可口的；鲜美的
 - [DUE SOON] **malfunction** (日常生活) — due `2026-12-24T13:53:17.405Z` — （机器/设备等）出故障；失灵
@@ -337,65 +344,68 @@
 - [DUE SOON] **microcontroller** (计算机工程) — due `2026-12-25T11:56:08.133Z` — 微控制器；单片机
 - [DUE SOON] **tuberculosis screening** (入境与身份) — due `2026-12-25T11:59:52.492Z` — 结核筛查
 - [DUE SOON] **employment verification** (求职与实习) — due `2026-12-25T12:02:27.750Z` — 雇佣/入职背景核查
+- [DUE SOON] **steal** (俚语与口语) — due `2026-12-25T12:50:14.486Z` — 超值好货；捡了大便宜（口语）
+- [DUE SOON] **recurring charge** (银行与税务) — due `2026-12-25T12:52:41.630Z` — 周期性扣款
+- [DUE SOON] **over-the-counter** (医疗与保险) — due `2026-12-25T12:53:01.412Z` — 非处方的（OTC）
 
 ## Suggested Speaking Scenarios
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due)
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.59
-- **Target Words:** deductible (weak/due), coinsurance (weak/due), strep throat (weak/due), no-show fee (weak/due), biopsy (weak/due)
+- **Target Difficulty:** Band 7.76
+- **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak), defensive driving (due), lien (due), hydroplane (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), employment verification (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.59
-- **Target Words:** schematic (weak/due), microcontroller (due), throughput (due), firmware, latency
+- **Target Difficulty:** Band 7.76
+- **Target Words:** schematic (weak), microcontroller (due), throughput (due), firmware, latency
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** occupancy (weak/due), landlord (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.59
+- **Target Difficulty:** Band 7.76
 - **Target Words:** customs (due)
