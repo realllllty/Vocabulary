@@ -1,7 +1,7 @@
 {
-  "band": 7.5,
-  "theta": 1.2,
-  "reviews": 214,
+  "band": 7.51,
+  "theta": 1.2119999999999995,
+  "reviews": 223,
   "wordCount": 547,
   "statusCounts": {
     "new": 412,
