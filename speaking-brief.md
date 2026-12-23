@@ -1,21 +1,22 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T11:36:25.801Z`
+> Generated at: `2026-12-23T11:41:24.327Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.35
-- **Theta:** 1.0199999999999996
-- **Total Reviews:** 173
+- **Band:** 7.31
+- **Theta:** 0.9719999999999996
+- **Total Reviews:** 182
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 121 | new 424
-- **Target Difficulty:** Band 7.35 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 130 | new 415
+- **Target Difficulty:** Band 7.31 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
-### 交通与买车 (7)
+### 交通与买车 (8)
 
+- **defensive driving** `[learning]` — 防御性驾驶（课程） — collocations: defensive driving course, defensive driving techniques, complete defensive driving, defensive driving discount; note: 北美交规与车险中的高频术语，常用于吃罚单后消点（dismiss a ticket）或换取保费折扣，多与 course、class、technique 搭配。注意不要误译成“胆怯地开车”，它强调的是主动预判和风险规避。
 - **salvage title** `[learning]` — 报废/事故车 title — collocations: salvage title vehicle, buy a salvage title car, rebuilt or salvage title, salvage title history; note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。
 - **lien** `[learning]` — 留置权（贷款未清） — collocations: hold a lien on, pay off a lien, lien release, free of liens; note: 法律与金融正式用词，发音 /liːn/ 不要误读成 /laɪən/。介词固定用 on（a lien on the car/title）；还清车贷后银行会出具 lien release（解除留置权证明），简称 lienholder 就是债权方。
 - **odometer** `[learning]` — 里程表 — collocations: odometer reading, odometer rollback, digital odometer, check the odometer; note: 注意区分 odometer（累计总里程表）和 speedometer（实时车速表）以及 trip meter（单次小计里程表）。描述仪表读数常用动词 read（The odometer reads...），调表欺诈叫 odometer rollback/tampering。
@@ -64,10 +65,12 @@
 - **lapse** `[learning]` — （身份、合同、保险等）失效，中断；一时疏忽 — collocations: let a policy lapse, lapse in coverage, lapse in judgment, status lapsed; note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。
 - **tamper-evident** `[learning]` — 防拆封的；拆封有痕的 — collocations: tamper-evident envelope, tamper-evident seal, tamper-evident packaging, tamper-evident tape; note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。
 
-### 医疗与保险 (13)
+### 医疗与保险 (15)
 
 - **deductible** `[learning]` — 免赔额；自付额 — collocations: annual deductible, meet the deductible, high-deductible plan, deductible amount; note: 在美国医保中 deductible 作可数名词指“免赔额”（英式车险、旅游险常称 excess）。地道动词搭配是 meet/reach/satisfy the deductible（达到/自付满免赔额），而不是 finish the deductible；另外它作形容词意为“可抵税的”（tax-deductible）。
+- **copay** `[learning]` — 就诊自付费（定额挂号费） — collocations: office visit copay, prescription copay, flat copay, pay a copay; note: copay 是 copayment 的口语常用缩略形式，常见于美国医保卡正面（如 Primary $25 / Specialist $50），指每次就诊或取药时支付的固定金额。注意区分 copay（固定金额，如 $25）与 coinsurance（按百分比分担，如 20%）。
 - **coinsurance** `[learning]` — 共同保险（按比例分担） — collocations: coinsurance rate, 20% coinsurance, coinsurance payment, subject to coinsurance; note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。
+- **in-network** `[learning]` — 保险网络内的 — collocations: in-network provider, in-network care, in-network facility, stay in network; note: 作前置定语时加连字符（in-network provider/hospital/care），作表语时省略连字符并常接 for 或 with（Is this dentist in network for my plan?）。反义词是 out-of-network；预约医生时最实用的一句是 Do you accept my insurance as an in-network provider?。
 - **out-of-network** `[learning]` — 保险网络外的 — collocations: out-of-network provider, out-of-network charges, out-of-network deductible, out-of-network care; note: 这是美国医保的正式术语，但在日常聊天、医院前台和保险文件里都很常用，常搭配 out-of-network provider/doctor/hospital 与 out-of-network costs/charges，反义词是 in-network。作定语时保留连字符，作表语时通常写 out of network，并常补上 for my plan，因为同一家医院对不同保险计划可能一内一外；例：That hospital is out of network for my plan, so I went somewhere else（那家医院不在我这个保险计划的网络内，所以我去了别家）。
 - **over-the-counter** `[learning]` — 非处方的（OTC） — collocations: over-the-counter medication, over-the-counter painkillers, available over the counter, over-the-counter remedy; note: 在美国口语、药房标识和保险文件里都常用，口语中常缩写为 OTC，常搭配 over-the-counter meds、allergy medicine、sleep aids，语域中性而非俚语。作定语放在名词前要带连字符，作状语则写 available over the counter（无需处方即可购买）；它与 prescription-only（仅凭处方）相对，且多数保险通常不报销这类药。例如：My doctor suggested trying an over-the-counter antihistamine for my seasonal allergies first（医生建议我先试试非处方抗组胺药来缓解季节性过敏）。
 - **antihistamine** `[learning]` — 抗组胺药；抗过敏药 — collocations: non-drowsy antihistamine, oral antihistamine, over-the-counter antihistamine, take an antihistamine; note: 既可数也可不可数，指缓解花粉症、荨麻疹或蚊虫叮咬等过敏反应的常见药物（如氯雷他定、西替利嗪）。药房选购时常见区分是 drowsy/first-generation（易嗜睡）与 non-drowsy antihistamine（无嗜睡），搭配动词用 take。
@@ -97,7 +100,7 @@
 - **repellent** `[learning]` — 驱虫剂；驱蚊剂；防水/排斥的 — collocations: insect repellent, mosquito repellent, apply repellent, water-repellent fabric; note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。
 - **cul-de-sac** `[learning]` — 死胡同；袋状住宅区街尾 — collocations: quiet cul-de-sac, live on a cul-de-sac, end of a cul-de-sac, in a cul-de-sac; note: 欧美郊区地产和日常居住话题中的地道词，复数一般加在结尾写作 cul-de-sacs（正式语法偶见 culs-de-sac）。与含狭窄脏乱感的 dead-end street 不同，cul-de-sac 通常指宽敞整洁、带圆形掉头区的安静住宅街尾；也常比喻“事业/谈判的死局”。
 
-### 校园学术 (19)
+### 校园学术 (20)
 
 - **interdisciplinary** `[learning]` — 跨学科的 — collocations: interdisciplinary research, interdisciplinary approach, interdisciplinary collaboration, interdisciplinary program; note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。
 - **stipend** `[learning]` — 津贴；生活补助；助研/助教工资 — collocations: monthly stipend, living stipend, generous stipend, receive a stipend; note: 多用于学术、实习或公职语境，指固定发给学生或研究员的生活补助，通常与 salary（全职高薪）和 scholarship（一次性学费减免奖学金）区分。常用搭配：monthly stipend、living stipend、receive a stipend。
@@ -114,6 +117,7 @@
 - **finals week** `[learning]` — 期末周 — collocations: during finals week, survive finals week, finals week schedule, prepare for finals week; note: 北美校园最地道表达，多与介词 during 连用（during finals week），无须加定冠词 the。finals 在这里特指学期末综合考试（final exams），但在英国一些高校里 finals 可指毕业前的学位总考。
 - **proctored exam** `[learning]` — 监考考试 — collocations: online proctored exam, take a proctored exam, remote proctored exam, proctored exam requirement; note: 美式英语高频词；英式与雅思场景中更常使用 invigilated exam（监考人叫 invigilator）。在线教学时代常与 remote / online / webcam 连用，指须开摄像头并锁定屏幕的受监控考试。
 - **extenuating circumstances** `[learning]` — 情有可原的特殊情况（申请延期等用） — collocations: extenuating circumstances form, due to extenuating circumstances, claim extenuating circumstances, documented extenuating circumstances; note: 英美高校教务与法律文书中的黄金固定搭配，几乎总是用复数形式，常见于请假、延期交卷（extension）或成绩申诉。注意别写成 extending；近义词为 mitigating circumstances（英校与法庭同样常用）。
+- **commencement** `[learning]` — 毕业典礼；开始 — collocations: commencement ceremony, commencement speaker, spring commencement, attend commencement; note: 北美高校对毕业典礼的正式称谓，可单用也可说 commencement ceremony。而在普通英式或正式书面语中，commencement 仍主要表示“（某事、合同或课程的）开始”。常见介词搭配：at commencement。
 - **regalia** `[learning]` — 学位服 — collocations: academic regalia, graduation regalia, wear regalia, rent regalia; note: 美国高校的正式通知中常用 academic/graduation regalia 指学位帽、学位袍、垂布等整套装备，日常口语则多说 cap and gown。它通常作不可数集合名词，不说 a regalia 或 regalias，常与 wear、rent、purchase 搭配。例如：All master's candidates are required to wear regalia at commencement（所有硕士学位候选人参加毕业典礼时都必须穿学位服）。
 - **deferral** `[learning]` — 延期入学；延缓（办理/缴费） — collocations: request a deferral, admission deferral, deferral policy, tuition deferral; note: 高校招生与财务场景核心正式词，常见于申请延期入学（admission deferral）或缓交学费（tuition deferral）。动词为 defer（注意变形双写 r：deferred / deferring），搭配介词 to（defer admission to fall）。与 extension（延长作业/截止日）区分。
 - **thesis** `[learning]` — 学位论文；论点 — collocations: master's thesis, thesis defense, thesis statement, thesis option; note: 复数是不规则的 theses /ˈθiːsiːz/，写作中切勿写成 thesises。美式语境下 master's thesis 指硕士论文，doctoral dissertation 指博士论文；而在写作课里 thesis statement 指文章的核心论点句。
@@ -148,8 +152,9 @@
 - **occupancy** `[learning]` — 居住人数上限；入住率；占有 — collocations: maximum occupancy, occupancy rate, double occupancy, occupancy limit; note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。
 - **vicinity** `[learning]` — 附近；周边地区 — collocations: in the vicinity, immediate vicinity, in the vicinity of, surrounding vicinity; note: 比 nearby / around 略正式，常用于租房说明、新闻和正式公告。固定介词搭配是 in the vicinity (of + 地点)，也可作粗略数量表达“大约”（in the vicinity of $500）。
 
-### 计算机工程 (9)
+### 计算机工程 (10)
 
+- **firmware** `[learning]` — 固件 — collocations: flash the firmware, firmware update, open-source firmware, outdated firmware; note: 不可数名词，不能说 *a firmware 或 *firmwares，需搭配 a firmware update / version / image 使用。刷写固件常搭配动词 flash 或 upgrade，切忌用 install 笼统代替专业语境下的 flash。
 - **microcontroller** `[learning]` — 微控制器；单片机 — collocations: 8-bit microcontroller, low-power microcontroller, program a microcontroller, microcontroller unit (MCU); note: 工程中常缩写作 MCU。注意区分 microcontroller（集成内存与 I/O，用于控制）和 microprocessor（纯处理器，需外接内存/芯片组，用于通用计算）。
 - **schematic** `[learning]` — 原理图；电路图 — collocations: circuit schematic, schematic diagram, schematic capture, read a schematic; note: 在电子工程里常作可数名词表示电路原理图（schematic diagram 的简称），也可作形容词表示“简图式的”。注意不要与 PCB layout（物理布线图）混淆：schematic 关心电气连接关系，layout 关心实际铜箔走线。
 - **latency** `[learning]` — 延迟；潜伏期 — collocations: low latency, network latency, tail latency, reduce latency; note: 通常作不可数名词，常与 low / high / tail / round-trip 连用；复数 latencies 仅在统计多组延迟指标时偶见。注意区分 latency（单次请求的响应耗时）和 throughput（单位时间处理的请求总量）。
@@ -160,14 +165,18 @@
 - **schema** `[learning]` — 数据库模式；结构定义 — collocations: database schema, schema migration, schema validation, JSON schema; note: 可数名词，复数形式既可以是 schemas（工程里最常见）也可以是 schemata（偏向语言学/哲学等学术语境）。在软件工程中多指数据库表结构（database schema）或 API/JSON 校验规范；与 instance（具体数据实例）相对。
 - **overfitting** `[learning]` — 过拟合 — collocations: prevent overfitting, severe overfitting, reduce overfitting, prone to overfitting; note: 不可数名词，动词为 overfit（overfit / overfitted），介词常接 to（overfit to the training data）；反义词是 underfitting（欠拟合）。写作中描述防范措施常用 mitigate / prevent overfitting。
 
-### 银行与税务 (10)
+### 银行与税务 (14)
 
 - **chargeback** `[learning]` — 信用卡拒付；撤销交易退款 — collocations: file a chargeback, chargeback dispute, chargeback protection, chargeback fee; note: 多用于金融、电商和信用卡维权语境，常见搭配有 file / initiate / request a chargeback 或 win / lose a chargeback dispute。和 refund（退款）不同：refund 是商家自愿退钱，chargeback 是持卡人绕过商家、由发卡行强制撤销交易扣回款项。
 - **creditworthiness** `[learning]` — 信用度；资信状况 — collocations: assess creditworthiness, demonstrate creditworthiness, overall creditworthiness, borrower's creditworthiness; note: 正式金融与商业书面语，不可数名词，形容词形式为 creditworthy（资信良好的）。常用 assess / evaluate / establish / prove creditworthiness，比口语的 good credit 更严谨；注意它综合考量收入、负债和违约风险，不等同于单一的 credit score。
+- **utilization** `[learning]` — 信用使用率 — collocations: credit utilization ratio, low utilization, overall utilization, reduce utilization; note: 在一般语境下 utilization 指“利用率”（如 resource/capacity utilization），在个人信用语境中常作 credit utilization（ratio）的简称，指已用余额占总额度的百分比。注意是不可数名词，且美式拼写用 z（英式多写 utilisation）。
 - **interest rate** `[learning]` — 利率 — collocations: high interest rate, raise interest rates, fixed interest rate, variable interest rate; note: 这是银行文件、新闻和日常谈贷款时都通用的中性词，常见搭配有 a high/low interest rate、raise/cut interest rates（美联储加息/降息）、the interest rate on a mortgage，口语里上下文清楚时也常简称 rates。注意形容利率高低用 high/low，不用 expensive/cheap；报具体数字时说 a 5% interest rate 或 at an interest rate of 5%。例如：I chose this savings account because it offers a 4.2% interest rate.（我选这个储蓄账户，是因为它的利率有 4.2%。）
 - **beneficiary** `[learning]` — 受益人；收款人 — collocations: designated beneficiary, primary beneficiary, name a beneficiary, beneficiary account; note: 法律、银行电汇和保险领域的正式词汇，复数为 beneficiaries，常见搭配有 designated beneficiary（指定受益人）和 name someone as beneficiary。在电汇表里它与 sender/originator 相对，在日常付款里更口语的词则是 recipient 或 payee。
 - **overdraft** `[learning]` — 透支 — collocations: overdraft fee, overdraft protection, accidental overdraft, cover an overdraft; note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。
 - **phishing** `[learning]` — 网络钓鱼诈骗 — collocations: phishing scam, phishing email, phishing link, fall for phishing; note: 网络安全与日常防骗高频词，不可数名词，常见搭配有 phishing email / scam / link / attack 和 fall for a phishing scam。注意区分它与普通的 hacking（黑客入侵系统）：phishing 靠心理欺骗让受害者自己交出账号密码。
+- **Form 8843** `[learning]` — 8843 表（F-1 无收入也要交） — collocations: file Form 8843, mail Form 8843, attach Form 8843, Form 8843 instructions; note: 美国税务专有名词（全称 Statement for Exempt Individuals），专有名词首字母大写且前不加 the，通常读作 Form eighty-eight forty-three。重点陷阱：即使全年没有任何美国收入，F-1 等符合条件的非居民也要单独填写并寄出 Form 8843。
+- **deduction** `[learning]` — 税前扣除 — collocations: standard deduction, itemized deduction, claim a tax deduction, payroll deduction; note: 税务与工资单高频词，搭配动词常用 claim / take / qualify for a deduction。在税务里注意区分 tax deduction（税前扣除，减少“应税收入”）和 tax credit（税收抵免，直接抵扣“应缴税款”，通常更划算）。
+- **1099** `[learning]` — 1099 表（非雇员收入） — collocations: 1099 income, issue a 1099, 1099 contractor, Form 1099-INT; note: 美国 IRS 系列税表统称（如 1099-NEC 非雇员报酬、1099-INT 银行利息、1099-DIV 股息），口语读作 ten ninety-nine。由于 1099 通常没有预扣税，收到该表的人往往需要自己预留税款甚至按季预缴。
 - **ITIN** `[learning]` — 个人纳税人识别号 — collocations: apply for an ITIN, renew an ITIN, ITIN number, ITIN holder; note: 美国税务专有名词，最常见读音为 /ˈaɪ tɪn/，偶尔也会逐字母读作 /ˌaɪ tiː aɪ ˈen/，前面用不定冠词 an。需明确 ITIN 仅用于报税，不赋予合法工作资格，也不同于 SSN（社会安全号）。
 - **discretionary spending** `[learning]` — 可自由支配支出 — collocations: cut discretionary spending, curb discretionary spending, discretionary spending budget, non-essential discretionary spending; note: 经济学、新闻与理财分析高频词，不可数名词，与 essential / mandatory spending（必要/刚性支出）相对。在政府预算新闻里它还专指“每年须经议会审批的可酌情拨款”，语境不同含义微调。
 - **recurring charge** `[learning]` — 周期性扣款 — collocations: cancel a recurring charge, monthly recurring charge, authorize a recurring charge, dispute a recurring charge; note: 银行对账单与消费维权高频表达，可数名词，常见搭配有 cancel / stop / spot / authorize a recurring charge。和单次消费 one-time charge 相对；它既涵盖会员订阅费，也涵盖定期代扣的健身房、保险或软件服务费。
@@ -188,6 +197,7 @@
 - **beneficiary** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 受益人；收款人 — note: 法律、银行电汇和保险领域的正式词汇，复数为 beneficiaries，常见搭配有 designated beneficiary（指定受益人）和 name someone as beneficiary。在电汇表里它与 sender/originator 相对，在日常付款里更口语的词则是 recipient 或 payee。; mnemonic: benefit（利益、好处）+ -iary（……的人）：字面就是“最终拿到好处或这笔钱的那个人”，汇款里是收款人，保险里是受益人。
 - **overdraft** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 透支 — note: 银行账户高频词，也可作动词 overdraft an account（透支账户）；注意与形容词 overdrawn（已透支的：My account is overdrawn）搭配区分。美国银行常提供 overdraft protection（透支保护），但有些保护服务仍会收取转账费。; mnemonic: over（超出）+ draft（提款）：就像从水桶里舀水“舀过了头”，把本来不存在的钱也划出去了，账户立马变成红字负数。
 - **phishing** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 网络钓鱼诈骗 — note: 网络安全与日常防骗高频词，不可数名词，常见搭配有 phishing email / scam / link / attack 和 fall for a phishing scam。注意区分它与普通的 hacking（黑客入侵系统）：phishing 靠心理欺骗让受害者自己交出账号密码。; mnemonic: phishing 读音和 fishing（钓鱼）一模一样，只是把 f 换成黑客偏爱的 ph：骗子撒出假邮件和假链接当“鱼饵”，等你上钩输入密码。
+- **1099** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 1099 表（非雇员收入） — note: 美国 IRS 系列税表统称（如 1099-NEC 非雇员报酬、1099-INT 银行利息、1099-DIV 股息），口语读作 ten ninety-nine。由于 1099 通常没有预扣税，收到该表的人往往需要自己预留税款甚至按季预缴。; mnemonic: 1099 听起来像“十项九十九种副业”：只要不是正式老板发工资，包括自由职业、银行利息、投资分红等各种杂项收入，往往都归 1099 家族申报。
 - **discretionary spending** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 可自由支配支出 — note: 经济学、新闻与理财分析高频词，不可数名词，与 essential / mandatory spending（必要/刚性支出）相对。在政府预算新闻里它还专指“每年须经议会审批的可酌情拨款”，语境不同含义微调。; mnemonic: discretion（自行裁量权）+ spending（花销）：房租水电没得商量，而吃饭逛街旅行全凭你“自己拍板想不想花”，这就是可自由支配支出。
 - **recurring charge** (category: 银行与税务, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 周期性扣款 — note: 银行对账单与消费维权高频表达，可数名词，常见搭配有 cancel / stop / spot / authorize a recurring charge。和单次消费 one-time charge 相对；它既涵盖会员订阅费，也涵盖定期代扣的健身房、保险或软件服务费。; mnemonic: re-（再次）+ cur（跑、发生）+ -ing：像每个月定时“跑回来”敲门的账单，不主动叫停就会一直悄悄自动扣下去。
 - **deductible** (category: 医疗与保险, lapses: 1, wrong: 1, correct: 0, stability: 0.35) — 免赔额；自付额 — note: 在美国医保中 deductible 作可数名词指“免赔额”（英式车险、旅游险常称 excess）。地道动词搭配是 meet/reach/satisfy the deductible（达到/自付满免赔额），而不是 finish the deductible；另外它作形容词意为“可抵税的”（tax-deductible）。; mnemonic: de-（往下）+ duct（拉、引）+ -ible——想象保险赔付账单先往下“扣掉”一块由你自己掏钱的门槛，跨过这道扣减线，保险才真正开闸。
@@ -311,11 +321,18 @@
 - [DUE SOON] **landlord** (租房生活) — due `2026-12-23T18:54:26.960Z` — 房东
 - [DUE SOON] **coinsurance** (医疗与保险) — due `2026-12-23T19:09:44.159Z` — 共同保险（按比例分担）
 - [DUE SOON] **reinstatement** (入境与身份) — due `2026-12-23T19:10:33.651Z` — 恢复（原身份或职位）
+- [DUE SOON] **1099** (银行与税务) — due `2026-12-23T20:04:07.301Z` — 1099 表（非雇员收入）
 - [DUE SOON] **liability** (租房流程) — due `2026-12-23T23:56:52.253Z` — 法律责任；赔偿责任；负债
 - [DUE SOON] **constructive criticism** (求职与实习) — due `2026-12-24T01:42:09.540Z` — 建设性批评；有价值的改进建议
 - [DUE SOON] **liquid assets** (入境与身份) — due `2026-12-24T01:53:21.116Z` — 流动资产
 - [DUE SOON] **override** (校园学术) — due `2026-12-24T11:35:59.488Z` — 特批；覆盖（原有限制）
 - [DUE SOON] **methodology** (校园学术) — due `2026-12-24T11:36:04.461Z` — 方法论；研究方法
+- [DUE SOON] **commencement** (校园学术) — due `2026-12-24T11:36:29.930Z` — 毕业典礼；开始
+- [DUE SOON] **utilization** (银行与税务) — due `2026-12-24T11:38:26.284Z` — 信用使用率
+- [DUE SOON] **Form 8843** (银行与税务) — due `2026-12-24T11:39:10.567Z` — 8843 表（F-1 无收入也要交）
+- [DUE SOON] **deduction** (银行与税务) — due `2026-12-24T11:39:25.385Z` — 税前扣除
+- [DUE SOON] **copay** (医疗与保险) — due `2026-12-24T11:40:20.450Z` — 就诊自付费（定额挂号费）
+- [DUE SOON] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
 - [DUE SOON] **interest rate** (银行与税务) — due `2026-12-25T08:03:07.896Z` — 利率
 - [DUE SOON] **contraband** (入境与身份) — due `2026-12-25T08:48:18.085Z` — 违禁品；走私品
 - [DUE SOON] **deferral** (校园学术) — due `2026-12-25T08:48:46.455Z` — 延期入学；延缓（办理/缴费）
@@ -327,60 +344,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), off the top of my head (weak/due), opt in (weak/due)
-
-### 入境与身份 Practice (`入境与身份`)
-- **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.35
-- **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), withholding (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** interdisciplinary (weak/due), bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due)
 
-### 日常生活 Practice (`日常生活`)
-- **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.35
-- **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
+### 入境与身份 Practice (`入境与身份`)
+- **Scenario:** Practical conversation set around 入境与身份 topics.
+- **Target Difficulty:** Band 7.31
+- **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), withholding (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
+
+### 日常生活 Practice (`日常生活`)
+- **Scenario:** Practical conversation set around 日常生活 topics.
+- **Target Difficulty:** Band 7.31
+- **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.35
-- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), lien (due), odometer (due), hydroplane (due)
+- **Target Difficulty:** Band 7.31
+- **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), defensive driving (due), lien (due), odometer (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.35
-- **Target Words:** schematic (weak/due), throughput (due), microcontroller, latency, compiler
+- **Target Difficulty:** Band 7.31
+- **Target Words:** schematic (weak/due), throughput (due), firmware, microcontroller, latency
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.35
+- **Target Difficulty:** Band 7.31
 - **Target Words:** customs (due)

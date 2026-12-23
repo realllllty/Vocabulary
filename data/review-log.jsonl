@@ -1,12 +1,3 @@
-{"at":"2026-12-22T11:59:52.492Z","mode":"flip","result":"know","wordId":"66","word":"tuberculosis screening"}
-{"at":"2026-12-22T11:59:56.023Z","mode":"flip","result":"easy","wordId":"76","word":"administrative processing"}
-{"at":"2026-12-22T12:00:01.642Z","mode":"flip","result":"unknown","wordId":"216","word":"overdraft"}
-{"at":"2026-12-22T12:00:06.561Z","mode":"flip","result":"unknown","wordId":"239","word":"recurring charge"}
-{"at":"2026-12-22T12:00:22.629Z","mode":"flip","result":"unknown","wordId":"244","word":"deductible"}
-{"at":"2026-12-22T12:00:27.095Z","mode":"flip","result":"easy","wordId":"249","word":"out-of-network"}
-{"at":"2026-12-22T12:00:39.099Z","mode":"flip","result":"unknown","wordId":"257","word":"over-the-counter"}
-{"at":"2026-12-22T12:00:57.735Z","mode":"flip","result":"unknown","wordId":"265","word":"strep throat"}
-{"at":"2026-12-22T12:01:05.820Z","mode":"flip","result":"fuzzy","wordId":"276","word":"telehealth"}
 {"at":"2026-12-22T12:01:12.654Z","mode":"flip","result":"fuzzy","wordId":"281","word":"pre-existing condition"}
 {"at":"2026-12-22T12:01:55.646Z","mode":"flip","result":"fuzzy","wordId":"312","word":"moving violation"}
 {"at":"2026-12-22T12:02:17.366Z","mode":"flip","result":"fuzzy","wordId":"522","word":"compensation"}
@@ -58,3 +49,12 @@
 {"at":"2026-12-23T11:35:59.488Z","mode":"flip","result":"fuzzy","wordId":"162","word":"override"}
 {"at":"2026-12-23T11:36:04.461Z","mode":"flip","result":"fuzzy","wordId":"176","word":"methodology"}
 {"at":"2026-12-23T11:36:07.353Z","mode":"flip","result":"easy","wordId":"177","word":"hypothesis"}
+{"at":"2026-12-23T11:36:29.930Z","mode":"flip","result":"fuzzy","wordId":"192","word":"commencement"}
+{"at":"2026-12-23T11:38:26.284Z","mode":"flip","result":"fuzzy","wordId":"203","word":"utilization"}
+{"at":"2026-12-23T11:39:10.567Z","mode":"flip","result":"fuzzy","wordId":"228","word":"Form 8843"}
+{"at":"2026-12-23T11:39:25.385Z","mode":"flip","result":"fuzzy","wordId":"230","word":"deduction"}
+{"at":"2026-12-23T11:40:07.301Z","mode":"flip","result":"unknown","wordId":"233","word":"1099"}
+{"at":"2026-12-23T11:40:20.450Z","mode":"flip","result":"fuzzy","wordId":"245","word":"copay"}
+{"at":"2026-12-23T11:40:32.984Z","mode":"flip","result":"know","wordId":"248","word":"in-network"}
+{"at":"2026-12-23T11:41:16.054Z","mode":"flip","result":"fuzzy","wordId":"285","word":"defensive driving"}
+{"at":"2026-12-23T11:41:17.955Z","mode":"flip","result":"easy","wordId":"462","word":"firmware"}
