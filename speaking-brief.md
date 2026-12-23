@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-23T02:06:31.714Z`
+> Generated at: `2026-12-23T11:36:25.801Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.3
-- **Theta:** 0.9599999999999996
-- **Total Reviews:** 169
+- **Band:** 7.35
+- **Theta:** 1.0199999999999996
+- **Total Reviews:** 173
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 2 | learning 118 | new 427
-- **Target Difficulty:** Band 7.3 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 2 | learning 121 | new 424
+- **Target Difficulty:** Band 7.35 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -97,15 +97,18 @@
 - **repellent** `[learning]` — 驱虫剂；驱蚊剂；防水/排斥的 — collocations: insect repellent, mosquito repellent, apply repellent, water-repellent fabric; note: 常见搭配为 insect / mosquito / bug repellent（可数或不可数均可）。作形容词时常用于合成词 water-repellent（防泼水的，注意区别于防水更彻底的 waterproof）。切忌拼成 -ant，正确结尾是 -ent。
 - **cul-de-sac** `[learning]` — 死胡同；袋状住宅区街尾 — collocations: quiet cul-de-sac, live on a cul-de-sac, end of a cul-de-sac, in a cul-de-sac; note: 欧美郊区地产和日常居住话题中的地道词，复数一般加在结尾写作 cul-de-sacs（正式语法偶见 culs-de-sac）。与含狭窄脏乱感的 dead-end street 不同，cul-de-sac 通常指宽敞整洁、带圆形掉头区的安静住宅街尾；也常比喻“事业/谈判的死局”。
 
-### 校园学术 (16)
+### 校园学术 (19)
 
 - **interdisciplinary** `[learning]` — 跨学科的 — collocations: interdisciplinary research, interdisciplinary approach, interdisciplinary collaboration, interdisciplinary program; note: 雅思学术写作与研究生申请文书中的高频亮眼词。注意 discipline 除“纪律”外，在高校里常指“学科”。可与 multidisciplinary 细微区分：interdisciplinary 强调学科深度融合产生新方法，multidisciplinary 侧重多学科并列参与。
 - **stipend** `[learning]` — 津贴；生活补助；助研/助教工资 — collocations: monthly stipend, living stipend, generous stipend, receive a stipend; note: 多用于学术、实习或公职语境，指固定发给学生或研究员的生活补助，通常与 salary（全职高薪）和 scholarship（一次性学费减免奖学金）区分。常用搭配：monthly stipend、living stipend、receive a stipend。
 - **fellowship** `[learning]` — 研究型奖学金；院士资格；团体友谊 — collocations: graduate fellowship, competitive fellowship, research fellowship, award a fellowship; note: 在研究生申请语境中，fellowship 通常比普通 scholarship 含金量更高，往往不要求学生承担助教或实验室杂务即可领取津贴和学费减免。常见动词搭配：award / win / hold a fellowship。
 - **waive** `[learning]` — 免除；放弃（权利/费用） — collocations: waive the fee, waive a requirement, waive tuition, waive one's right; note: 正式行政及法律高频动词，千万别和拼写相近的 wave（挥手/波浪）混淆！常见宾语有 fee、tuition、requirement、right（waive the right to... 放弃权利）。其名词形式是 waiver（豁免书/免除）。
 - **bursar** `[learning]` — 大学财务处；司库（收费办公室） — collocations: bursar's office, contact the bursar, pay through the bursar, bursar hold; note: 英语国家高校（尤其美国、英国、爱尔兰）特有词汇，常作 the bursar 或 the bursar's office。注意它管的是学生收费、退费和账单，不要和 financial aid office（负责奖助学金与贷款审批的部门）混为一谈。
+- **override** `[learning]` — 特批；覆盖（原有限制） — collocations: request an override, grant an override, override a restriction, manual override; note: 重音提示：作动词时重音在后 /ˌoʊvərˈraɪd/（不规则变化 overrode / overridden）；作名词指“特批”时美音常重读前音节 /ˈoʊvərraɪd/。美校邮件高频表达：request / grant / approve a registration override。
 - **matriculation** `[learning]` — 正式入学注册 — collocations: prior to matriculation, matriculation fee, matriculation requirements, date of matriculation; note: 极正式的英美高等教育书面词，常见于录取通知书、学籍条例与博士项目手册，如 matriculation fee / prior to matriculation。动词是 matriculate（into/at a university）。比日常说的 enrollment 更强调“正式入籍”的节点仪式感。
 - **plagiarism** `[learning]` — 抄袭 — collocations: commit plagiarism, accused of plagiarism, plagiarism detection, avoid plagiarism; note: 这是美国校园里很正式、严肃的学术用语（不是俚语），常见搭配有 commit plagiarism（犯抄袭行为）、be accused of plagiarism（被指控抄袭）和 plagiarism detection（查重，如用 Turnitin）。它通常是不可数名词，泛指时别加 a，也不能当动词用，动词是 plagiarize；另外，把自己旧论文重复交上去叫 self-plagiarism，同样违规。例：She was accused of plagiarism after submitting a paper that closely copied an online article without citing it — 她因提交的论文大段照抄网上文章且未注明出处而被指控抄袭。
+- **methodology** `[learning]` — 方法论；研究方法 — collocations: research methodology, rigorous methodology, methodology section, quantitative methodology; note: 常见于实证论文与项目提案中，多为正式书面语。注意它与 method 的层次差别：method 指单一具体手段，methodology 是指导和整合多种方法的总体框架或章节。不要为显得高级而在日常口语中滥用它代替 method。
+- **hypothesis** `[learning]` — 假设；假说 — collocations: test a hypothesis, null hypothesis, formulate a hypothesis, support a hypothesis; note: 复数是不规则的 hypotheses /haɪˈpɑːθəsiːz/，与 thesis / theses 同型。常见动词搭配：formulate / propose / test / support / reject a hypothesis。切忌说 prove a hypothesis（科学界更严谨的说法是 support 或 confirm）。
 - **practicum** `[learning]` — 实践课；实习课程 — collocations: teaching practicum, clinical practicum, complete a practicum, supervised practicum; note: 北美及澳洲高等教育高频术语，多见于教育、社工、心理咨询、护理与数据科学项目。与纯打工性质的 internship 不同，practicum 通常是挂学分的正式必修课且有校内导师跟踪考评；复数常用 practicums 或 practica。
 - **colloquium** `[learning]` — 学术报告会；学术讨论会 — collocations: department colloquium, colloquium series, invited colloquium speaker, attend a colloquium; note: 常见于高校院系通知，通常比 seminar 更正式且规模更大，多邀请校外专家分享前沿成果，有时对全系开放。复数可作 colloquiums 或 colloquia。注意发音中 qu 读 /kw/，重音在第二个音节。
 - **finals week** `[learning]` — 期末周 — collocations: during finals week, survive finals week, finals week schedule, prepare for finals week; note: 北美校园最地道表达，多与介词 during 连用（during finals week），无须加定冠词 the。finals 在这里特指学期末综合考试（final exams），但在英国一些高校里 finals 可指毕业前的学位总考。
@@ -225,7 +228,6 @@
 - **liability** (category: 租房流程, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 法律责任；赔偿责任；负债 — note: 正式法律、商业与保险高频词（IELTS 写作与阅读均常见）。作“责任”多为不可数，如 accept/deny/limit liability；作财务上的“负债/债务”或“拖累”时可数，常见复数 liabilities（与 assets 资产相对）。注意区别于 responsibility（泛指道德或日常职责），liability 强调法定或经济赔偿风险。; mnemonic: liable（li- 绑住，被合同或过错“捆住”要负责的）加上 -ity（名词）：做错了事或出了意外，法律绳索把赔偿义务牢牢系在你身上。
 - **eviction** (category: 租房流程, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 依法驱逐；赶出房屋 — note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。; mnemonic: e-（向外）+ vict（征服、赢得，同 victory）+ -ion：房东靠法庭胜诉令把违约租客彻底“赢”出门外。
 - **coinsurance** (category: 医疗与保险, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 共同保险（按比例分担） — note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。; mnemonic: co-（共同）+ insurance（保险）——跨过免赔额门槛后，保险公司和你按比例“切蛋糕”分担账单，例如 80/20 分账，你那 20% 就是 coinsurance。
-- **deliverable** (category: 求职与实习, lapses: 0, wrong: 0, correct: 2, stability: 1.78) — 交付物；阶段性成果 — note: 商务及项目管理语境下常作可数名词（多用复数 deliverables），也可作形容词（意为“可交付的”）。注意它指具体可验收的文档、原型或代码成果，而不是笼统的 effort 或 work；常用搭配有 meet / submit / define deliverables。; mnemonic: deliver（送到对方手里）+ -able（能……的东西）→ 最终能实打实打包“交到客户或老板手里”的成品。
 - **constructive criticism** (category: 求职与实习, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 建设性批评；有价值的改进建议 — note: 不可数名词，切勿误加不定冠词（不能说 a constructive criticism，若指一条具体建议可用 a piece of constructive criticism）。与 destructive criticism（恶意/破坏性指责）相对，常见动词搭配为 give / offer / accept / respond to constructive criticism。; mnemonic: constructive（词根 struct 建造，像搭脚手架）+ criticism（指出问题）→ 不是拆台砸场子，而是帮你把楼修得更结实的批评。
 - **liquid assets** (category: 入境与身份, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 流动资产 — note: 金融与签证财务审核高频术语，通常用复数。指现金、活期存款、货币基金、可随时交易的股票等；反义概念是 illiquid assets / fixed assets（非流动资产/固定资产，如房产）。; mnemonic: liquid（液体的、像水一样能随时流转的）+ assets（资产）→ 像现金一样能迅速“变现流转”的资产，不像房产那样变现慢。
 - **reinstatement** (category: 入境与身份, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 恢复（原身份或职位） — note: 正式法律、职场与移民术语，不可数为主。常用搭配 apply for / petition for reinstatement、reinstatement of status / benefits。动词是 reinstate（e.g. reinstate a former employee 恢复原职）。; mnemonic: re-（重新）+ in-（进入）+ state（状态）+ -ment → 把跌落出来的状态“重新放回”原位。
@@ -271,9 +273,9 @@
 - [OVERDUE] **off the top of my head** (俚语与口语) — due `2026-12-22T22:10:22.648Z` — 凭直觉；临时想到的
 - [OVERDUE] **salvage title** (交通与买车) — due `2026-12-23T01:23:59.993Z` — 报废/事故车 title
 - [OVERDUE] **census date** (校园学术) — due `2026-12-23T02:06:17.947Z` — 学籍普查日（学分锁定日）
-- [DUE SOON] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
-- [DUE SOON] **comprehensive coverage** (交通与买车) — due `2026-12-23T08:48:05.699Z` — 综合险（盗窃冰雹等）
-- [DUE SOON] **biopsy** (医疗与保险) — due `2026-12-23T09:15:36.178Z` — 活组织检查；活检
+- [OVERDUE] **lapse** (入境与身份) — due `2026-12-23T03:42:15.339Z` — （身份、合同、保险等）失效，中断；一时疏忽
+- [OVERDUE] **comprehensive coverage** (交通与买车) — due `2026-12-23T08:48:05.699Z` — 综合险（盗窃冰雹等）
+- [OVERDUE] **biopsy** (医疗与保险) — due `2026-12-23T09:15:36.178Z` — 活组织检查；活检
 - [DUE SOON] **interdisciplinary** (校园学术) — due `2026-12-23T11:43:35.311Z` — 跨学科的
 - [DUE SOON] **stipend** (校园学术) — due `2026-12-23T11:43:38.128Z` — 津贴；生活补助；助研/助教工资
 - [DUE SOON] **fellowship** (校园学术) — due `2026-12-23T11:43:39.761Z` — 研究型奖学金；院士资格；团体友谊
@@ -312,66 +314,73 @@
 - [DUE SOON] **liability** (租房流程) — due `2026-12-23T23:56:52.253Z` — 法律责任；赔偿责任；负债
 - [DUE SOON] **constructive criticism** (求职与实习) — due `2026-12-24T01:42:09.540Z` — 建设性批评；有价值的改进建议
 - [DUE SOON] **liquid assets** (入境与身份) — due `2026-12-24T01:53:21.116Z` — 流动资产
-- [DUE SOON] **deliverable** (求职与实习) — due `2026-12-24T06:27:50.662Z` — 交付物；阶段性成果
+- [DUE SOON] **override** (校园学术) — due `2026-12-24T11:35:59.488Z` — 特批；覆盖（原有限制）
+- [DUE SOON] **methodology** (校园学术) — due `2026-12-24T11:36:04.461Z` — 方法论；研究方法
+- [DUE SOON] **interest rate** (银行与税务) — due `2026-12-25T08:03:07.896Z` — 利率
+- [DUE SOON] **contraband** (入境与身份) — due `2026-12-25T08:48:18.085Z` — 违禁品；走私品
+- [DUE SOON] **deferral** (校园学术) — due `2026-12-25T08:48:46.455Z` — 延期入学；延缓（办理/缴费）
+- [DUE SOON] **nonresident alien** (入境与身份) — due `2026-12-25T08:56:26.129Z` — 非居民外国人（税务身份）
+- [DUE SOON] **duration of status** (入境与身份) — due `2026-12-25T09:00:31.162Z` — 身份有效期（I-94 上标注为 D/S）
+- [DUE SOON] **guarantor waiver fee** (租房流程) — due `2026-12-25T09:44:51.183Z` — 担保人豁免费
 
 ## Suggested Speaking Scenarios
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), on a side note (weak/due), off the top of my head (weak/due), opt in (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** jeopardize (weak/due), liquid assets (weak/due), affidavit (weak/due), notarize (weak/due), withholding (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** interdisciplinary (weak/due), bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
-
-### 医疗与保险 Practice (`医疗与保险`)
-- **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.3
-- **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
+
+### 医疗与保险 Practice (`医疗与保险`)
+- **Scenario:** Practical conversation set around 医疗与保险 topics.
+- **Target Difficulty:** Band 7.35
+- **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), strep throat (weak/due), no-show fee (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** infestation (weak/due), liability (weak/due), eviction (weak/due), concession (weak), escrow (due)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** salvage title (weak/due), comprehensive coverage (weak/due), lien (due), odometer (due), hydroplane (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.3
-- **Target Words:** cross-functional (weak/due), deliverable (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due)
+- **Target Difficulty:** Band 7.35
+- **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (due), compensation (due), work authorization
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** schematic (weak/due), throughput (due), microcontroller, latency, compiler
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** landlord (due), occupancy (due), vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.3
+- **Target Difficulty:** Band 7.35
 - **Target Words:** customs (due)
