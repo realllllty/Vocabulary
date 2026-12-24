@@ -1,25 +1,27 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-24T08:51:35.172Z`
+> Generated at: `2026-12-24T08:56:26.781Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.89
-- **Theta:** 1.6679999999999997
-- **Total Reviews:** 292
+- **Band:** 7.86
+- **Theta:** 1.6320000000000003
+- **Total Reviews:** 295
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 3 | learning 163 | new 381
-- **Target Difficulty:** Band 7.89 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 3 | learning 166 | new 378
+- **Target Difficulty:** Band 7.86 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
-### 交通与买车 (8)
+### 交通与买车 (10)
 
 - **defensive driving** `[learning]` — 防御性驾驶（课程） — collocations: defensive driving course, defensive driving techniques, complete defensive driving, defensive driving discount; note: 北美交规与车险中的高频术语，常用于吃罚单后消点（dismiss a ticket）或换取保费折扣，多与 course、class、technique 搭配。注意不要误译成“胆怯地开车”，它强调的是主动预判和风险规避。
 - **salvage title** `[learning]` — 报废/事故车 title — collocations: salvage title vehicle, buy a salvage title car, rebuilt or salvage title, salvage title history; note: 如果 salvage 车后来修好并通过安全检测，有些州会换成 rebuilt title（修复车证）。这类车价格通常便宜很多，但贷款难、转手难，很多保险公司只愿给买最低责任险。
 - **lien** `[learning]` — 留置权（贷款未清） — collocations: hold a lien on, pay off a lien, lien release, free of liens; note: 法律与金融正式用词，发音 /liːn/ 不要误读成 /laɪən/。介词固定用 on（a lien on the car/title）；还清车贷后银行会出具 lien release（解除留置权证明），简称 lienholder 就是债权方。
 - **odometer** `[learning]` — 里程表 — collocations: odometer reading, odometer rollback, digital odometer, check the odometer; note: 注意区分 odometer（累计总里程表）和 speedometer（实时车速表）以及 trip meter（单次小计里程表）。描述仪表读数常用动词 read（The odometer reads...），调表欺诈叫 odometer rollback/tampering。
+- **pre-purchase inspection** `[learning]` — 购前检查 — collocations: get a pre-purchase inspection, schedule a pre-purchase inspection, independent pre-purchase inspection, pass a pre-purchase inspection; note: 二手车圈内常缩写为 PPI，多作为固定名词短语使用，常用搭配有 get、schedule 或 arrange a pre-purchase inspection。注意区分它和各州每年强制做的年检（state/safety inspection）。
+- **liability coverage** `[learning]` — 第三方责任险 — collocations: minimum liability coverage, liability-only coverage, bodily injury liability, property damage liability; note: 几乎所有州都强制要求最低额度的责任险（state minimum liability），包含人身伤害（bodily injury）和财产损失（property damage）两部分。切记它只赔对方不赔你自己的车，老旧代步车有时只买这一项。
 - **comprehensive coverage** `[learning]` — 综合险（盗窃冰雹等） — collocations: comprehensive coverage claim, carry comprehensive coverage, comprehensive coverage deductible, drop comprehensive coverage; note: 这是美国车险保单和保险公司网站上的正式术语，口语里常简称为 comp coverage，常见搭配有 add、drop 或 carry comprehensive coverage。注意它只赔盗窃、冰雹、洪水、倒树砸车等非碰撞损失，不等于中文里什么都赔的“全险”；自己开车撞坏车通常要靠 collision coverage。例如：Since I financed my car, the lender requires comprehensive coverage with a $500 deductible（因为我是贷款买车，贷款方要求我购买自付额为 500 美元的综合险）。
 - **hydroplane** `[learning]` — （雨天轮胎）水滑打滑 — collocations: begin to hydroplane, risk of hydroplaning, hydroplane on wet roads, hydroplane in heavy rain; note: 美式英语常用动词 hydroplane，英式英语多叫 aquaplane。常用语境是雨天高速行驶、轮胎花纹磨平或经过积水（standing water）；遇到水滑时不要猛踩刹车，应松开油门稳住方向盘。
 - **moving violation** `[learning]` — 动态交通违章（影响扣分/保费） — collocations: commit a moving violation, minor moving violation, record of moving violations, moving violation ticket; note: 美国交规和车险里的核心分类，专门用来和静态违章（如超时停车 parking ticket、车灯不亮 equipment violation）区分。它往往导致驾照扣分（points）和保费上涨，常搭配 commit、be cited for 或 dismiss a moving violation。
@@ -75,7 +77,7 @@
 - **tamper-evident** `[learning]` — 防拆封的；拆封有痕的 — collocations: tamper-evident envelope, tamper-evident seal, tamper-evident packaging, tamper-evident tape; note: 复合形容词，置于名词前通常带连字符（tamper-evident seal / packaging）。注意区分 tamper-evident（被拆后会留明显痕迹，如撕裂条/易碎贴）与 tamper-proof（宣传上声称极难撬开或篡改）。
 - **reentry** `[learning]` — 再次入境；重返 — collocations: reentry permit, smooth reentry, denied reentry, eligible for reentry; note: 美式常用连写 reentry（英式与部分正式文书写作 re-entry）。不可数名词为主，移民语境常见搭配 reentry permit（再入境许可证）、denied reentry（被拒绝再次入境）、smooth reentry。
 
-### 医疗与保险 (17)
+### 医疗与保险 (18)
 
 - **deductible** `[learning]` — 免赔额；自付额 — collocations: annual deductible, meet the deductible, high-deductible plan, deductible amount; note: 在美国医保中 deductible 作可数名词指“免赔额”（英式车险、旅游险常称 excess）。地道动词搭配是 meet/reach/satisfy the deductible（达到/自付满免赔额），而不是 finish the deductible；另外它作形容词意为“可抵税的”（tax-deductible）。
 - **copay** `[learning]` — 就诊自付费（定额挂号费） — collocations: office visit copay, prescription copay, flat copay, pay a copay; note: copay 是 copayment 的口语常用缩略形式，常见于美国医保卡正面（如 Primary $25 / Specialist $50），指每次就诊或取药时支付的固定金额。注意区分 copay（固定金额，如 $25）与 coinsurance（按百分比分担，如 20%）。
@@ -83,6 +85,7 @@
 - **out-of-pocket** `[learning]` — 自掏腰包的；自付的 — collocations: out-of-pocket expenses, out-of-pocket maximum, pay out of pocket, out-of-pocket limit; note: 作定语放在名词前（如 out-of-pocket expenses/costs/maximum）须加连字符；作状语或表语时（pay $200 out of pocket）通常不加连字符。美国医保里最重要的封顶指标叫 out-of-pocket maximum（年度自付上限），达到后符合条件的网络内费用由保险 100% 承担。
 - **in-network** `[learning]` — 保险网络内的 — collocations: in-network provider, in-network care, in-network facility, stay in network; note: 作前置定语时加连字符（in-network provider/hospital/care），作表语时省略连字符并常接 for 或 with（Is this dentist in network for my plan?）。反义词是 out-of-network；预约医生时最实用的一句是 Do you accept my insurance as an in-network provider?。
 - **out-of-network** `[learning]` — 保险网络外的 — collocations: out-of-network provider, out-of-network charges, out-of-network deductible, out-of-network care; note: 这是美国医保的正式术语，但在日常聊天、医院前台和保险文件里都很常用，常搭配 out-of-network provider/doctor/hospital 与 out-of-network costs/charges，反义词是 in-network。作定语时保留连字符，作表语时通常写 out of network，并常补上 for my plan，因为同一家医院对不同保险计划可能一内一外；例：That hospital is out of network for my plan, so I went somewhere else（那家医院不在我这个保险计划的网络内，所以我去了别家）。
+- **primary care physician** `[learning]` — 全科医生；基层主治医生（PCP） — collocations: choose a primary care physician, primary care visit, primary care clinic, designated primary care physician; note: 美国医疗体系中常缩写为 PCP，与英式说法 GP（general practitioner）相对应。在 HMO 等医保计划里，看专科医生前通常必须先经 PCP 开具转诊单（referral）；日常口语中也常简称为 primary care doctor。
 - **formulary** `[learning]` — 医保药品目录；处方集 — collocations: drug formulary, on the formulary, preferred formulary, non-formulary medication; note: 医疗保险和医院药事中的核心术语，常指保险计划同意报销的处方药分级清单（preferred/tiered formulary）。常见搭配是 on the formulary（在目录内）和 non-formulary drug（目录外药品，自付极高或完全不报），介词用 on 而非 in。
 - **over-the-counter** `[learning]` — 非处方的（OTC） — collocations: over-the-counter medication, over-the-counter painkillers, available over the counter, over-the-counter remedy; note: 在美国口语、药房标识和保险文件里都常用，口语中常缩写为 OTC，常搭配 over-the-counter meds、allergy medicine、sleep aids，语域中性而非俚语。作定语放在名词前要带连字符，作状语则写 available over the counter（无需处方即可购买）；它与 prescription-only（仅凭处方）相对，且多数保险通常不报销这类药。例如：My doctor suggested trying an over-the-counter antihistamine for my seasonal allergies first（医生建议我先试试非处方抗组胺药来缓解季节性过敏）。
 - **antihistamine** `[learning]` — 抗组胺药；抗过敏药 — collocations: non-drowsy antihistamine, oral antihistamine, over-the-counter antihistamine, take an antihistamine; note: 既可数也可不可数，指缓解花粉症、荨麻疹或蚊虫叮咬等过敏反应的常见药物（如氯雷他定、西替利嗪）。药房选购时常见区分是 drowsy/first-generation（易嗜睡）与 non-drowsy antihistamine（无嗜睡），搭配动词用 take。
@@ -342,6 +345,9 @@
 - [DUE SOON] **interest rate** (银行与税务) — due `2026-12-25T08:03:07.896Z` — 利率
 - [DUE SOON] **contraband** (入境与身份) — due `2026-12-25T08:48:18.085Z` — 违禁品；走私品
 - [DUE SOON] **deferral** (校园学术) — due `2026-12-25T08:48:46.455Z` — 延期入学；延缓（办理/缴费）
+- [DUE SOON] **primary care physician** (医疗与保险) — due `2026-12-25T08:51:36.318Z` — 全科医生；基层主治医生（PCP）
+- [DUE SOON] **pre-purchase inspection** (交通与买车) — due `2026-12-25T08:51:55.040Z` — 购前检查
+- [DUE SOON] **liability coverage** (交通与买车) — due `2026-12-25T08:53:31.969Z` — 第三方责任险
 - [DUE SOON] **nonresident alien** (入境与身份) — due `2026-12-25T08:56:26.129Z` — 非居民外国人（税务身份）
 - [DUE SOON] **duration of status** (入境与身份) — due `2026-12-25T09:00:31.162Z` — 身份有效期（I-94 上标注为 D/S）
 - [DUE SOON] **infestation** (租房流程) — due `2026-12-25T09:39:29.322Z` — 虫害；鼠患泛滥
@@ -383,60 +389,60 @@
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due), withholding (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), grooming (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), antihistamine (weak/due), strep throat (weak/due)
 
 ### 租房流程 Practice (`租房流程`)
 - **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** infestation (weak/due), escrow (weak/due), liability (weak/due), eviction (weak/due), concession (weak)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** salvage title (weak/due), lien (weak/due), impound (weak/due), comprehensive coverage (weak), defensive driving (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (weak), employment verification (due), STEM extension
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** schematic (weak/due), microcontroller (due), firmware, signal processing, latency
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** occupancy (weak/due), landlord (due), guarantor, vicinity
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.89
+- **Target Difficulty:** Band 7.86
 - **Target Words:** customs (due)

@@ -1,6 +1,3 @@
-{"at":"2026-12-23T12:38:22.250Z","mode":"quiz","result":"know","wordId":"281","word":"pre-existing condition"}
-{"at":"2026-12-23T12:38:26.667Z","mode":"flip","result":"know","wordId":"312","word":"moving violation"}
-{"at":"2026-12-23T12:38:31.248Z","mode":"quiz","result":"know","wordId":"522","word":"compensation"}
 {"at":"2026-12-23T13:14:18.638Z","mode":"flip","result":"know","wordId":"465","word":"schematic"}
 {"at":"2026-12-23T13:14:21.715Z","mode":"flip","result":"easy","wordId":"488","word":"deadlock"}
 {"at":"2026-12-23T13:14:25.066Z","mode":"flip","result":"easy","wordId":"499","word":"inference"}
@@ -58,3 +55,6 @@
 {"at":"2026-12-24T08:48:34.868Z","mode":"quiz","result":"unknown","wordId":"128","word":"escrow"}
 {"at":"2026-12-24T08:50:53.990Z","mode":"flip","result":"know","wordId":"231","word":"taxable income"}
 {"at":"2026-12-24T08:51:08.392Z","mode":"flip","result":"know","wordId":"247","word":"out-of-pocket"}
+{"at":"2026-12-24T08:51:36.318Z","mode":"flip","result":"fuzzy","wordId":"250","word":"primary care physician"}
+{"at":"2026-12-24T08:51:55.040Z","mode":"flip","result":"fuzzy","wordId":"297","word":"pre-purchase inspection"}
+{"at":"2026-12-24T08:53:31.969Z","mode":"flip","result":"fuzzy","wordId":"307","word":"liability coverage"}
