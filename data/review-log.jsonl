@@ -1,7 +1,3 @@
-{"at":"2026-12-23T12:37:39.132Z","mode":"flip","result":"fuzzy","wordId":"353","word":"gratuity"}
-{"at":"2026-12-23T12:37:48.720Z","mode":"flip","result":"know","wordId":"407","word":"to be fair"}
-{"at":"2026-12-23T12:38:03.916Z","mode":"flip","result":"know","wordId":"422","word":"get around to"}
-{"at":"2026-12-23T12:38:07.248Z","mode":"flip","result":"know","wordId":"276","word":"telehealth"}
 {"at":"2026-12-23T12:38:22.250Z","mode":"quiz","result":"know","wordId":"281","word":"pre-existing condition"}
 {"at":"2026-12-23T12:38:26.667Z","mode":"flip","result":"know","wordId":"312","word":"moving violation"}
 {"at":"2026-12-23T12:38:31.248Z","mode":"quiz","result":"know","wordId":"522","word":"compensation"}
@@ -58,3 +54,7 @@
 {"at":"2026-12-23T14:20:06.631Z","mode":"quiz","result":"know","wordId":"310","word":"hydroplane"}
 {"at":"2026-12-23T14:20:09.596Z","mode":"flip","result":"know","wordId":"469","word":"throughput"}
 {"at":"2026-12-23T14:20:13.556Z","mode":"quiz","result":"unknown","wordId":"330","word":"impound"}
+{"at":"2026-12-24T08:48:27.531Z","mode":"flip","result":"fuzzy","wordId":"513","word":"curriculum vitae"}
+{"at":"2026-12-24T08:48:34.868Z","mode":"quiz","result":"unknown","wordId":"128","word":"escrow"}
+{"at":"2026-12-24T08:50:53.990Z","mode":"flip","result":"know","wordId":"231","word":"taxable income"}
+{"at":"2026-12-24T08:51:08.392Z","mode":"flip","result":"know","wordId":"247","word":"out-of-pocket"}
