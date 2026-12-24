@@ -1,16 +1,16 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-24T09:11:31.686Z`
+> Generated at: `2026-12-24T11:57:02.979Z`
 
 ## Learner Level & Overview
 
-- **Band:** 7.8
-- **Theta:** 1.5599999999999998
-- **Total Reviews:** 313
+- **Band:** 7.82
+- **Theta:** 1.5840000000000003
+- **Total Reviews:** 315
 - **Total Words:** 547
-- **Status Breakdown:** mastered 0 | familiar 4 | learning 172 | new 371
-- **Target Difficulty:** Band 7.8 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
+- **Status Breakdown:** mastered 0 | familiar 5 | learning 171 | new 371
+- **Target Difficulty:** Band 7.82 (Advanced): use nuanced questions, register shifts, and subtle idiomatic phrasing.
 
 ## Learned Words by Category
 
@@ -167,7 +167,7 @@
 - **habitable** `[learning]` — 适宜居住的；符合居住标准的 — collocations: safe and habitable, habitable condition, render a unit habitable, barely habitable; note: 正式法律、房产与环境类高频词汇（IELTS 阅读常客），租房合同中常见 implied warranty of habitability（适住默示担保）。反义词是 uninhabitable（无法居住的，注意前缀是 un-）；区别于 inhabited（已经有人居住的），habitable 只强调“具备居住条件”，不管当前住没住人。
 - **escrow** `[learning]` — 第三方托管账户；托管资金 — collocations: escrow account, hold funds in escrow, release from escrow, escrow agreement; note: 房产交易、租赁押金管理及法律金融领域的正式高频词，不可数。最地道的介词搭配是 in escrow（托管中）、hold money in escrow、release funds from escrow，也常作定语构成 escrow account / agent / agreement。它解决的是交易双方的信任僵局，确保任何一方不会提前卷款或赖账。
 - **liability** `[learning]` — 法律责任；赔偿责任；负债 — collocations: liability coverage, personal liability, limited liability, accept liability; note: 正式法律、商业与保险高频词（IELTS 写作与阅读均常见）。作“责任”多为不可数，如 accept/deny/limit liability；作财务上的“负债/债务”或“拖累”时可数，常见复数 liabilities（与 assets 资产相对）。注意区别于 responsibility（泛指道德或日常职责），liability 强调法定或经济赔偿风险。
-- **eviction** `[learning]` — 依法驱逐；赶出房屋 — collocations: eviction notice, face eviction, eviction proceedings, wrongful eviction; note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。
+- **eviction** `[familiar]` — 依法驱逐；赶出房屋 — collocations: eviction notice, face eviction, eviction proceedings, wrongful eviction; note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。
 - **concession** `[familiar]` — 优惠让步；免租优惠 — collocations: rent concession, offer a concession, move-in concession, make a concession; note: 在北美租房广告中，concession 专指“免一个月房租”“减免停车费”等签约促销让步（rent concession）；在政治、辩论和 IELTS 写作里则指“观点或条件上的让步”，搭配 make a concession (to someone)。另外复数 concessions 在影院或体育馆里可指“小吃贩卖亭”，注意靠语境区分。
 - **pro-rated** `[familiar]` — 按比例折算的 — collocations: pro-rated rent, pro-rated refund, pro-rated amount, pro-rated basis; note: 美式租房、薪资与订阅结算常用正式词汇（也常连写为 prorated，不带连字符；动词为 prorate）。最常见搭配是 pro-rated rent / refund / rate / fee。注意它专指“按时间或用量等比例摊算”，和单纯打折（discounted）不是一回事。
 - **leasing office** `[learning]` — 租赁办公室（小区办公室） — collocations: stop by the leasing office, leasing office hours, contact the leasing office, visit the leasing office; note: 这是美国公寓小区里很日常的中性说法，口语和邮件里都常用，指负责看房、签约、收租和报修的管理处，不只是签合同的地方。常见搭配是 stop by / call / email the leasing office 和 leasing office hours；别说成 rent office，工作人员则常叫 leasing agent。例句：I stopped by the leasing office to ask about renewing my lease for another year（我顺道去租赁办公室问了再续租一年的事）。
@@ -229,7 +229,7 @@
 ## Weak Words
 
 - **perishable** (category: 日常生活, lapses: 3, wrong: 3, correct: 0, stability: 0.35) — 易腐烂的（食品）；易变质物品 — note: 常用搭配 perishable goods / items / food；反义词是 non-perishable（耐储存的，如罐头、意面，常见于捐赠指南）。作名词时几乎总是用复数 perishables，指所有需要冷链保存的鲜货。; mnemonic: perish（消亡、腐坏）+ -able（易于……的），放两天就“死掉变坏”的生鲜食物。
-- **lapse** (category: 入境与身份, lapses: 2, wrong: 3, correct: 0, stability: 0.35) — （身份、合同、保险等）失效，中断；一时疏忽 — note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。; mnemonic: 拉丁词根 laps- 意为“滑落”（同 collapse 倒塌、elapse 时间流逝）→ 没盯紧，身份或合同就悄悄“滑掉”中断了。
+- **lapse** (category: 入境与身份, lapses: 2, wrong: 3, correct: 1, stability: 1.05) — （身份、合同、保险等）失效，中断；一时疏忽 — note: 多指因疏忽、未续期或未履行条件而导致的权利/资格“自然中断失效”，比 expire（自然到期）更强调“出现空档或断层”。作名词还常指小差错或走神（a lapse in judgment / a lapse of memory）。; mnemonic: 拉丁词根 laps- 意为“滑落”（同 collapse 倒塌、elapse 时间流逝）→ 没盯紧，身份或合同就悄悄“滑掉”中断了。
 - **discretionary spending** (category: 银行与税务, lapses: 2, wrong: 2, correct: 0, stability: 0.831) — 可自由支配支出 — note: 经济学、新闻与理财分析高频词，不可数名词，与 essential / mandatory spending（必要/刚性支出）相对。在政府预算新闻里它还专指“每年须经议会审批的可酌情拨款”，语境不同含义微调。; mnemonic: discretion（自行裁量权）+ spending（花销）：房租水电没得商量，而吃饭逛街旅行全凭你“自己拍板想不想花”，这就是可自由支配支出。
 - **impound** (category: 交通与买车, lapses: 2, wrong: 2, correct: 0, stability: 0.35) — 扣押（车辆） — note: 正式法律与执法用词，常见于被动语态（get/be impounded），被扣车辆停放的场地叫 impound lot（扣车场）。除扣押车辆外，还可用于官方扣押违禁物品、文件或资产，注意不要和 impose（强加）混淆。; mnemonic: im-（进入……里面）+ pound（词源同“圈栏、收容所”，并非货币英镑）；想象违停车被拖进铁丝网围起来的“大圈栏”关禁闭，交足罚款拖车费才能领走。
 - **stamina** (category: 日常生活, lapses: 2, wrong: 2, correct: 0, stability: 0.35) — 耐力；持久力；体力 — note: 不可数名词，既指身体续航能力（physical stamina），也指脑力或意志持久力（mental stamina）。与侧重爆发力或肌肉力量的 strength、以及泛指综合体能的 fitness 不同，stamina 强调“撑得久”。常配动词 build、boost 或 lack。; mnemonic: 谐音“死待着哪（也不动）”，真有 stamina 的人哪怕长时间奔跑或加班也能稳稳扛住。
@@ -284,7 +284,6 @@
 - **antihistamine** (category: 医疗与保险, lapses: 0, wrong: 1, correct: 1, stability: 3) — 抗组胺药；抗过敏药 — note: 既可数也可不可数，指缓解花粉症、荨麻疹或蚊虫叮咬等过敏反应的常见药物（如氯雷他定、西替利嗪）。药房选购时常见区分是 drowsy/first-generation（易嗜睡）与 non-drowsy antihistamine（无嗜睡），搭配动词用 take。; mnemonic: anti-（对抗）+ histamine（组胺，让你狂打喷嚏、起风团的捣蛋分子）——过敏是组胺在身体里拉警报，antihistamine 就是去把它关掉的“静音键”。
 - **concession** (category: 租房流程, lapses: 0, wrong: 1, correct: 2, stability: 4.6) — 优惠让步；免租优惠 — note: 在北美租房广告中，concession 专指“免一个月房租”“减免停车费”等签约促销让步（rent concession）；在政治、辩论和 IELTS 写作里则指“观点或条件上的让步”，搭配 make a concession (to someone)。另外复数 concessions 在影院或体育馆里可指“小吃贩卖亭”，注意靠语境区分。; mnemonic: con-（共同）+ cess（让步、退走，同 recede/proceed）+ -ion：双方谈判拉锯时，一方主动往后退一步，把甜头让到你手里。
 - **liability** (category: 租房流程, lapses: 0, wrong: 0, correct: 1, stability: 1.506) — 法律责任；赔偿责任；负债 — note: 正式法律、商业与保险高频词（IELTS 写作与阅读均常见）。作“责任”多为不可数，如 accept/deny/limit liability；作财务上的“负债/债务”或“拖累”时可数，常见复数 liabilities（与 assets 资产相对）。注意区别于 responsibility（泛指道德或日常职责），liability 强调法定或经济赔偿风险。; mnemonic: liable（li- 绑住，被合同或过错“捆住”要负责的）加上 -ity（名词）：做错了事或出了意外，法律绳索把赔偿义务牢牢系在你身上。
-- **eviction** (category: 租房流程, lapses: 0, wrong: 0, correct: 0, stability: 1.228) — 依法驱逐；赶出房屋 — note: 正式法律与租房核心词，可数或不可数。常见搭配有 face eviction、eviction notice、eviction record、wrongful eviction；动词是 evict（evict a tenant from the property）。注意在很多地区房东不能私自换锁赶人，必须走法定 eviction 流程，否则属于违法驱逐。; mnemonic: e-（向外）+ vict（征服、赢得，同 victory）+ -ion：房东靠法庭胜诉令把违约租客彻底“赢”出门外。
 - **occupancy** (category: 租房生活, lapses: 0, wrong: 0, correct: 0, stability: 1.931) — 居住人数上限；入住率；占有 — note: 不可数名词，租房与酒店场景高频词。常见搭配 maximum occupancy（最大容纳人数）、double occupancy（双人入住）、occupancy rate（入住率）。与 move-in（搬入动作）不同，occupancy 强调持续居住状态或人数上限。; mnemonic: 来自 occupy（占据、居住），加名词后缀 -ancy → 房子被“占据”的状态：租房指最多住几人，酒店指入住率。
 - **coinsurance** (category: 医疗与保险, lapses: 0, wrong: 0, correct: 0, stability: 2.024) — 共同保险（按比例分担） — note: coinsurance 是美国医疗保险中的专业术语，通常不可数，直接用百分比修饰（20% coinsurance，也可以说 coinsurance rate）。别和 copay 混用：copay 是固定美元数额，coinsurance 是比例份额，通常发生在达到 deductible 之后、触及 out-of-pocket maximum 之前。; mnemonic: co-（共同）+ insurance（保险）——跨过免赔额门槛后，保险公司和你按比例“切蛋糕”分担账单，例如 80/20 分账，你那 20% 就是 coinsurance。
 - **lien** (category: 交通与买车, lapses: 0, wrong: 0, correct: 0, stability: 1.921) — 留置权（贷款未清） — note: 法律与金融正式用词，发音 /liːn/ 不要误读成 /laɪən/。介词固定用 on（a lien on the car/title）；还清车贷后银行会出具 lien release（解除留置权证明），简称 lienholder 就是债权方。; mnemonic: 读音同 lean（倚靠、倾斜）；把车抵押给银行贷款时，银行像一只手“靠在、压在”你的车证上，没还清钱它就不松手。
@@ -299,22 +298,20 @@
 
 ## Due Soon
 
-- [OVERDUE] **eviction** (租房流程) — due `2026-12-23T17:14:16.411Z` — 依法驱逐；赶出房屋
 - [OVERDUE] **customs** (抵达出行) — due `2026-12-23T18:54:25.229Z` — 海关
 - [OVERDUE] **landlord** (租房生活) — due `2026-12-23T18:54:26.960Z` — 房东
 - [OVERDUE] **stamina** (日常生活) — due `2026-12-23T20:08:44.205Z` — 耐力；持久力；体力
 - [OVERDUE] **cross-functional** (求职与实习) — due `2026-12-23T21:41:00.541Z` — 跨职能的；跨部门协作的
-- [OVERDUE] **lapse** (入境与身份) — due `2026-12-23T21:45:16.000Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [OVERDUE] **liability** (租房流程) — due `2026-12-23T23:56:52.253Z` — 法律责任；赔偿责任；负债
 - [OVERDUE] **constructive criticism** (求职与实习) — due `2026-12-24T01:42:09.540Z` — 建设性批评；有价值的改进建议
-- [DUE SOON] **override** (校园学术) — due `2026-12-24T11:35:59.488Z` — 特批；覆盖（原有限制）
-- [DUE SOON] **methodology** (校园学术) — due `2026-12-24T11:36:04.461Z` — 方法论；研究方法
-- [DUE SOON] **commencement** (校园学术) — due `2026-12-24T11:36:29.930Z` — 毕业典礼；开始
-- [DUE SOON] **utilization** (银行与税务) — due `2026-12-24T11:38:26.284Z` — 信用使用率
-- [DUE SOON] **Form 8843** (银行与税务) — due `2026-12-24T11:39:10.567Z` — 8843 表（F-1 无收入也要交）
-- [DUE SOON] **deduction** (银行与税务) — due `2026-12-24T11:39:25.385Z` — 税前扣除
-- [DUE SOON] **copay** (医疗与保险) — due `2026-12-24T11:40:20.450Z` — 就诊自付费（定额挂号费）
-- [DUE SOON] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
+- [OVERDUE] **override** (校园学术) — due `2026-12-24T11:35:59.488Z` — 特批；覆盖（原有限制）
+- [OVERDUE] **methodology** (校园学术) — due `2026-12-24T11:36:04.461Z` — 方法论；研究方法
+- [OVERDUE] **commencement** (校园学术) — due `2026-12-24T11:36:29.930Z` — 毕业典礼；开始
+- [OVERDUE] **utilization** (银行与税务) — due `2026-12-24T11:38:26.284Z` — 信用使用率
+- [OVERDUE] **Form 8843** (银行与税务) — due `2026-12-24T11:39:10.567Z` — 8843 表（F-1 无收入也要交）
+- [OVERDUE] **deduction** (银行与税务) — due `2026-12-24T11:39:25.385Z` — 税前扣除
+- [OVERDUE] **copay** (医疗与保险) — due `2026-12-24T11:40:20.450Z` — 就诊自付费（定额挂号费）
+- [OVERDUE] **defensive driving** (交通与买车) — due `2026-12-24T11:41:16.054Z` — 防御性驾驶（课程）
 - [DUE SOON] **formulary** (医疗与保险) — due `2026-12-24T12:36:41.765Z` — 医保药品目录；处方集
 - [DUE SOON] **tax treaty** (入境与身份) — due `2026-12-24T13:26:13.623Z` — 税收协定
 - [DUE SOON] **dispute a charge** (银行与税务) — due `2026-12-24T13:26:51.580Z` — 对收费提出争议
@@ -387,6 +384,7 @@
 - [DUE SOON] **over-the-counter** (医疗与保险) — due `2026-12-25T12:53:01.412Z` — 非处方的（OTC）
 - [DUE SOON] **colloquium** (校园学术) — due `2026-12-25T12:53:21.683Z` — 学术报告会；学术讨论会
 - [DUE SOON] **off the top of my head** (俚语与口语) — due `2026-12-25T12:56:03.696Z` — 凭直觉；临时想到的
+- [DUE SOON] **lapse** (入境与身份) — due `2026-12-25T13:05:10.609Z` — （身份、合同、保险等）失效，中断；一时疏忽
 - [DUE SOON] **antihistamine** (医疗与保险) — due `2026-12-25T13:28:33.538Z` — 抗组胺药；抗过敏药
 - [DUE SOON] **coinsurance** (医疗与保险) — due `2026-12-25T13:45:28.967Z` — 共同保险（按比例分担）
 - [DUE SOON] **reinstatement** (入境与身份) — due `2026-12-25T13:46:13.325Z` — 恢复（原身份或职位）
@@ -394,65 +392,66 @@
 - [DUE SOON] **creditworthiness** (银行与税务) — due `2026-12-25T19:11:18.634Z` — 信用度；资信状况
 - [DUE SOON] **habitable** (租房流程) — due `2026-12-26T04:57:34.193Z` — 适宜居住的；符合居住标准的
 - [DUE SOON] **schematic** (计算机工程) — due `2026-12-26T05:33:30.638Z` — 原理图；电路图
+- [DUE SOON] **in-network** (医疗与保险) — due `2026-12-26T11:40:32.984Z` — 保险网络内的
 
 ## Suggested Speaking Scenarios
 
 ### 俚语与口语 Practice (`俚语与口语`)
 - **Scenario:** Practical conversation set around 俚语与口语 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** don't sweat it (weak/due), I'm down (weak/due), a fair amount of (weak/due), on a side note (weak/due), off the top of my head (weak/due)
 
 ### 入境与身份 Practice (`入境与身份`)
 - **Scenario:** Practical conversation set around 入境与身份 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** jeopardize (weak/due), affidavit (weak/due), notarize (weak/due), credential (weak/due), withholding (weak/due)
 
 ### 银行与税务 Practice (`银行与税务`)
 - **Scenario:** Practical conversation set around 银行与税务 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** chargeback (weak/due), creditworthiness (weak/due), beneficiary (weak/due), overdraft (weak/due), phishing (weak/due)
 
 ### 校园学术 Practice (`校园学术`)
 - **Scenario:** Practical conversation set around 校园学术 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** bursar (weak/due), matriculation (weak/due), practicum (weak/due), colloquium (weak/due), extenuating circumstances (weak/due)
 
 ### 日常生活 Practice (`日常生活`)
 - **Scenario:** Practical conversation set around 日常生活 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** gratuity (weak/due), savory (weak/due), perishable (weak/due), malfunction (weak/due), compostable (weak/due)
 
 ### 医疗与保险 Practice (`医疗与保险`)
 - **Scenario:** Practical conversation set around 医疗与保险 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** deductible (weak/due), coinsurance (weak/due), over-the-counter (weak/due), antihistamine (weak/due), strep throat (weak/due)
-
-### 租房流程 Practice (`租房流程`)
-- **Scenario:** Practical conversation set around 租房流程 topics.
-- **Target Difficulty:** Band 7.8
-- **Target Words:** infestation (weak/due), escrow (weak/due), liability (weak/due), eviction (weak/due), concession (weak)
 
 ### 交通与买车 Practice (`交通与买车`)
 - **Scenario:** Practical conversation set around 交通与买车 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** salvage title (weak/due), lien (weak/due), impound (weak/due), comprehensive coverage (weak), defensive driving (due)
+
+### 租房流程 Practice (`租房流程`)
+- **Scenario:** Practical conversation set around 租房流程 topics.
+- **Target Difficulty:** Band 7.82
+- **Target Words:** infestation (weak/due), escrow (weak/due), liability (weak/due), concession (weak), habitable (due)
 
 ### 求职与实习 Practice (`求职与实习`)
 - **Scenario:** Practical conversation set around 求职与实习 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** cross-functional (weak/due), constructive criticism (weak/due), curriculum vitae (weak), employment verification (due), STEM extension
 
 ### 租房生活 Practice (`租房生活`)
 - **Scenario:** Practical conversation set around 租房生活 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** occupancy (weak/due), pantry staples (weak/due), landlord (due), guarantor, vicinity
 
 ### 计算机工程 Practice (`计算机工程`)
 - **Scenario:** Practical conversation set around 计算机工程 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** schematic (weak/due), microcontroller (due), firmware, signal processing, latency
 
 ### 抵达出行 Practice (`抵达出行`)
 - **Scenario:** Practical conversation set around 抵达出行 topics.
-- **Target Difficulty:** Band 7.8
+- **Target Difficulty:** Band 7.82
 - **Target Words:** customs (due), red-eye flight, standby
