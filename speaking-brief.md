@@ -1,7 +1,7 @@
 # Speaking Brief
 
 > Auto-generated from synced vocabulary state. Do not edit manually.  
-> Generated at: `2026-12-29T11:51:47.788Z`
+> Generated at: `2026-12-29T13:22:08.791Z`
 
 ## Learner Level & Overview
 
